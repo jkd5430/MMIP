@@ -1,0 +1,2090 @@
+[
+  {
+    "image": "COCO_val2014_000000310196.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a snowboard in the image?",
+        "answer": "yes",
+        "object": "snowboard"
+      },
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "no",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a skis in the image?",
+        "answer": "yes",
+        "object": "skis"
+      },
+      {
+        "question": "Is there a dog in the image?",
+        "answer": "no",
+        "object": "dog"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000210789.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "yes",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there an umbrella in the imange?",
+        "answer": "yes",
+        "object": "umbrella"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000429109.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a bicycle in the image?",
+        "answer": "yes",
+        "object": "bicycle"
+      },
+      {
+        "question": "Is there a motorcycle in the image?",
+        "answer": "no",
+        "object": "motorcycle"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000211674.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a potted plant in the image?",
+        "answer": "yes",
+        "object": "potted plant"
+      },
+      {
+        "question": "Is there a vase in the image?",
+        "answer": "no",
+        "object": "vase"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000458338.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a traffic light in the image?",
+        "answer": "yes",
+        "object": "traffic light"
+      },
+      {
+        "question": "Is there a bus in the image?",
+        "answer": "no",
+        "object": "bus"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000283412.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a dog in the image?",
+        "answer": "yes",
+        "object": "dog"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "yes",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "no",
+        "object": "chair"
+      },
+      {
+        "question": "Is there a bed in the image?",
+        "answer": "yes",
+        "object": "bed"
+      },
+      {
+        "question": "Is there a book in the image?",
+        "answer": "no",
+        "object": "book"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000265719.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a spoon in the image?",
+        "answer": "yes",
+        "object": "spoon"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a fork in the image?",
+        "answer": "yes",
+        "object": "fork"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000461331.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "yes",
+        "object": "tv"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a toaster in the image?",
+        "answer": "yes",
+        "object": "toaster"
+      },
+      {
+        "question": "Is there a book in the image?",
+        "answer": "no",
+        "object": "book"
+      },
+      {
+        "question": "Is there a microwave in the image?",
+        "answer": "yes",
+        "object": "microwave"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "no",
+        "object": "bottle"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000544456.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "yes",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a skis in the image?",
+        "answer": "yes",
+        "object": "skis"
+      },
+      {
+        "question": "Is there a snowboard in the image?",
+        "answer": "no",
+        "object": "snowboard"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000017708.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a bird in the image?",
+        "answer": "yes",
+        "object": "bird"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a boat in the image?",
+        "answer": "yes",
+        "object": "boat"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "no",
+        "object": "chair"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000574692.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there an orange in the imange?",
+        "answer": "yes",
+        "object": "orange"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "yes",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000353180.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "yes",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a bus in the image?",
+        "answer": "yes",
+        "object": "bus"
+      },
+      {
+        "question": "Is there a traffic light in the image?",
+        "answer": "no",
+        "object": "traffic light"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000239444.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "yes",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "yes",
+        "object": "chair"
+      },
+      {
+        "question": "Is there a couch in the image?",
+        "answer": "no",
+        "object": "couch"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000569839.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a sandwich in the image?",
+        "answer": "yes",
+        "object": "sandwich"
+      },
+      {
+        "question": "Is there a bowl in the image?",
+        "answer": "no",
+        "object": "bowl"
+      },
+      {
+        "question": "Is there a hot dog in the image?",
+        "answer": "yes",
+        "object": "hot dog"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000219622.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a frisbee in the image?",
+        "answer": "yes",
+        "object": "frisbee"
+      },
+      {
+        "question": "Is there a dog in the image?",
+        "answer": "no",
+        "object": "dog"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000300368.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a knife in the image?",
+        "answer": "yes",
+        "object": "knife"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a cake in the image?",
+        "answer": "yes",
+        "object": "cake"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "no",
+        "object": "bottle"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000482476.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a remote in the image?",
+        "answer": "yes",
+        "object": "remote"
+      },
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "no",
+        "object": "tv"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "yes",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "no",
+        "object": "backpack"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000131115.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a baseball glove in the image?",
+        "answer": "yes",
+        "object": "baseball glove"
+      },
+      {
+        "question": "Is there a sports ball in the image?",
+        "answer": "no",
+        "object": "sports ball"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a baseball bat in the image?",
+        "answer": "yes",
+        "object": "baseball bat"
+      },
+      {
+        "question": "Is there a bench in the image?",
+        "answer": "no",
+        "object": "bench"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000157084.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a sink in the image?",
+        "answer": "yes",
+        "object": "sink"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "no",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a bench in the image?",
+        "answer": "yes",
+        "object": "bench"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a toilet in the image?",
+        "answer": "yes",
+        "object": "toilet"
+      },
+      {
+        "question": "Is there a vase in the image?",
+        "answer": "no",
+        "object": "vase"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000381895.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a teddy bear in the image?",
+        "answer": "yes",
+        "object": "teddy bear"
+      },
+      {
+        "question": "Is there a bed in the image?",
+        "answer": "no",
+        "object": "bed"
+      },
+      {
+        "question": "Is there a bear in the image?",
+        "answer": "yes",
+        "object": "bear"
+      },
+      {
+        "question": "Is there a couch in the image?",
+        "answer": "no",
+        "object": "couch"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000336872.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a bowl in the image?",
+        "answer": "yes",
+        "object": "bowl"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a spoon in the image?",
+        "answer": "yes",
+        "object": "spoon"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "no",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a sandwich in the image?",
+        "answer": "yes",
+        "object": "sandwich"
+      },
+      {
+        "question": "Is there a fork in the image?",
+        "answer": "no",
+        "object": "fork"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000075591.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a bed in the image?",
+        "answer": "yes",
+        "object": "bed"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a cat in the image?",
+        "answer": "yes",
+        "object": "cat"
+      },
+      {
+        "question": "Is there a couch in the image?",
+        "answer": "no",
+        "object": "couch"
+      },
+      {
+        "question": "Is there a book in the image?",
+        "answer": "yes",
+        "object": "book"
+      },
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "no",
+        "object": "tv"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000516916.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "yes",
+        "object": "tv"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a mouse in the image?",
+        "answer": "yes",
+        "object": "mouse"
+      },
+      {
+        "question": "Is there a book in the image?",
+        "answer": "no",
+        "object": "book"
+      },
+      {
+        "question": "Is there a laptop in the image?",
+        "answer": "yes",
+        "object": "laptop"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "no",
+        "object": "bottle"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000542145.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a sink in the image?",
+        "answer": "yes",
+        "object": "sink"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a toothbrush in the image?",
+        "answer": "yes",
+        "object": "toothbrush"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "yes",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000218224.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "yes",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there an airplane in the imange?",
+        "answer": "yes",
+        "object": "airplane"
+      },
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "no",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a bus in the image?",
+        "answer": "no",
+        "object": "bus"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000297078.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "yes",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a skis in the image?",
+        "answer": "yes",
+        "object": "skis"
+      },
+      {
+        "question": "Is there a snowboard in the image?",
+        "answer": "no",
+        "object": "snowboard"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000033270.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "yes",
+        "object": "tv"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a couch in the image?",
+        "answer": "yes",
+        "object": "couch"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "no",
+        "object": "chair"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000140583.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "yes",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a cow in the image?",
+        "answer": "yes",
+        "object": "cow"
+      },
+      {
+        "question": "Is there a bicycle in the image?",
+        "answer": "no",
+        "object": "bicycle"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000421455.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a dog in the image?",
+        "answer": "yes",
+        "object": "dog"
+      },
+      {
+        "question": "Is there a frisbee in the image?",
+        "answer": "no",
+        "object": "frisbee"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "yes",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a traffic light in the image?",
+        "answer": "no",
+        "object": "traffic light"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000288639.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a sink in the image?",
+        "answer": "yes",
+        "object": "sink"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a toothbrush in the image?",
+        "answer": "yes",
+        "object": "toothbrush"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "yes",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000291936.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a bicycle in the image?",
+        "answer": "yes",
+        "object": "bicycle"
+      },
+      {
+        "question": "Is there a motorcycle in the image?",
+        "answer": "no",
+        "object": "motorcycle"
+      },
+      {
+        "question": "Is there an umbrella in the imange?",
+        "answer": "yes",
+        "object": "umbrella"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000063953.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a bicycle in the image?",
+        "answer": "yes",
+        "object": "bicycle"
+      },
+      {
+        "question": "Is there a motorcycle in the image?",
+        "answer": "no",
+        "object": "motorcycle"
+      },
+      {
+        "question": "Is there a skateboard in the image?",
+        "answer": "yes",
+        "object": "skateboard"
+      },
+      {
+        "question": "Is there a bench in the image?",
+        "answer": "no",
+        "object": "bench"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000526321.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a laptop in the image?",
+        "answer": "yes",
+        "object": "laptop"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a remote in the image?",
+        "answer": "yes",
+        "object": "remote"
+      },
+      {
+        "question": "Is there a couch in the image?",
+        "answer": "no",
+        "object": "couch"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "yes",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000042190.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a snowboard in the image?",
+        "answer": "yes",
+        "object": "snowboard"
+      },
+      {
+        "question": "Is there a skis in the image?",
+        "answer": "no",
+        "object": "skis"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a surfboard in the image?",
+        "answer": "yes",
+        "object": "surfboard"
+      },
+      {
+        "question": "Is there an umbrella in the imange?",
+        "answer": "no",
+        "object": "umbrella"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000553165.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a bird in the image?",
+        "answer": "yes",
+        "object": "bird"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a boat in the image?",
+        "answer": "yes",
+        "object": "boat"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "no",
+        "object": "chair"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000170517.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a dog in the image?",
+        "answer": "yes",
+        "object": "dog"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a bus in the image?",
+        "answer": "no",
+        "object": "bus"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000498759.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a skateboard in the image?",
+        "answer": "yes",
+        "object": "skateboard"
+      },
+      {
+        "question": "Is there a bicycle in the image?",
+        "answer": "no",
+        "object": "bicycle"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000360600.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a fork in the image?",
+        "answer": "yes",
+        "object": "fork"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a knife in the image?",
+        "answer": "yes",
+        "object": "knife"
+      },
+      {
+        "question": "Is there a spoon in the image?",
+        "answer": "no",
+        "object": "spoon"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000031773.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "yes",
+        "object": "tv"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "no",
+        "object": "chair"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a mouse in the image?",
+        "answer": "yes",
+        "object": "mouse"
+      },
+      {
+        "question": "Is there a cell phone in the image?",
+        "answer": "no",
+        "object": "cell phone"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000500257.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "yes",
+        "object": "tv"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "yes",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000574057.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a train in the image?",
+        "answer": "yes",
+        "object": "train"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a bed in the image?",
+        "answer": "yes",
+        "object": "bed"
+      },
+      {
+        "question": "Is there a book in the image?",
+        "answer": "no",
+        "object": "book"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000456178.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a traffic light in the image?",
+        "answer": "yes",
+        "object": "traffic light"
+      },
+      {
+        "question": "Is there a bus in the image?",
+        "answer": "no",
+        "object": "bus"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "yes",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a motorcycle in the image?",
+        "answer": "no",
+        "object": "motorcycle"
+      },
+      {
+        "question": "Is there a clock in the image?",
+        "answer": "yes",
+        "object": "clock"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "no",
+        "object": "chair"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000565941.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "yes",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a spoon in the image?",
+        "answer": "no",
+        "object": "spoon"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "yes",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a laptop in the image?",
+        "answer": "no",
+        "object": "laptop"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000485564.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a sports ball in the image?",
+        "answer": "yes",
+        "object": "sports ball"
+      },
+      {
+        "question": "Is there a tennis racket in the image?",
+        "answer": "no",
+        "object": "tennis racket"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000454642.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "yes",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a traffic light in the image?",
+        "answer": "no",
+        "object": "traffic light"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a motorcycle in the image?",
+        "answer": "yes",
+        "object": "motorcycle"
+      },
+      {
+        "question": "Is there a bicycle in the image?",
+        "answer": "no",
+        "object": "bicycle"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000205729.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "yes",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "no",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a skis in the image?",
+        "answer": "yes",
+        "object": "skis"
+      },
+      {
+        "question": "Is there a snowboard in the image?",
+        "answer": "no",
+        "object": "snowboard"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000424792.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a couch in the image?",
+        "answer": "yes",
+        "object": "couch"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "yes",
+        "object": "chair"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a vase in the image?",
+        "answer": "yes",
+        "object": "vase"
+      },
+      {
+        "question": "Is there a potted plant in the image?",
+        "answer": "no",
+        "object": "potted plant"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000329717.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a suitcase in the image?",
+        "answer": "yes",
+        "object": "suitcase"
+      },
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "no",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "yes",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000012333.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a chair in the image?",
+        "answer": "yes",
+        "object": "chair"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a horse in the image?",
+        "answer": "yes",
+        "object": "horse"
+      },
+      {
+        "question": "Is there a dog in the image?",
+        "answer": "no",
+        "object": "dog"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000480122.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a banana in the image?",
+        "answer": "yes",
+        "object": "banana"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a spoon in the image?",
+        "answer": "yes",
+        "object": "spoon"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a bowl in the image?",
+        "answer": "yes",
+        "object": "bowl"
+      },
+      {
+        "question": "Is there a sandwich in the image?",
+        "answer": "no",
+        "object": "sandwich"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000515904.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a vase in the image?",
+        "answer": "yes",
+        "object": "vase"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a sink in the image?",
+        "answer": "yes",
+        "object": "sink"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "no",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a potted plant in the image?",
+        "answer": "yes",
+        "object": "potted plant"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000437347.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a baseball glove in the image?",
+        "answer": "yes",
+        "object": "baseball glove"
+      },
+      {
+        "question": "Is there a baseball bat in the image?",
+        "answer": "no",
+        "object": "baseball bat"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a sports ball in the image?",
+        "answer": "yes",
+        "object": "sports ball"
+      },
+      {
+        "question": "Is there a tennis racket in the image?",
+        "answer": "no",
+        "object": "tennis racket"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000354229.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a bus in the image?",
+        "answer": "yes",
+        "object": "bus"
+      },
+      {
+        "question": "Is there a traffic light in the image?",
+        "answer": "no",
+        "object": "traffic light"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000538236.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "yes",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a handbag in the image?",
+        "answer": "yes",
+        "object": "handbag"
+      },
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "no",
+        "object": "backpack"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000236865.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there an orange in the imange?",
+        "answer": "yes",
+        "object": "orange"
+      },
+      {
+        "question": "Is there a bowl in the image?",
+        "answer": "no",
+        "object": "bowl"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "yes",
+        "object": "car"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000217397.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a car in the image?",
+        "answer": "no",
+        "object": "car"
+      },
+      {
+        "question": "Is there a wine glass in the image?",
+        "answer": "yes",
+        "object": "wine glass"
+      },
+      {
+        "question": "Is there a cup in the image?",
+        "answer": "no",
+        "object": "cup"
+      },
+      {
+        "question": "Is there a bottle in the image?",
+        "answer": "yes",
+        "object": "bottle"
+      },
+      {
+        "question": "Is there a spoon in the image?",
+        "answer": "no",
+        "object": "spoon"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000060213.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "yes",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "no",
+        "object": "person"
+      },
+      {
+        "question": "Is there a bed in the image?",
+        "answer": "yes",
+        "object": "bed"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a book in the image?",
+        "answer": "yes",
+        "object": "book"
+      },
+      {
+        "question": "Is there a tv in the image?",
+        "answer": "no",
+        "object": "tv"
+      }
+    ]
+  },
+  {
+    "image": "COCO_val2014_000000054025.jpg",
+    "category": "adversarial",
+    "questions": [
+      {
+        "question": "Is there a traffic light in the image?",
+        "answer": "yes",
+        "object": "traffic light"
+      },
+      {
+        "question": "Is there a truck in the image?",
+        "answer": "no",
+        "object": "truck"
+      },
+      {
+        "question": "Is there a person in the image?",
+        "answer": "yes",
+        "object": "person"
+      },
+      {
+        "question": "Is there a dining table in the image?",
+        "answer": "no",
+        "object": "dining table"
+      },
+      {
+        "question": "Is there a backpack in the image?",
+        "answer": "yes",
+        "object": "backpack"
+      },
+      {
+        "question": "Is there a skis in the image?",
+        "answer": "no",
+        "object": "skis"
+      }
+    ]
+  }
+]

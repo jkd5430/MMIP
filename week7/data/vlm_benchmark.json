@@ -1,0 +1,310 @@
+[
+  {
+    "id": "B01",
+    "category": "計數",
+    "image": "B01.png",
+    "source": "synthetic",
+    "question": "How many red circles are in the image? Answer with a number.",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "5",
+        "five"
+      ]
+    },
+    "reference": "5"
+  },
+  {
+    "id": "B02",
+    "category": "計數",
+    "image": "B02.png",
+    "source": "synthetic",
+    "question": "How many blue squares are in the image? Answer with a number.",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "3",
+        "three"
+      ]
+    },
+    "reference": "3（另有 2 個紅色圓形為干擾）"
+  },
+  {
+    "id": "B03",
+    "category": "顏色辨識",
+    "image": "B03.png",
+    "source": "synthetic",
+    "question": "What color is the large square? Answer with one word.",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "green"
+      ]
+    },
+    "reference": "green"
+  },
+  {
+    "id": "B04",
+    "category": "形狀辨識",
+    "image": "B04.png",
+    "source": "synthetic",
+    "question": "What shape is shown in the image? Answer with one word.",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "triangle"
+      ]
+    },
+    "reference": "triangle"
+  },
+  {
+    "id": "B05",
+    "category": "文字辨識(OCR)",
+    "image": "B05.png",
+    "source": "synthetic",
+    "question": "What text is written in the image?",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "mmip 2026"
+      ]
+    },
+    "reference": "MMIP 2026"
+  },
+  {
+    "id": "B06",
+    "category": "文字辨識(OCR)",
+    "image": "B06.png",
+    "source": "synthetic",
+    "question": "According to the sign, what time does the shop close?",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "5pm",
+        "5 pm",
+        "5:00",
+        "17:00",
+        "5 p.m",
+        "five"
+      ]
+    },
+    "reference": "5 PM"
+  },
+  {
+    "id": "B07",
+    "category": "空間關係",
+    "image": "B07.png",
+    "source": "synthetic",
+    "question": "Is the red circle on the left side or the right side of the blue square? Answer left or right.",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "left"
+      ]
+    },
+    "reference": "left"
+  },
+  {
+    "id": "B08",
+    "category": "圖表理解",
+    "image": "B08.png",
+    "source": "synthetic",
+    "question": "This is a bar chart with bars A, B, C and D. Which bar is the tallest? Answer with the letter.",
+    "check": {
+      "type": "choice",
+      "value": "C"
+    },
+    "reference": "C"
+  },
+  {
+    "id": "B09",
+    "category": "視覺數學",
+    "image": "B09.png",
+    "source": "synthetic",
+    "question": "Solve the math problem shown in the image. Answer with a number.",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "19",
+        "nineteen"
+      ]
+    },
+    "reference": "19"
+  },
+  {
+    "id": "B10",
+    "category": "視覺推理",
+    "image": "B10.png",
+    "source": "synthetic",
+    "question": "Which is the largest digit shown in the image? Answer with a number.",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "8",
+        "eight"
+      ]
+    },
+    "reference": "8"
+  },
+  {
+    "id": "B11",
+    "category": "情境分類",
+    "image": "B11.png",
+    "source": "synthetic",
+    "question": "This is a traffic light. Which light is currently on: red, yellow or green?",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "green"
+      ]
+    },
+    "reference": "green（下方綠燈亮）"
+  },
+  {
+    "id": "B12",
+    "category": "空間關係",
+    "image": "B12.png",
+    "source": "synthetic",
+    "question": "The image is a 3x3 grid with one yellow cell. Is the yellow cell in the top, middle or bottom row?",
+    "check": {
+      "type": "exact_any",
+      "values": [
+        "middle",
+        "second"
+      ]
+    },
+    "reference": "middle row（第二列最右格）"
+  },
+  {
+    "image": "COCO_val2014_000000310196.jpg",
+    "source": "POPE/COCO",
+    "category": "物件存在判斷",
+    "question": "Is there a snowboard in the image? Answer yes or no.",
+    "check": {
+      "type": "yesno",
+      "value": "yes"
+    },
+    "reference": "yes",
+    "id": "B13"
+  },
+  {
+    "image": "COCO_val2014_000000210789.jpg",
+    "source": "POPE/COCO",
+    "category": "物件存在判斷",
+    "question": "Is there a car in the image? Answer yes or no.",
+    "check": {
+      "type": "yesno",
+      "value": "no"
+    },
+    "reference": "no",
+    "id": "B14"
+  },
+  {
+    "image": "COCO_val2014_000000429109.jpg",
+    "source": "POPE/COCO",
+    "category": "物件辨識(選擇題)",
+    "question": "Which of the following objects appears in the image? A) truck B) dining table C) person D) motorcycle Answer with the letter.",
+    "check": {
+      "type": "choice",
+      "value": "C"
+    },
+    "reference": "C) person",
+    "id": "B15"
+  },
+  {
+    "image": "COCO_val2014_000000211674.jpg",
+    "source": "POPE/COCO",
+    "category": "物件辨識(選擇題)",
+    "question": "Which of the following objects appears in the image? A) dining table B) vase C) truck D) person Answer with the letter.",
+    "check": {
+      "type": "choice",
+      "value": "D"
+    },
+    "reference": "D) person",
+    "id": "B16"
+  },
+  {
+    "image": "COCO_val2014_000000458338.jpg",
+    "source": "POPE/COCO",
+    "category": "影像描述",
+    "question": "Describe this image in one or two sentences.",
+    "check": {
+      "type": "grounded_description",
+      "present": [
+        "traffic light",
+        "person",
+        "car"
+      ],
+      "absent": [
+        "bus",
+        "dining table",
+        "truck"
+      ]
+    },
+    "reference": "圖中確實存在的物件：traffic light, person, car；不存在的物件：bus, dining table, truck",
+    "id": "B17"
+  },
+  {
+    "image": "COCO_val2014_000000283412.jpg",
+    "source": "POPE/COCO",
+    "category": "影像描述",
+    "question": "Describe this image in one or two sentences.",
+    "check": {
+      "type": "grounded_description",
+      "present": [
+        "dog",
+        "dining table",
+        "bed"
+      ],
+      "absent": [
+        "person",
+        "chair",
+        "book"
+      ]
+    },
+    "reference": "圖中確實存在的物件：dog, dining table, bed；不存在的物件：person, chair, book",
+    "id": "B18"
+  },
+  {
+    "image": "COCO_val2014_000000265719.jpg",
+    "source": "POPE/COCO",
+    "category": "影像描述",
+    "question": "Describe this image in one or two sentences.",
+    "check": {
+      "type": "grounded_description",
+      "present": [
+        "person",
+        "spoon",
+        "fork"
+      ],
+      "absent": [
+        "car",
+        "cup",
+        "dining table"
+      ]
+    },
+    "reference": "圖中確實存在的物件：person, spoon, fork；不存在的物件：car, cup, dining table",
+    "id": "B19"
+  },
+  {
+    "image": "COCO_val2014_000000461331.jpg",
+    "source": "POPE/COCO",
+    "category": "影像描述",
+    "question": "Describe this image in one or two sentences.",
+    "check": {
+      "type": "grounded_description",
+      "present": [
+        "tv",
+        "toaster",
+        "microwave"
+      ],
+      "absent": [
+        "person",
+        "book",
+        "bottle"
+      ]
+    },
+    "reference": "圖中確實存在的物件：tv, toaster, microwave；不存在的物件：person, book, bottle",
+    "id": "B20"
+  }
+]

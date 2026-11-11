@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "parameters": 1543714304,
+  "dtype": "torch.float16",
+  "device": "cuda:0",
+  "weights_mib": 2944.4,
+  "prompt": "請用兩句話自我介紹，並說明你可以協助哪些事情。",
+  "output": "我叫Qwen，是一个由阿里云开发的AI助手，可以回答问题、提供信息和进行对话交流。",
+  "new_tokens": 26,
+  "latency_s": 2.121,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti"
+}

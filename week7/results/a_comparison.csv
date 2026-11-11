@@ -1,0 +1,10 @@
+﻿run,strategy,precision,auto_accuracy,gemini_mean_score,weights_mib,avg_allocated_mib,peak_allocated_mib,avg_device_used_mib,tokens_per_s,mean_latency_s
+a_baseline_fp16,baseline,fp16,0.85,8.4,2944.4,2957.5,2963.6,4352.6,16.74,1.544
+a_baseline_int8,baseline,int8,0.8,8.05,1694.9,1789.9,1849.9,3077.5,2.54,13.3
+a_baseline_nf4,baseline,nf4,0.8,7.8,1070.2,1112.1,1141.6,2359.3,9.97,3.147
+a_cot_fp16,cot,fp16,0.75,4.9,2944.4,2958.9,2966.2,4376.6,17.79,3.159
+a_few_shot_fp16,few_shot,fp16,0.8,8.15,2944.4,2961.3,2977.7,4376.5,17.6,0.985
+a_role_fp16,role,fp16,0.8,8.25,2944.4,2958.4,2966.7,4352.6,17.5,1.526
+a_role_int8,role,int8,0.8,7.85,1694.9,1788.7,1854.3,3664.5,2.51,10.926
+a_role_nf4,role,nf4,0.7,6.8,1070.2,1113.0,1144.3,2368.4,9.46,2.923
+a_role_structured_fp16,role_structured,fp16,0.75,7.45,2944.4,2959.9,2972.2,4376.6,18.47,1.359

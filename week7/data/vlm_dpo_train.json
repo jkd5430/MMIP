@@ -1,0 +1,1052 @@
+[
+  {
+    "image": "COCO_val2014_000000544456.jpg",
+    "prompt": "Is there a backpack in the image? Answer yes or no.",
+    "chosen": "Yes, there is a backpack in the image.",
+    "rejected": "No, there is no backpack in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000544456.jpg",
+    "prompt": "Is there a handbag in the image? Answer yes or no.",
+    "chosen": "No, there is no handbag in the image.",
+    "rejected": "Yes, there is a handbag in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000544456.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000544456.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000544456.jpg",
+    "prompt": "Is there a skis in the image? Answer yes or no.",
+    "chosen": "Yes, there is a skis in the image.",
+    "rejected": "No, there is no skis in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000544456.jpg",
+    "prompt": "Is there a snowboard in the image? Answer yes or no.",
+    "chosen": "No, there is no snowboard in the image.",
+    "rejected": "Yes, there is a snowboard in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000017708.jpg",
+    "prompt": "Is there a bird in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bird in the image.",
+    "rejected": "No, there is no bird in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000017708.jpg",
+    "prompt": "Is there a handbag in the image? Answer yes or no.",
+    "chosen": "No, there is no handbag in the image.",
+    "rejected": "Yes, there is a handbag in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000017708.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000017708.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000017708.jpg",
+    "prompt": "Is there a boat in the image? Answer yes or no.",
+    "chosen": "Yes, there is a boat in the image.",
+    "rejected": "No, there is no boat in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000017708.jpg",
+    "prompt": "Is there a chair in the image? Answer yes or no.",
+    "chosen": "No, there is no chair in the image.",
+    "rejected": "Yes, there is a chair in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000574692.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000574692.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000574692.jpg",
+    "prompt": "Is there an orange in the imange? Answer yes or no.",
+    "chosen": "Yes, there is a orange in the image.",
+    "rejected": "No, there is no orange in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000574692.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "No, there is no dining table in the image.",
+    "rejected": "Yes, there is a dining table in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000574692.jpg",
+    "prompt": "Is there a bottle in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bottle in the image.",
+    "rejected": "No, there is no bottle in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000574692.jpg",
+    "prompt": "Is there a cup in the image? Answer yes or no.",
+    "chosen": "No, there is no cup in the image.",
+    "rejected": "Yes, there is a cup in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000353180.jpg",
+    "prompt": "Is there a backpack in the image? Answer yes or no.",
+    "chosen": "Yes, there is a backpack in the image.",
+    "rejected": "No, there is no backpack in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000353180.jpg",
+    "prompt": "Is there a handbag in the image? Answer yes or no.",
+    "chosen": "No, there is no handbag in the image.",
+    "rejected": "Yes, there is a handbag in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000353180.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000353180.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000353180.jpg",
+    "prompt": "Is there a bus in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bus in the image.",
+    "rejected": "No, there is no bus in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000353180.jpg",
+    "prompt": "Is there a traffic light in the image? Answer yes or no.",
+    "chosen": "No, there is no traffic light in the image.",
+    "rejected": "Yes, there is a traffic light in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000239444.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000239444.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000239444.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "Yes, there is a dining table in the image.",
+    "rejected": "No, there is no dining table in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000239444.jpg",
+    "prompt": "Is there a cup in the image? Answer yes or no.",
+    "chosen": "No, there is no cup in the image.",
+    "rejected": "Yes, there is a cup in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000239444.jpg",
+    "prompt": "Is there a chair in the image? Answer yes or no.",
+    "chosen": "Yes, there is a chair in the image.",
+    "rejected": "No, there is no chair in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000239444.jpg",
+    "prompt": "Is there a couch in the image? Answer yes or no.",
+    "chosen": "No, there is no couch in the image.",
+    "rejected": "Yes, there is a couch in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000569839.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000569839.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000569839.jpg",
+    "prompt": "Is there a sandwich in the image? Answer yes or no.",
+    "chosen": "Yes, there is a sandwich in the image.",
+    "rejected": "No, there is no sandwich in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000569839.jpg",
+    "prompt": "Is there a bowl in the image? Answer yes or no.",
+    "chosen": "No, there is no bowl in the image.",
+    "rejected": "Yes, there is a bowl in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000569839.jpg",
+    "prompt": "Is there a hot dog in the image? Answer yes or no.",
+    "chosen": "Yes, there is a hot dog in the image.",
+    "rejected": "No, there is no hot dog in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000569839.jpg",
+    "prompt": "Is there a handbag in the image? Answer yes or no.",
+    "chosen": "No, there is no handbag in the image.",
+    "rejected": "Yes, there is a handbag in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000219622.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000219622.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "No, there is no dining table in the image.",
+    "rejected": "Yes, there is a dining table in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000219622.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "Yes, there is a car in the image.",
+    "rejected": "No, there is no car in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000219622.jpg",
+    "prompt": "Is there a truck in the image? Answer yes or no.",
+    "chosen": "No, there is no truck in the image.",
+    "rejected": "Yes, there is a truck in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000219622.jpg",
+    "prompt": "Is there a frisbee in the image? Answer yes or no.",
+    "chosen": "Yes, there is a frisbee in the image.",
+    "rejected": "No, there is no frisbee in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000219622.jpg",
+    "prompt": "Is there a dog in the image? Answer yes or no.",
+    "chosen": "No, there is no dog in the image.",
+    "rejected": "Yes, there is a dog in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000300368.jpg",
+    "prompt": "Is there a knife in the image? Answer yes or no.",
+    "chosen": "Yes, there is a knife in the image.",
+    "rejected": "No, there is no knife in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000300368.jpg",
+    "prompt": "Is there a cup in the image? Answer yes or no.",
+    "chosen": "No, there is no cup in the image.",
+    "rejected": "Yes, there is a cup in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000300368.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000300368.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000300368.jpg",
+    "prompt": "Is there a cake in the image? Answer yes or no.",
+    "chosen": "Yes, there is a cake in the image.",
+    "rejected": "No, there is no cake in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000300368.jpg",
+    "prompt": "Is there a bottle in the image? Answer yes or no.",
+    "chosen": "No, there is no bottle in the image.",
+    "rejected": "Yes, there is a bottle in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000482476.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000482476.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000482476.jpg",
+    "prompt": "Is there a remote in the image? Answer yes or no.",
+    "chosen": "Yes, there is a remote in the image.",
+    "rejected": "No, there is no remote in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000482476.jpg",
+    "prompt": "Is there a tv in the image? Answer yes or no.",
+    "chosen": "No, there is no tv in the image.",
+    "rejected": "Yes, there is a tv in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000482476.jpg",
+    "prompt": "Is there a handbag in the image? Answer yes or no.",
+    "chosen": "Yes, there is a handbag in the image.",
+    "rejected": "No, there is no handbag in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000482476.jpg",
+    "prompt": "Is there a backpack in the image? Answer yes or no.",
+    "chosen": "No, there is no backpack in the image.",
+    "rejected": "Yes, there is a backpack in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000131115.jpg",
+    "prompt": "Is there a baseball glove in the image? Answer yes or no.",
+    "chosen": "Yes, there is a baseball glove in the image.",
+    "rejected": "No, there is no baseball glove in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000131115.jpg",
+    "prompt": "Is there a sports ball in the image? Answer yes or no.",
+    "chosen": "No, there is no sports ball in the image.",
+    "rejected": "Yes, there is a sports ball in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000131115.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000131115.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000131115.jpg",
+    "prompt": "Is there a baseball bat in the image? Answer yes or no.",
+    "chosen": "Yes, there is a baseball bat in the image.",
+    "rejected": "No, there is no baseball bat in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000131115.jpg",
+    "prompt": "Is there a bench in the image? Answer yes or no.",
+    "chosen": "No, there is no bench in the image.",
+    "rejected": "Yes, there is a bench in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000157084.jpg",
+    "prompt": "Is there a sink in the image? Answer yes or no.",
+    "chosen": "Yes, there is a sink in the image.",
+    "rejected": "No, there is no sink in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000157084.jpg",
+    "prompt": "Is there a bottle in the image? Answer yes or no.",
+    "chosen": "No, there is no bottle in the image.",
+    "rejected": "Yes, there is a bottle in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000157084.jpg",
+    "prompt": "Is there a bench in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bench in the image.",
+    "rejected": "No, there is no bench in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000157084.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "No, there is no person in the image.",
+    "rejected": "Yes, there is a person in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000157084.jpg",
+    "prompt": "Is there a toilet in the image? Answer yes or no.",
+    "chosen": "Yes, there is a toilet in the image.",
+    "rejected": "No, there is no toilet in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000157084.jpg",
+    "prompt": "Is there a vase in the image? Answer yes or no.",
+    "chosen": "No, there is no vase in the image.",
+    "rejected": "Yes, there is a vase in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000381895.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000381895.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000381895.jpg",
+    "prompt": "Is there a teddy bear in the image? Answer yes or no.",
+    "chosen": "Yes, there is a teddy bear in the image.",
+    "rejected": "No, there is no teddy bear in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000381895.jpg",
+    "prompt": "Is there a bed in the image? Answer yes or no.",
+    "chosen": "No, there is no bed in the image.",
+    "rejected": "Yes, there is a bed in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000381895.jpg",
+    "prompt": "Is there a bear in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bear in the image.",
+    "rejected": "No, there is no bear in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000381895.jpg",
+    "prompt": "Is there a couch in the image? Answer yes or no.",
+    "chosen": "No, there is no couch in the image.",
+    "rejected": "Yes, there is a couch in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000336872.jpg",
+    "prompt": "Is there a bowl in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bowl in the image.",
+    "rejected": "No, there is no bowl in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000336872.jpg",
+    "prompt": "Is there a cup in the image? Answer yes or no.",
+    "chosen": "No, there is no cup in the image.",
+    "rejected": "Yes, there is a cup in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000336872.jpg",
+    "prompt": "Is there a spoon in the image? Answer yes or no.",
+    "chosen": "Yes, there is a spoon in the image.",
+    "rejected": "No, there is no spoon in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000336872.jpg",
+    "prompt": "Is there a bottle in the image? Answer yes or no.",
+    "chosen": "No, there is no bottle in the image.",
+    "rejected": "Yes, there is a bottle in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000336872.jpg",
+    "prompt": "Is there a sandwich in the image? Answer yes or no.",
+    "chosen": "Yes, there is a sandwich in the image.",
+    "rejected": "No, there is no sandwich in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000336872.jpg",
+    "prompt": "Is there a fork in the image? Answer yes or no.",
+    "chosen": "No, there is no fork in the image.",
+    "rejected": "Yes, there is a fork in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000075591.jpg",
+    "prompt": "Is there a bed in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bed in the image.",
+    "rejected": "No, there is no bed in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000075591.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "No, there is no person in the image.",
+    "rejected": "Yes, there is a person in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000075591.jpg",
+    "prompt": "Is there a cat in the image? Answer yes or no.",
+    "chosen": "Yes, there is a cat in the image.",
+    "rejected": "No, there is no cat in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000075591.jpg",
+    "prompt": "Is there a couch in the image? Answer yes or no.",
+    "chosen": "No, there is no couch in the image.",
+    "rejected": "Yes, there is a couch in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000075591.jpg",
+    "prompt": "Is there a book in the image? Answer yes or no.",
+    "chosen": "Yes, there is a book in the image.",
+    "rejected": "No, there is no book in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000075591.jpg",
+    "prompt": "Is there a tv in the image? Answer yes or no.",
+    "chosen": "No, there is no tv in the image.",
+    "rejected": "Yes, there is a tv in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000516916.jpg",
+    "prompt": "Is there a tv in the image? Answer yes or no.",
+    "chosen": "Yes, there is a tv in the image.",
+    "rejected": "No, there is no tv in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000516916.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "No, there is no person in the image.",
+    "rejected": "Yes, there is a person in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000516916.jpg",
+    "prompt": "Is there a mouse in the image? Answer yes or no.",
+    "chosen": "Yes, there is a mouse in the image.",
+    "rejected": "No, there is no mouse in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000516916.jpg",
+    "prompt": "Is there a book in the image? Answer yes or no.",
+    "chosen": "No, there is no book in the image.",
+    "rejected": "Yes, there is a book in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000516916.jpg",
+    "prompt": "Is there a laptop in the image? Answer yes or no.",
+    "chosen": "Yes, there is a laptop in the image.",
+    "rejected": "No, there is no laptop in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000516916.jpg",
+    "prompt": "Is there a bottle in the image? Answer yes or no.",
+    "chosen": "No, there is no bottle in the image.",
+    "rejected": "Yes, there is a bottle in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000542145.jpg",
+    "prompt": "Is there a sink in the image? Answer yes or no.",
+    "chosen": "Yes, there is a sink in the image.",
+    "rejected": "No, there is no sink in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000542145.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "No, there is no person in the image.",
+    "rejected": "Yes, there is a person in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000542145.jpg",
+    "prompt": "Is there a toothbrush in the image? Answer yes or no.",
+    "chosen": "Yes, there is a toothbrush in the image.",
+    "rejected": "No, there is no toothbrush in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000542145.jpg",
+    "prompt": "Is there a cup in the image? Answer yes or no.",
+    "chosen": "No, there is no cup in the image.",
+    "rejected": "Yes, there is a cup in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000542145.jpg",
+    "prompt": "Is there a bottle in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bottle in the image.",
+    "rejected": "No, there is no bottle in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000542145.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "No, there is no dining table in the image.",
+    "rejected": "Yes, there is a dining table in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000218224.jpg",
+    "prompt": "Is there a truck in the image? Answer yes or no.",
+    "chosen": "Yes, there is a truck in the image.",
+    "rejected": "No, there is no truck in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000218224.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "No, there is no person in the image.",
+    "rejected": "Yes, there is a person in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000218224.jpg",
+    "prompt": "Is there an airplane in the imange? Answer yes or no.",
+    "chosen": "Yes, there is a airplane in the image.",
+    "rejected": "No, there is no airplane in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000218224.jpg",
+    "prompt": "Is there a backpack in the image? Answer yes or no.",
+    "chosen": "No, there is no backpack in the image.",
+    "rejected": "Yes, there is a backpack in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000218224.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "Yes, there is a car in the image.",
+    "rejected": "No, there is no car in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000218224.jpg",
+    "prompt": "Is there a bus in the image? Answer yes or no.",
+    "chosen": "No, there is no bus in the image.",
+    "rejected": "Yes, there is a bus in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000297078.jpg",
+    "prompt": "Is there a backpack in the image? Answer yes or no.",
+    "chosen": "Yes, there is a backpack in the image.",
+    "rejected": "No, there is no backpack in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000297078.jpg",
+    "prompt": "Is there a handbag in the image? Answer yes or no.",
+    "chosen": "No, there is no handbag in the image.",
+    "rejected": "Yes, there is a handbag in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000297078.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000297078.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000297078.jpg",
+    "prompt": "Is there a skis in the image? Answer yes or no.",
+    "chosen": "Yes, there is a skis in the image.",
+    "rejected": "No, there is no skis in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000297078.jpg",
+    "prompt": "Is there a snowboard in the image? Answer yes or no.",
+    "chosen": "No, there is no snowboard in the image.",
+    "rejected": "Yes, there is a snowboard in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000033270.jpg",
+    "prompt": "Is there a tv in the image? Answer yes or no.",
+    "chosen": "Yes, there is a tv in the image.",
+    "rejected": "No, there is no tv in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000033270.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "No, there is no dining table in the image.",
+    "rejected": "Yes, there is a dining table in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000033270.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000033270.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000033270.jpg",
+    "prompt": "Is there a couch in the image? Answer yes or no.",
+    "chosen": "Yes, there is a couch in the image.",
+    "rejected": "No, there is no couch in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000033270.jpg",
+    "prompt": "Is there a chair in the image? Answer yes or no.",
+    "chosen": "No, there is no chair in the image.",
+    "rejected": "Yes, there is a chair in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000140583.jpg",
+    "prompt": "Is there a truck in the image? Answer yes or no.",
+    "chosen": "Yes, there is a truck in the image.",
+    "rejected": "No, there is no truck in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000140583.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000140583.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000140583.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "No, there is no dining table in the image.",
+    "rejected": "Yes, there is a dining table in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000140583.jpg",
+    "prompt": "Is there a cow in the image? Answer yes or no.",
+    "chosen": "Yes, there is a cow in the image.",
+    "rejected": "No, there is no cow in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000140583.jpg",
+    "prompt": "Is there a bicycle in the image? Answer yes or no.",
+    "chosen": "No, there is no bicycle in the image.",
+    "rejected": "Yes, there is a bicycle in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000421455.jpg",
+    "prompt": "Is there a dog in the image? Answer yes or no.",
+    "chosen": "Yes, there is a dog in the image.",
+    "rejected": "No, there is no dog in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000421455.jpg",
+    "prompt": "Is there a frisbee in the image? Answer yes or no.",
+    "chosen": "No, there is no frisbee in the image.",
+    "rejected": "Yes, there is a frisbee in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000421455.jpg",
+    "prompt": "Is there a truck in the image? Answer yes or no.",
+    "chosen": "Yes, there is a truck in the image.",
+    "rejected": "No, there is no truck in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000421455.jpg",
+    "prompt": "Is there a traffic light in the image? Answer yes or no.",
+    "chosen": "No, there is no traffic light in the image.",
+    "rejected": "Yes, there is a traffic light in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000421455.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000421455.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "No, there is no dining table in the image.",
+    "rejected": "Yes, there is a dining table in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000288639.jpg",
+    "prompt": "Is there a sink in the image? Answer yes or no.",
+    "chosen": "Yes, there is a sink in the image.",
+    "rejected": "No, there is no sink in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000288639.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "No, there is no person in the image.",
+    "rejected": "Yes, there is a person in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000288639.jpg",
+    "prompt": "Is there a toothbrush in the image? Answer yes or no.",
+    "chosen": "Yes, there is a toothbrush in the image.",
+    "rejected": "No, there is no toothbrush in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000288639.jpg",
+    "prompt": "Is there a cup in the image? Answer yes or no.",
+    "chosen": "No, there is no cup in the image.",
+    "rejected": "Yes, there is a cup in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000288639.jpg",
+    "prompt": "Is there a bottle in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bottle in the image.",
+    "rejected": "No, there is no bottle in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000288639.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "No, there is no dining table in the image.",
+    "rejected": "Yes, there is a dining table in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000291936.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000291936.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000291936.jpg",
+    "prompt": "Is there a bicycle in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bicycle in the image.",
+    "rejected": "No, there is no bicycle in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000291936.jpg",
+    "prompt": "Is there a motorcycle in the image? Answer yes or no.",
+    "chosen": "No, there is no motorcycle in the image.",
+    "rejected": "Yes, there is a motorcycle in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000291936.jpg",
+    "prompt": "Is there an umbrella in the imange? Answer yes or no.",
+    "chosen": "Yes, there is a umbrella in the image.",
+    "rejected": "No, there is no umbrella in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000291936.jpg",
+    "prompt": "Is there a handbag in the image? Answer yes or no.",
+    "chosen": "No, there is no handbag in the image.",
+    "rejected": "Yes, there is a handbag in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000063953.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "Yes, there is a person in the image.",
+    "rejected": "No, there is no person in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000063953.jpg",
+    "prompt": "Is there a car in the image? Answer yes or no.",
+    "chosen": "No, there is no car in the image.",
+    "rejected": "Yes, there is a car in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000063953.jpg",
+    "prompt": "Is there a bicycle in the image? Answer yes or no.",
+    "chosen": "Yes, there is a bicycle in the image.",
+    "rejected": "No, there is no bicycle in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000063953.jpg",
+    "prompt": "Is there a motorcycle in the image? Answer yes or no.",
+    "chosen": "No, there is no motorcycle in the image.",
+    "rejected": "Yes, there is a motorcycle in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000063953.jpg",
+    "prompt": "Is there a skateboard in the image? Answer yes or no.",
+    "chosen": "Yes, there is a skateboard in the image.",
+    "rejected": "No, there is no skateboard in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000063953.jpg",
+    "prompt": "Is there a bench in the image? Answer yes or no.",
+    "chosen": "No, there is no bench in the image.",
+    "rejected": "Yes, there is a bench in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000526321.jpg",
+    "prompt": "Is there a laptop in the image? Answer yes or no.",
+    "chosen": "Yes, there is a laptop in the image.",
+    "rejected": "No, there is no laptop in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000526321.jpg",
+    "prompt": "Is there a person in the image? Answer yes or no.",
+    "chosen": "No, there is no person in the image.",
+    "rejected": "Yes, there is a person in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000526321.jpg",
+    "prompt": "Is there a remote in the image? Answer yes or no.",
+    "chosen": "Yes, there is a remote in the image.",
+    "rejected": "No, there is no remote in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000526321.jpg",
+    "prompt": "Is there a couch in the image? Answer yes or no.",
+    "chosen": "No, there is no couch in the image.",
+    "rejected": "Yes, there is a couch in the image.",
+    "answer": "no"
+  },
+  {
+    "image": "COCO_val2014_000000526321.jpg",
+    "prompt": "Is there a dining table in the image? Answer yes or no.",
+    "chosen": "Yes, there is a dining table in the image.",
+    "rejected": "No, there is no dining table in the image.",
+    "answer": "yes"
+  },
+  {
+    "image": "COCO_val2014_000000526321.jpg",
+    "prompt": "Is there a cup in the image? Answer yes or no.",
+    "chosen": "No, there is no cup in the image.",
+    "rejected": "Yes, there is a cup in the image.",
+    "answer": "no"
+  }
+]

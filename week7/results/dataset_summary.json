@@ -1,0 +1,9 @@
+{
+  "llm_benchmark": 20,
+  "vlm_benchmark": 20,
+  "vlm_dpo_pairs": 150,
+  "vlm_dpo_test_questions": 150,
+  "llm_dpo_train_prompts": 100,
+  "llm_dpo_test_prompts": 30,
+  "general_benchmark": 100
+}

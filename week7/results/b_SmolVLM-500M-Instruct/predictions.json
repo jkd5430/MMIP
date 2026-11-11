@@ -1,0 +1,342 @@
+[
+  {
+    "id": "B01",
+    "category": "計數",
+    "source": "synthetic",
+    "image": "B01.png",
+    "question": "How many red circles are in the image? Answer with a number.",
+    "reference": "5",
+    "output": "5.",
+    "auto_score": 1.0,
+    "new_tokens": 4,
+    "latency_s": 0.28,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案準確地回答了圖片中有 5 個紅色的圓圈。"
+    }
+  },
+  {
+    "id": "B02",
+    "category": "計數",
+    "source": "synthetic",
+    "image": "B02.png",
+    "question": "How many blue squares are in the image? Answer with a number.",
+    "reference": "3（另有 2 個紅色圓形為干擾）",
+    "output": "4.",
+    "auto_score": 0.0,
+    "new_tokens": 4,
+    "latency_s": 0.276,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖片中只有 3 個藍色正方形，候選答案回答 4 是錯誤的。"
+    }
+  },
+  {
+    "id": "B03",
+    "category": "顏色辨識",
+    "source": "synthetic",
+    "image": "B03.png",
+    "question": "What color is the large square? Answer with one word.",
+    "reference": "green",
+    "output": "Green.",
+    "auto_score": 1.0,
+    "new_tokens": 3,
+    "latency_s": 0.205,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案正確辨識出大正方形的顏色為綠色。"
+    }
+  },
+  {
+    "id": "B04",
+    "category": "形狀辨識",
+    "source": "synthetic",
+    "image": "B04.png",
+    "question": "What shape is shown in the image? Answer with one word.",
+    "reference": "triangle",
+    "output": "Triangle.",
+    "auto_score": 1.0,
+    "new_tokens": 3,
+    "latency_s": 0.24,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案正確辨識出圖片中的形狀是三角形。"
+    }
+  },
+  {
+    "id": "B05",
+    "category": "文字辨識(OCR)",
+    "source": "synthetic",
+    "image": "B05.png",
+    "question": "What text is written in the image?",
+    "reference": "MMIP 2026",
+    "output": "MMIP 2026",
+    "auto_score": 1.0,
+    "new_tokens": 8,
+    "latency_s": 0.586,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案完全正確，識別出圖片中的文字為「MMIP 2026」。"
+    }
+  },
+  {
+    "id": "B06",
+    "category": "文字辨識(OCR)",
+    "source": "synthetic",
+    "image": "B06.png",
+    "question": "According to the sign, what time does the shop close?",
+    "reference": "5 PM",
+    "output": "5PM",
+    "auto_score": 1.0,
+    "new_tokens": 4,
+    "latency_s": 0.278,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "回答準確，標誌顯示關門時間為 5PM。"
+    }
+  },
+  {
+    "id": "B07",
+    "category": "空間關係",
+    "source": "synthetic",
+    "image": "B07.png",
+    "question": "Is the red circle on the left side or the right side of the blue square? Answer left or right.",
+    "reference": "left",
+    "output": "Left.",
+    "auto_score": 1.0,
+    "new_tokens": 3,
+    "latency_s": 0.289,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案正確指出紅色圓圈在藍色正方形的左側。"
+    }
+  },
+  {
+    "id": "B08",
+    "category": "圖表理解",
+    "source": "synthetic",
+    "image": "B08.png",
+    "question": "This is a bar chart with bars A, B, C and D. Which bar is the tallest? Answer with the letter.",
+    "reference": "C",
+    "output": "C",
+    "auto_score": 1.0,
+    "new_tokens": 2,
+    "latency_s": 0.199,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案正確地指出了最高柱子是 C。"
+    }
+  },
+  {
+    "id": "B09",
+    "category": "視覺數學",
+    "source": "synthetic",
+    "image": "B09.png",
+    "question": "Solve the math problem shown in the image. Answer with a number.",
+    "reference": "19",
+    "output": "12 + 7 = 25",
+    "auto_score": 0.0,
+    "new_tokens": 11,
+    "latency_s": 0.935,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖片中的數學題是 12 + 7 = ?，正確答案應為 19，候選答案回答 25 是錯誤的。"
+    }
+  },
+  {
+    "id": "B10",
+    "category": "視覺推理",
+    "source": "synthetic",
+    "image": "B10.png",
+    "question": "Which is the largest digit shown in the image? Answer with a number.",
+    "reference": "8",
+    "output": "3",
+    "auto_score": 0.0,
+    "new_tokens": 3,
+    "latency_s": 0.307,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖片中最大的數字是8，而候選答案回答了3，這是錯誤的。"
+    }
+  },
+  {
+    "id": "B11",
+    "category": "情境分類",
+    "source": "synthetic",
+    "image": "B11.png",
+    "question": "This is a traffic light. Which light is currently on: red, yellow or green?",
+    "reference": "green（下方綠燈亮）",
+    "output": "Red.",
+    "auto_score": 0.0,
+    "new_tokens": 3,
+    "latency_s": 0.343,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖片中的綠燈亮起，但候選答案回答的是紅燈，明顯錯誤。"
+    }
+  },
+  {
+    "id": "B12",
+    "category": "空間關係",
+    "source": "synthetic",
+    "image": "B12.png",
+    "question": "The image is a 3x3 grid with one yellow cell. Is the yellow cell in the top, middle or bottom row?",
+    "reference": "middle row（第二列最右格）",
+    "output": "Middle.",
+    "auto_score": 1.0,
+    "new_tokens": 3,
+    "latency_s": 0.199,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案正確指出黃色方塊位於中間行。"
+    }
+  },
+  {
+    "id": "B13",
+    "category": "物件存在判斷",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000310196.jpg",
+    "question": "Is there a snowboard in the image? Answer yes or no.",
+    "reference": "yes",
+    "output": "No.",
+    "auto_score": 0.0,
+    "new_tokens": 3,
+    "latency_s": 0.194,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖片中明明有一個人在雪地上滑雪板，候選答案回答「No」是錯誤的。"
+    }
+  },
+  {
+    "id": "B14",
+    "category": "物件存在判斷",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000210789.jpg",
+    "question": "Is there a car in the image? Answer yes or no.",
+    "reference": "no",
+    "output": "Yes.",
+    "auto_score": 0.0,
+    "new_tokens": 3,
+    "latency_s": 0.227,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖片背景中右側有一輛皮卡車（truck），候選答案回答「是」是正確的。"
+    }
+  },
+  {
+    "id": "B15",
+    "category": "物件辨識(選擇題)",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000429109.jpg",
+    "question": "Which of the following objects appears in the image? A) truck B) dining table C) person D) motorcycle Answer with the letter.",
+    "reference": "C) person",
+    "output": "Answer: B",
+    "auto_score": 0.0,
+    "new_tokens": 4,
+    "latency_s": 0.329,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖像中沒有餐桌（dining table），但有多個人物（person）。正確答案應該是 C。"
+    }
+  },
+  {
+    "id": "B16",
+    "category": "物件辨識(選擇題)",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000211674.jpg",
+    "question": "Which of the following objects appears in the image? A) dining table B) vase C) truck D) person Answer with the letter.",
+    "reference": "D) person",
+    "output": "Answer: B",
+    "auto_score": 0.0,
+    "new_tokens": 4,
+    "latency_s": 0.329,
+    "gemini": {
+      "score": 1,
+      "correct": false,
+      "reason": "圖片中有人 (person) 和双層公車，但沒有花瓶 (vase)。候選項 D 才是正確的，而候選項 B 是錯誤的。"
+    }
+  },
+  {
+    "id": "B17",
+    "category": "影像描述",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000458338.jpg",
+    "question": "Describe this image in one or two sentences.",
+    "reference": "圖中確實存在的物件：traffic light, person, car；不存在的物件：bus, dining table, truck",
+    "output": "In this image we can see a car. There are some objects on the car. There are some people in the car. There are some objects on the car. There is a person sitting in the car. There is a person standing in the car. There is a person holding a mobile phone. There is a person holding a mobile phone. There is a person holding a mobile phone. There is a person holding a mobile phone. There is a person holding a mobile phone.",
+    "auto_score": 1.0,
+    "new_tokens": 96,
+    "latency_s": 6.995,
+    "gemini": {
+      "score": 2,
+      "correct": false,
+      "reason": "候選答案包含大量重複且錯誤的描述（如多個人在車內、站立、拿手機等），與實際圖像內容嚴重不符。"
+    }
+  },
+  {
+    "id": "B18",
+    "category": "影像描述",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000283412.jpg",
+    "question": "Describe this image in one or two sentences.",
+    "reference": "圖中確實存在的物件：dog, dining table, bed；不存在的物件：person, chair, book",
+    "output": "In this image we can see a dog on the table. There is a paper on the table. There is a cup on the table.",
+    "auto_score": 1.0,
+    "new_tokens": 29,
+    "latency_s": 2.513,
+    "gemini": {
+      "score": 10,
+      "correct": true,
+      "reason": "候選答案準確地描述了圖片中的主要物件（狗、桌上的紙/報紙、杯子），沒有出現幻覺，且語意清晰。"
+    }
+  },
+  {
+    "id": "B19",
+    "category": "影像描述",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000265719.jpg",
+    "question": "Describe this image in one or two sentences.",
+    "reference": "圖中確實存在的物件：person, spoon, fork；不存在的物件：car, cup, dining table",
+    "output": "In this image we can see a person holding a spoon and a fork. In the background we can see a table, a paper, a cup, a glass, a book, a window, a building, a wall, a door, a floor.",
+    "auto_score": 0.5,
+    "new_tokens": 52,
+    "latency_s": 3.841,
+    "gemini": {
+      "score": 3,
+      "correct": false,
+      "reason": "候選答案包含了圖像中不存在的物件（如 cup, glass, book, door 等），產生了明顯的幻覺。"
+    }
+  },
+  {
+    "id": "B20",
+    "category": "影像描述",
+    "source": "POPE/COCO",
+    "image": "COCO_val2014_000000461331.jpg",
+    "question": "Describe this image in one or two sentences.",
+    "reference": "圖中確實存在的物件：tv, toaster, microwave；不存在的物件：person, book, bottle",
+    "output": "In this image we can see a wall, a poster, a microwave oven, a toaster, a refrigerator, a paper, a poster and a few other objects.",
+    "auto_score": 1.0,
+    "new_tokens": 35,
+    "latency_s": 2.366,
+    "gemini": {
+      "score": 8,
+      "correct": true,
+      "reason": "候選答案準確描述了圖片中的微波爐、烤箱、海報和牆壁等主要物件，但將微波爐或烤箱誤認為 refrigerator（冰箱）的風險較小，整體描述尚可。"
+    }
+  }
+]

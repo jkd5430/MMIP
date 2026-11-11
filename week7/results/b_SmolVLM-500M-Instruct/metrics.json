@@ -1,0 +1,23 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "tag": null,
+  "items": 20,
+  "auto_score": 0.575,
+  "synthetic_auto": 0.6667,
+  "real_auto": 0.4375,
+  "mean_latency_s": 1.047,
+  "elapsed_s": 23.57,
+  "weights_mib": 967.9,
+  "memory": {
+    "samples": 771,
+    "interval_s": 0.02,
+    "avg_allocated_mib": 1007.5,
+    "avg_reserved_mib": 5452.0,
+    "avg_device_used_mib": 6658.6,
+    "peak_allocated_mib": 1114.0,
+    "peak_reserved_mib": 5452.0
+  },
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_mean_score": 5.55,
+  "gemini_correct_rate": 0.5
+}

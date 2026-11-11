@@ -1,0 +1,4 @@
+{
+  "optimized_strategy": "role",
+  "rule": "max auto_accuracy on fp16 (tie: Gemini mean)"
+}

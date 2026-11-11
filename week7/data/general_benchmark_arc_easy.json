@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "Mercury_402144",
+    "question": "Look at the equation. 2H_{2} + O_{2} -> 2H_{2}O What does the equation show?",
+    "choices": [
+      "heat being added to oxygen",
+      "helium mixing with oxygen",
+      "heat combining with oxygen",
+      "hydrogen and oxygen combining"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "MCAS_1999_4_4",
+    "question": "Mount Arenal, a volcano in Costa Rica, is erupting. Heat is being released during the eruption. What is the source of the heat?",
+    "choices": [
+      "The heat comes from the Sun.",
+      "The heat comes from pools of underground water.",
+      "The heat comes from deep within Earth.",
+      "The heat comes from decaying plants and animals."
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_SC_408884",
+    "question": "There are different kinds of muscles in the human body. Each muscle is formed from a group of cells that works together. The main function of a group of muscle cells is to",
+    "choices": [
+      "make oxygen.",
+      "release energy.",
+      "digest nutrients.",
+      "cause movement."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_SC_400306",
+    "question": "A delta at the mouth of a river is the direct result of",
+    "choices": [
+      "runoff from sewage.",
+      "deposition of sediment.",
+      "an ancient glacier that passed through.",
+      "an underground river flowing to the ocean."
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_7267943",
+    "question": "Which of these is the best reason for exercising on space flights?",
+    "choices": [
+      "to increase strength for moving around in the cabin",
+      "to keep from becoming overweight on a space mission",
+      "to minimize the loss of muscle mass due to microgravity",
+      "to ensure that bodily fluids do not tend to collect in the feet"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_SC_409149",
+    "question": "Jesus learned that a space probe named Voyager 1 was launched from Earth in 1977. It will take Voyager 1 more than 500 years to travel 1 light year. What is a light year used to measure in space?",
+    "choices": [
+      "distance",
+      "energy",
+      "force",
+      "time"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7108238",
+    "question": "In the 18th century, smallpox was a common and deadly disease. A country doctor, Edward Jenner, observed that patients working with cattle who contracted a mild disease called cowpox, never came down with the more serious smallpox. When Jenner obtained liquid from cowpox sores and injected it into healthy patients, they became immune to smallpox. What term best describes Jenner's treatment for smallpox?",
+    "choices": [
+      "vaccination",
+      "gene therapy",
+      "chemotherapy",
+      "genetic engineering"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_412701",
+    "question": "The conservation of matter can be demonstrated by using chemical equations. Which chemical equation demonstrates the conservation of matter?",
+    "choices": [
+      "2Sn + 4HNO_{3} -> SnO_{2} + 4NO_{2} + H_{2}O",
+      "I_{2} + 5Cl_{2} + 6H_{2}O -> 2HIO_{3} + 10HCl",
+      "Cl + 4Na -> 4NaCl",
+      "4P + 5HNO_{3} -> 5NO + 3H_{3}PO_{4}"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_SC_401827",
+    "question": "Metals that easily transfer electricity are called",
+    "choices": [
+      "resistors.",
+      "magnets.",
+      "insulators.",
+      "conductors."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_7008103",
+    "question": "The color of a star indicates its",
+    "choices": [
+      "speed.",
+      "volume.",
+      "distance.",
+      "temperature."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "MSA_2012_5_28",
+    "question": "Scientists found evidence of a fish that lived millions of years ago. The fish had features that were possibly used to move on land. This fish is now extinct. What scientific evidence did the scientists most likely find that confirmed the existence of this fish?",
+    "choices": [
+      "a fossil",
+      "a description",
+      "a photograph",
+      "a cave drawing"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7068688",
+    "question": "Topsoil is considered to be most fertile when it has a",
+    "choices": [
+      "low pH level.",
+      "low sand content.",
+      "high organic matter level.",
+      "high parent rock material level."
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "MCAS_2003_8_5",
+    "question": "Which of the following is a necessary condition for a lunar eclipse to occur?",
+    "choices": [
+      "The Moon must be full.",
+      "The Moon must be waxing.",
+      "It must be the beginning of the month.",
+      "It must be winter in the Northern Hemisphere."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_SC_400183",
+    "question": "Eyeglasses help a nearsighted person see as a result of",
+    "choices": [
+      "absorption.",
+      "diffraction.",
+      "reflection.",
+      "refraction."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_7162803",
+    "question": "At an archaeological dig site, scientists, volunteers, and students collect items used by people living hundreds of years ago. To determine the history of the different people who may have lived at the site, which is the best method to classify the recovered items?",
+    "choices": [
+      "by the type of item",
+      "by the size of the item",
+      "by the person who located the item",
+      "by the soil layer where the item was found"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_SC_401613",
+    "question": "A water hose was left running on a pile of dirt. What feature of stream erosion was most likely being demonstrated?",
+    "choices": [
+      "the rate of water flow in a stream",
+      "the time it takes for deposition to occur along a stream",
+      "how layers of rocks and soil are formed along a stream",
+      "how water shapes a stream over time"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_7084315",
+    "question": "When potassium and bromine atoms form chemical bonds, which of these is produced?",
+    "choices": [
+      "an element",
+      "a mixture",
+      "a compound",
+      "a new form of matter"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_190190",
+    "question": "Which of the following has the greatest direct influence on movement of the lithosphere?",
+    "choices": [
+      "the Sun",
+      "the Moon",
+      "Earth's core",
+      "Earth's mantle"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "TIMSS_2003_8_pg99",
+    "question": "Animals and plants are made up of a number of different chemical elements. What happens to all of these elements when animals and plants die?",
+    "choices": [
+      "They die with the animal or plant.",
+      "They evaporate into the atmosphere.",
+      "They are recycled back into the environment.",
+      "They change into different elements."
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_SC_402112",
+    "question": "Students are conducting an investigation to see how sunlight affects the speed of plant growth. They measure the growth of the plant at the end of two weeks. What would be the best way to communicate the results of this investigation?",
+    "choices": [
+      "draw a picture",
+      "make some notes",
+      "make a chart or graph",
+      "tell the science teacher"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "ACTAAP_2012_7_14",
+    "question": "Which layer of the atmosphere contains about 75% of the gasses and almost all of the water vapor?",
+    "choices": [
+      "troposphere",
+      "stratosphere",
+      "mesosphere",
+      "thermosphere"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "MCAS_2006_9_5",
+    "question": "Which of the following explains why elements, such as carbon and oxygen, that are used in organic molecules are not permanently removed from the environment?",
+    "choices": [
+      "They are replenished by sunlight.",
+      "They are cycled through ecosystems.",
+      "They are replaced by volcanic eruptions.",
+      "They are produced constantly from nutrients."
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "MCAS_2004_9_6-v1",
+    "question": "Which of the following is the best example of a wave?",
+    "choices": [
+      "a stone rolling downhill",
+      "a vehicle traveling on a bumpy road",
+      "a string vibrating on a guitar",
+      "a grasshopper jumping up and down occasionally"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_SC_400114",
+    "question": "When water changes from a liquid to a gas and then the steam condenses back to the liquid form, these types of changes are",
+    "choices": [
+      "physical.",
+      "chemical.",
+      "electrical.",
+      "mechanical."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "NYSEDREGENTS_2015_8_21",
+    "question": "Which factor is most likely to cause the number of rabbits living in an area to increase?",
+    "choices": [
+      "less water",
+      "fewer predators",
+      "lack of shelter",
+      "limited food"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "CSZ_2009_8_CSZ30764",
+    "question": "A force of 5 N is required to increase the speed of a box from a rate of 1.0 m/s to 3.0 m/s within 5 s along a level surface. What change would most likely require additional force to produce the same results?",
+    "choices": [
+      "reduce the mass of the box",
+      "increase the mass of the box",
+      "make the surfaces of the box smooth",
+      "make the surface of the floor smooth"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_401583",
+    "question": "A model of an atom includes red marbles for electrons, green marbles for protons, and blue marbles for neutrons. All marbles have a radius of 2 cm. How could the model be changed to represent more properties of an atom?",
+    "choices": [
+      "by using smaller marbles to represent electrons",
+      "by using two marbles to represent each neutron",
+      "by using two differently colored marbles for protons",
+      "by switching the colors of the marbles"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "MCAS_2014_8_19",
+    "question": "Which of the following statements best describes the process of natural selection in a population?",
+    "choices": [
+      "All individuals develop traits to match changes to their environment.",
+      "All individuals learn to adapt to specific changes that occur slowly in their environment.",
+      "Some individuals respond to their environment by mutating to make themselves more likely to survive.",
+      "Some individuals have genetic differences that make them more likely to survive and reproduce in their environment."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_7211505",
+    "question": "Chloroplasts absorb light energy. The function of the chloroplast is to",
+    "choices": [
+      "synthesize sugars.",
+      "synthesize proteins.",
+      "transform sugar into cellular energy.",
+      "transform proteins into useful nutrients."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_400799",
+    "question": "A computer model of an insect population takes into account the following parameters: * available food resources * annual temperature variation * timing of insect reproductive cycles Which additional parameter would most significantly improve the model's accuracy when predicting the insect population size?",
+    "choices": [
+      "decomposers recycling dead insects",
+      "annual variation in oxygen availability",
+      "activities of predators preying on insects",
+      "variation in barometric pressure"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "TIMSS_2011_8_pg98",
+    "question": "What is the chemical formula for carbon dioxide?",
+    "choices": [
+      "CO",
+      "CO2",
+      "C",
+      "O2"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "NYSEDREGENTS_2008_8_2",
+    "question": "Running to escape danger is an action that requires the nervous system to coordinate the interaction of which two body systems?",
+    "choices": [
+      "digestive and endocrine",
+      "muscular and skeletal",
+      "reproductive and excretory",
+      "circulatory and digestive"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_SC_415338",
+    "question": "The Sun releases light and heat energy that cause changes on Earth. How does the Sun's energy change water?",
+    "choices": [
+      "The energy makes liquid water freeze.",
+      "The energy makes water vapor from liquid water.",
+      "The energy makes clouds release rain.",
+      "The energy makes water collect into puddles."
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "AIMS_2008_4_18",
+    "question": "Which of the following contains salt water?",
+    "choices": [
+      "oceans",
+      "raindrops",
+      "groundwater",
+      "polar icecaps"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7041930",
+    "question": "In what respect are protons and electrons always equal?",
+    "choices": [
+      "mass number",
+      "kinetic energy",
+      "sign of charge",
+      "magnitude of charge"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_SC_402258",
+    "question": "In an experiment, water and salt are mixed together. What is the best way to separate the salt from the water?",
+    "choices": [
+      "filter the salt",
+      "freeze the mixture",
+      "evaporate the water",
+      "pour the water out of the container"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_7001873",
+    "question": "Neon (Ne), argon (Ar), and krypton (Kr) are in the same column on the Periodic Table of the Elements. What characteristic do these elements have in common?",
+    "choices": [
+      "atomic mass",
+      "negative electrical charge",
+      "number of neutrons",
+      "full valence electron shells"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_SC_413242",
+    "question": "How does the Sun most affect the water cycle?",
+    "choices": [
+      "The Sun causes the ocean water to evaporate.",
+      "The Sun creates water droplets in the clouds.",
+      "The Sun forces water to drain back into the ocean.",
+      "The Sun makes the clouds produce precipitation."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7210630",
+    "question": "Which of these includes Earth?",
+    "choices": [
+      "the asteroid belt",
+      "the Andromeda Galaxy",
+      "the solar system",
+      "the Eagle Nebula"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_7200200",
+    "question": "Elizabeth uses a specific type of whistle to call her dogs. The noise made by the whistle is heard by the dogs but cannot be heard by the human ear. Which statement best describes why humans cannot hear the sound made by the whistle?",
+    "choices": [
+      "The speed of the sound is too fast.",
+      "The amplitude of the sound is too low.",
+      "The frequency of the sound is too high.",
+      "The wavelength of the sound is too long."
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "NYSEDREGENTS_2008_4_23",
+    "question": "One role of a producer in a food chain is to provide",
+    "choices": [
+      "water for plants",
+      "sunlight for plants",
+      "nutrients for animals",
+      "shelter for animals"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_7001348",
+    "question": "A red flowered plant (RR) is crossed with a white flowered plant (WW) and produces plants with pink flowers (RW). If two pink flowered plants are crossed, what color offspring could be produced?",
+    "choices": [
+      "red, white, and pink",
+      "red and white",
+      "pink and red",
+      "pink and white"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "NYSEDREGENTS_2008_4_24",
+    "question": "Which sequence shows the life cycle of some insects?",
+    "choices": [
+      "adult -> pupa -> larva -> egg",
+      "egg -> pupa -> larva -> adult",
+      "larva -> pupa -> egg -> adult",
+      "egg -> larva -> pupa -> adult"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_404987",
+    "question": "In a lab investigation, students had to identify different mineral specimens. Which property is the most reliable for identifying one mineral from another?",
+    "choices": [
+      "texture",
+      "hardness",
+      "crystal shape",
+      "surface color"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_406811",
+    "question": "In animals, female traits are passed down to offspring from",
+    "choices": [
+      "sperm.",
+      "seeds.",
+      "pollen.",
+      "eggs."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_400396",
+    "question": "Which is a trait a human most directly inherits from its parents?",
+    "choices": [
+      "eye color",
+      "musical taste",
+      "career choice",
+      "interest in reading"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "CSZ_2009_8_CSZ30651",
+    "question": "Which of the following compounds is most likely to be part of living organisms?",
+    "choices": [
+      "C?H??O?",
+      "BF?",
+      "MoCl?",
+      "CsI"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_SC_LBS10169",
+    "question": "Which of these occurs when the North Pole is tilted toward the Sun and the United States has the most daylight hours of the year?",
+    "choices": [
+      "summer solstice",
+      "winter solstice",
+      "spring equinox",
+      "fall equinox"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "VASoL_2009_5_34",
+    "question": "Which part of a sunflower plant absorbs water and nutrients?",
+    "choices": [
+      "Roots",
+      "Stems",
+      "Leaves",
+      "Flowers"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7283885",
+    "question": "The human immunodeficiency virus (HIV) causes AIDS. The first known human cases AIDS were in Africa in the late 1950s. Since then, tens of millions of people have died from the disease, and tens of millions more people all over the world are infected. Which term best describes the disease AIDS?",
+    "choices": [
+      "isolated cases",
+      "outbreak",
+      "epidemic",
+      "pandemic"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_7267540",
+    "question": "Which of these natural disasters is least likely to cause major damage to a prairie ecosystem?",
+    "choices": [
+      "a flood",
+      "a tornado",
+      "a hurricane",
+      "an earthquake"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_SC_406012",
+    "question": "The nervous system consists of the brain, spinal cord, and nerves that run throughout the entire body. Which of these is one function of the nervous system?",
+    "choices": [
+      "supports body posture",
+      "controls body functions",
+      "supplies the blood with oxygen",
+      "carries blood to and from the heart"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_7217595",
+    "question": "A plover bird eats bits of food that become stuck in a crocodile's teeth without being hurt. The crocodile gets its teeth cleaned and the bird gets food. Which type of relationship exists between the bird and the crocodile?",
+    "choices": [
+      "mutualism",
+      "commensalism",
+      "parasitism",
+      "phototropism"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "NCEOGA_2013_8_56",
+    "question": "What process is most responsible for the extinction of most species of plants and animals that have lived on Earth?",
+    "choices": [
+      "gene mutation",
+      "environmental changes",
+      "selective breeding",
+      "decrease in reproduction"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "MEA_2014_5_15",
+    "question": "Which type of organism is made of one cell?",
+    "choices": [
+      "trees",
+      "bacteria",
+      "fern",
+      "fish"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_7026530",
+    "question": "It is hypothesized that in the next 200 years, the lowest land areas on Earth could be submerged beneath rising oceans. Which climate change would most likely cause this to occur?",
+    "choices": [
+      "global warming",
+      "decreased winds",
+      "the start of an ice age",
+      "increased desertification"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_403937",
+    "question": "A student investigates the effect of temperature on the distance a caterpillar travels in one minute. The student performs the investigation at four different times of day using one caterpillar. This experiment could be improved if the student",
+    "choices": [
+      "uses more than one caterpillar.",
+      "performs the investigation on a wet surface.",
+      "uses earthworms instead of caterpillars.",
+      "performs the investigation at the same time on four days."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "TIMSS_2003_4_pg20",
+    "question": "What will most likely affect your adult height?",
+    "choices": [
+      "The height of your parents",
+      "The height of your brothers and sisters",
+      "Your hair color",
+      "Your weight"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "MCAS_2000_8_20",
+    "question": "Which is not a significant reason why people are living longer today than 100 years ago?",
+    "choices": [
+      "development of sugar substitutes",
+      "development of medicines",
+      "better health care",
+      "better nutrition"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7057330",
+    "question": "Tooth decay is an infection that causes deterioration of the protective enamel on teeth, resulting in damage. Tooth decay is most likely caused by",
+    "choices": [
+      "bacteria.",
+      "acidic food.",
+      "allergies.",
+      "genetic defects."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "NYSEDREGENTS_2012_8_15",
+    "question": "Which process involves choosing certain organisms to reproduce with one another in order to pass on specific, desirable traits to their offspring?",
+    "choices": [
+      "selective breeding",
+      "asexual reproduction",
+      "resource acquisition",
+      "natural selection"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7220483",
+    "question": "Some jet airplanes fly in a layer of the atmosphere where temperature generally increases with altitude. What is this layer of the atmosphere?",
+    "choices": [
+      "mesosphere",
+      "stratosphere",
+      "thermosphere",
+      "troposphere"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_7094395",
+    "question": "Last year Steve was shorter than his brother. This year Steve is taller than his brother. What cell process is directly responsible for Steve's growth?",
+    "choices": [
+      "diffusion",
+      "mitosis",
+      "osmosis",
+      "respiration"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_SC_405881",
+    "question": "Recycling is important to the environment because it",
+    "choices": [
+      "is a good way to earn money.",
+      "produces more carbon dioxide for plants.",
+      "decreases the amount of natural resources.",
+      "is a way of conserving nonrenewable resources."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "MCAS_2000_8_24",
+    "question": "Which is the best evidence for the theory of continental drift?",
+    "choices": [
+      "the appearance of volcanoes at the boundaries where plates collide",
+      "earthquakes at boundaries where one plate slides past another",
+      "cases where a species exists in only one isolated place",
+      "fossils of the same species found on widely separated continents"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "ACTAAP_2010_7_17",
+    "question": "Which is an effect that cities have on the weather?",
+    "choices": [
+      "Small numbers of plants cause rain to fall more often.",
+      "Large numbers of houses cause the wind to be stronger.",
+      "Small areas of open water cause fog to be more common.",
+      "Large areas of pavement cause the temperature to be hotter."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "MDSA_2012_8_35",
+    "question": "Use the information below to answer the question. The human body is composed of different systems made of specialized cells, tissues, and organs. Each of these structures has a specific function that aids in the survival of the human species. Which organs are used in reproduction?",
+    "choices": [
+      "brain, spinal cord, and eyes",
+      "lungs, esophagus, and heart",
+      "mouth, stomach, and gallbladder",
+      "ovaries, uterus, and fallopian tubes"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "NAEP_2005_8_S13+8",
+    "question": "Which is an example of water condensing? 1.",
+    "choices": [
+      "puddle disappearing on a hot summer afternoon",
+      "Sweat forming on your forehead after you do a lot of exercise",
+      "Ice cubes melting when you put them out in the sun",
+      "Dew forming on plants during a cold night"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_7008960",
+    "question": "During a collision, a seat belt slows the speed of a crash dummy. What is the direction of the net force exerted by the seat belt compared to the direction of the crash dummy's motion?",
+    "choices": [
+      "in the same direction",
+      "in a vertical direction",
+      "in a downward direction",
+      "in the opposite direction"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "NAEP_2005_4_S12+7",
+    "question": "Where does water in a lake get most of its energy to evaporate?",
+    "choices": [
+      "The sun heating the lake",
+      "Green plants living in the lake",
+      "Streams entering the lake",
+      "Cold springs under the lake"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "NYSEDREGENTS_2008_4_21",
+    "question": "The leaves of a tree change color in the fall. This is an example of a tree",
+    "choices": [
+      "completing its life cycle",
+      "preparing for migration",
+      "responding to its environment",
+      "beginning hibernation"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "NYSEDREGENTS_2015_4_15",
+    "question": "Volume and mass are properties of",
+    "choices": [
+      "friction",
+      "light",
+      "matter",
+      "sound"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_184240",
+    "question": "Which event below involves a constructive force?",
+    "choices": [
+      "earthquake",
+      "volcanic eruption",
+      "flood",
+      "wind storm"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "VASoL_2007_5_31",
+    "question": "The wind helps many plants reproduce by ___.",
+    "choices": [
+      "cooling the plants",
+      "giving the plants moisture",
+      "spreading the plants' pollen",
+      "strengthening the plants' root systems"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_7100748",
+    "question": "What type of galaxy most likely can be described as a large, flat disk surrounded by arms of stars and dust?",
+    "choices": [
+      "elliptical",
+      "irregular",
+      "ring",
+      "spiral"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "MCAS_1999_4_10",
+    "question": "An animal that has thick fur, webbed feet, and blubber would probably live in the",
+    "choices": [
+      "Arctic Ocean.",
+      "Amazon Rain Forest.",
+      "Intracoastal Waterway, Florida.",
+      "Mojave Desert, California."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_SC_400610",
+    "question": "Evidence of organisms that lived on Earth a long time ago would most likely be found in",
+    "choices": [
+      "crystals.",
+      "lava.",
+      "sedimentary rock.",
+      "metamorphic rock."
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "MCAS_2010_8_12008",
+    "question": "What is the smallest unit of a chemical compound that still has the properties of that compound?",
+    "choices": [
+      "a nucleus",
+      "a molecule",
+      "an element",
+      "an atom"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_7027108",
+    "question": "Which event or principle cannot have its validity directly tested by laboratory experiment?",
+    "choices": [
+      "the Big Bang Theory",
+      "the Conservation of Energy",
+      "the Periodicity of Element Properties",
+      "the Acceleration of Objects due to Gravity"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_SC_LBS10939",
+    "question": "Centuries ago, people used their knowledge of the stars to",
+    "choices": [
+      "navigate ships.",
+      "study the weather.",
+      "predict volcanic eruptions.",
+      "map the Earth's surface."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "MCAS_2006_5_1",
+    "question": "In the water cycle, rain, snow, or sleet falling to the ground is a form of",
+    "choices": [
+      "precipitation.",
+      "condensation.",
+      "evaporation.",
+      "transpiration."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "VASoL_2010_3_13",
+    "question": "The teeth of a carnivore are MOSTLY -",
+    "choices": [
+      "pointed",
+      "rounded",
+      "wide",
+      "flat"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_7210350",
+    "question": "An increase of carbon dioxide in Earth's atmosphere is most likely to have which effect?",
+    "choices": [
+      "decreased variations in day length",
+      "increased average air temperature",
+      "increased burn rate for incoming meteoroids",
+      "decreased rate of ozone layer destruction"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_7219520",
+    "question": "A birdwatcher wants to identify an eastern bluebird. What feature of a bird should the birdwatcher evaluate first to identify an eastern bluebird?",
+    "choices": [
+      "beak shape",
+      "eye position",
+      "feather pattern",
+      "tail-feather length"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "NYSEDREGENTS_2008_4_17",
+    "question": "In order to survive, all animals need",
+    "choices": [
+      "heat, water, and soil",
+      "sunlight, soil, and heat",
+      "sunlight, air, and food",
+      "food, water, and air"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "AKDE&ED_2008_8_31",
+    "question": "Which statement explains why ducklings follow their mother when swimming across a pond?",
+    "choices": [
+      "Survival behavior is acquired by interaction with the parent duck.",
+      "Survival behavior is learned by interacting with their environment.",
+      "Inherited behavior is genetically obtained through their environment.",
+      "Inherited behavior is genetically passed on from parents to offspring."
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_SC_416171",
+    "question": "How does sweat on the skin help the body?",
+    "choices": [
+      "Sweat stops sunburn.",
+      "Sweat cools the body.",
+      "Sweat feeds the skin.",
+      "Sweat heals cuts."
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_7025095",
+    "question": "Sediment that is deposited on a beach may come from a local source or be transported by which action?",
+    "choices": [
+      "swash",
+      "rip currents",
+      "river currents",
+      "longshore drift"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "NYSEDREGENTS_2015_4_6",
+    "question": "Which unit of measurement should be used to describe the  mass of an apple?",
+    "choices": [
+      "gram",
+      "liter",
+      "minute",
+      "meter"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_SC_414087",
+    "question": "Some pea plants always have peas with smooth skin. Other pea plants always have peas with wrinkled skin. How can a student best predict which kind of pea will grow from a seed that is planted?",
+    "choices": [
+      "by checking the amount of water in the soil",
+      "by checking how often the pea plant receives sunlight",
+      "by checking how much space the plant will have to grow",
+      "by checking the type of peas growing on the parent plants"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_SC_401264",
+    "question": "The vertical axis on a graph is the y-axis. What is most likely placed along the y-axis?",
+    "choices": [
+      "element symbols",
+      "negative numbers",
+      "dependent variables",
+      "independent variables"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_SC_LBS10901",
+    "question": "Which of the following is the most basic need for a plant?",
+    "choices": [
+      "shade",
+      "heat",
+      "water",
+      "sand"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_400099",
+    "question": "When humans first began to grow crops, which of these most likely contributed to the extinction of native animal species?",
+    "choices": [
+      "pollution",
+      "climate change",
+      "habitat destruction",
+      "tectonic plate motion"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "Mercury_LBS10254",
+    "question": "Which of the following shows the correct sequence of inventions?",
+    "choices": [
+      "printing press -> microscope -> telephone",
+      "television -> automobile -> microwave",
+      "airplane -> microphone -> radio",
+      "Doppler radar -> microphone -> telescope"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_SC_408039",
+    "question": "Jamal lives in the Northern Hemisphere. Which season is it when the Northern Hemisphere is pointed away from the Sun?",
+    "choices": [
+      "fall",
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "Mercury_7248290",
+    "question": "Which activity is an important function of nucleases?",
+    "choices": [
+      "repairing the double strand of DNA",
+      "concentrating RNA into a nucleolus",
+      "maintaining homeostasis of nucleoplasm",
+      "dissolving the nuclear membrane during mitosis"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "MCAS_2011_8_17692",
+    "question": "Which of the following is produced when two or more elements combine in a chemical reaction?",
+    "choices": [
+      "atom",
+      "compound",
+      "mixture",
+      "solution"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "Mercury_185500",
+    "question": "A ball rolls across the floor and slows down to a stop. Which force caused the ball to slow down?",
+    "choices": [
+      "friction",
+      "gravity",
+      "magnetic",
+      "inertia"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "Mercury_402092",
+    "question": "Which is not an inherited trait in humans?",
+    "choices": [
+      "blue eyes",
+      "long fingers",
+      "calloused hands",
+      "attached earlobes"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "TIMSS_2011_4_pg7",
+    "question": "What do birds, bats and butterflies have in common?",
+    "choices": [
+      "feathers",
+      "hair",
+      "internal skeleton",
+      "wings"
+    ],
+    "answer": "D"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "parameters": 507482304,
+  "dtype": "torch.float16",
+  "sample_output": "The image depicts a green square with a solid color fill. The square is positioned in the center of the image and is perfectly centered. The square has a uniform, solid color, and no gradients or patterns. The color is a bright green, which is likely a shade of green that is commonly used in nature or for",
+  "latency_s": 4.048
+}

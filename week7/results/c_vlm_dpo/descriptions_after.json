@@ -1,0 +1,404 @@
+[
+  {
+    "image": "COCO_val2014_000000042190.jpg",
+    "output": "The image depicts a person engaged in water skiing on a body of water, likely a lake or a river. The individual is wearing a helmet, which is a safety accessory to protect against head injuries in case of falls. The person is also wearing a wetsuit, which is a garment designed to provide thermal insulation and protection against cold water.\n\nThe skier is holding onto a rope, which is attached to a boat or a similar structure. The rope is connected to",
+    "present": [
+      "snowboard",
+      "person",
+      "surfboard"
+    ],
+    "absent": [
+      "skis",
+      "car",
+      "umbrella"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000553165.jpg",
+    "output": "The image depicts a serene beach scene with a calm sea and a clear sky. The beach is predominantly sandy, with gentle waves gently lapping at the shore. The sand appears soft and undisturbed, suggesting a well-maintained beach.\n\nIn the foreground, there is a small, wooden boat resting on the sand. The boat is simple in design, with a flat bottom and a rounded top. It is anchored to the shore, indicating that it is not actively moving.",
+    "present": [
+      "bird",
+      "person",
+      "boat"
+    ],
+    "absent": [
+      "handbag",
+      "car",
+      "chair"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000170517.jpg",
+    "output": "The image depicts a scene on a wet street, likely during a rainy day. The primary focus is on a person walking with a dog, both of which are on a leash. The person is dressed in dark clothing, including a black jacket and dark pants, which suggests it might be cold or that they are in a colder environment. The dog is a large breed, possibly a German Shepherd or a similar breed, as indicated by the harness around its neck. The dog is",
+    "present": [
+      "dog",
+      "person",
+      "car"
+    ],
+    "absent": [
+      "truck",
+      "dining table",
+      "bus"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000498759.jpg",
+    "output": "The image depicts a close-up view of a person riding a skateboard on a smooth, asphalt surface. The skateboard is positioned at a slight angle, with the front of the board slightly tilted to the left. The person is wearing a helmet, which is not visible in the image. The skateboard has a standard deck with four wheels, which are visible in the foreground. The wheels are black and appear to be made of rubber. The deck is light-colored,",
+    "present": [
+      "person",
+      "skateboard",
+      "car"
+    ],
+    "absent": [
+      "dining table",
+      "bicycle",
+      "truck"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000360600.jpg",
+    "output": "The image depicts a scene of a person grilling a meal outdoors. The individual is holding a pair of scissors in their right hand, which is positioned above a plate containing a partially sliced piece of what appears to be a cheese and meat dish. The dish is on a round, ceramic plate with a brownish-yellow color. The plate is placed on a grill, which is visible in the background.\n\nThe person is wearing a dark-colored jacket and a pair of dark-",
+    "present": [
+      "person",
+      "fork",
+      "knife"
+    ],
+    "absent": [
+      "car",
+      "dining table",
+      "spoon"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000031773.jpg",
+    "output": "The image depicts a workspace setup with several objects arranged on a desk. The desk appears to be made of a light-colored material, possibly wood or laminate, and has a white finish. The desk is rectangular and has a smooth, clean surface.\n\nOn the left side of the desk, there is a window with a white curtain. The window is covered with a white blind, which is partially open, allowing some light to enter the room. The window has a",
+    "present": [
+      "tv",
+      "person",
+      "mouse"
+    ],
+    "absent": [
+      "chair",
+      "car",
+      "cell phone"
+    ],
+    "hallucinated": [],
+    "grounded_score": 0.5
+  },
+  {
+    "image": "COCO_val2014_000000500257.jpg",
+    "output": "The image depicts a scene inside a large, modern airport terminal. The focus is on a trolley, which is a type of vehicle used for transporting luggage and other items. The trolley is loaded with various items, including a large, green suitcase and a smaller, white suitcase. The suitcase is positioned in the center of the trolley, and the smaller suitcase is positioned to the right of it.\n\nThe trolley is being driven by a person",
+    "present": [
+      "tv",
+      "backpack",
+      "person"
+    ],
+    "absent": [
+      "dining table",
+      "handbag",
+      "car"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000574057.jpg",
+    "output": "The image depicts a view of a train compartment, likely from the perspective of a passenger sitting on the left side. The train is moving through a rural area, as evidenced by the expansive field visible through the window. The window is open, allowing a clear view of the landscape beyond. The landscape is characterized by a large, open field with a few scattered trees and a few patches of grass. The sky is clear, suggesting good weather conditions.\n\nThe train compartment is furnished",
+    "present": [
+      "car",
+      "train",
+      "bed"
+    ],
+    "absent": [
+      "person",
+      "truck",
+      "book"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000456178.jpg",
+    "output": "The image depicts a clock tower situated on a street corner. The clock tower is prominently featured and stands tall, with a rectangular shape and a dark, metallic finish. The clock face is round and white, with a black border around it. The hands of the clock are black and white, indicating the time as 1:15.\n\nThe clock tower is surrounded by a number of buildings, which are modern and tall, with a variety of architectural styles. The buildings",
+    "present": [
+      "traffic light",
+      "truck",
+      "clock"
+    ],
+    "absent": [
+      "bus",
+      "motorcycle",
+      "chair"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000565941.jpg",
+    "output": "The image depicts a scene in what appears to be a casual indoor setting, likely a café or a small restaurant. The focal point of the image is a table with a white tablecloth, on which a person is seated and holding a large, frosted, white frosted cake. The cake is topped with white icing and has a few small decorations, including a few small white flowers. The person is wearing a light blue short-sleeved shirt and dark green pants",
+    "present": [
+      "person",
+      "bottle",
+      "dining table"
+    ],
+    "absent": [
+      "car",
+      "spoon",
+      "laptop"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000485564.jpg",
+    "output": "The image depicts a scene from a soccer match, specifically a soccer game in progress. The primary focus is on two female soccer players, one of whom is in the foreground and the other in the background. Both players are engaged in the game, with the player in the foreground actively kicking the ball towards the goal, while the player in the background is either defending or preparing to react to the ball.\n\nThe player in the foreground is wearing a bright orange soccer uniform, which",
+    "present": [
+      "car",
+      "person",
+      "sports ball"
+    ],
+    "absent": [
+      "truck",
+      "dining table",
+      "tennis racket"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000454642.jpg",
+    "output": "The image depicts a street scene with several key elements that provide a comprehensive view of the urban environment. Here is a detailed description of the image:\n\n### Street Layout and Surroundings\n- **Street**: The street is paved and appears to be in good condition, with a clear and well-maintained surface.\n- **Vehicles**: There are several vehicles parked along the street, including a few motorcycles and a few cars. The vehicles are parked in a line",
+    "present": [
+      "truck",
+      "person",
+      "motorcycle"
+    ],
+    "absent": [
+      "traffic light",
+      "dining table",
+      "bicycle"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000205729.jpg",
+    "output": "The image depicts a group of people hiking on a snow-covered mountain. The scene is set in a mountainous environment, with snow-laden slopes and rocky terrain. The sky is clear, with a bright sun shining, indicating that it is a sunny day. The sun's rays are reflected in the snow, creating a bright, sparkling effect.\n\nIn the foreground, there are several hikers, all dressed in warm clothing, including jackets, hats, and gloves. They",
+    "present": [
+      "backpack",
+      "person",
+      "skis"
+    ],
+    "absent": [
+      "handbag",
+      "car",
+      "snowboard"
+    ],
+    "hallucinated": [],
+    "grounded_score": 0.5
+  },
+  {
+    "image": "COCO_val2014_000000424792.jpg",
+    "output": "The image depicts a close-up view of a glass vase placed on a dark surface. The vase is cylindrical and has a slightly flared rim, with a narrow neck that extends to the top. The glass is clear and reflects a light source, creating a luminous effect on the surrounding area.\n\nThe vase is adorned with a purple ribbon tied around its neck. The ribbon is tied in a simple knot, with the ends hanging down slightly, creating a decorative element. The",
+    "present": [
+      "couch",
+      "chair",
+      "vase"
+    ],
+    "absent": [
+      "person",
+      "dining table",
+      "potted plant"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000329717.jpg",
+    "output": "The image depicts a young child seated on a small, round, black suitcase. The child is facing the camera with a slightly puzzled expression. The suitcase is positioned on a speckled, light-colored surface, possibly a countertop or a floor. The child is dressed in a light-colored, short-sleeved shirt and a plaid, short-sleeved shirt. The plaid shirt has a pattern of horizontal lines, and the child's hair",
+    "present": [
+      "person",
+      "suitcase",
+      "handbag"
+    ],
+    "absent": [
+      "car",
+      "backpack",
+      "dining table"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000012333.jpg",
+    "output": "The image depicts a young girl performing a horse performance in a large arena. The girl is standing on a white horse, which is being ridden by a trainer. The horse is standing on its hind legs, with its front legs in the air, and its mane is flowing in the wind. The girl is wearing a black harness and a black riding helmet, which is standard attire for horse performances.\n\nIn the background, there is a fence that separates the arena from",
+    "present": [
+      "chair",
+      "person",
+      "horse"
+    ],
+    "absent": [
+      "dining table",
+      "car",
+      "dog"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000480122.jpg",
+    "output": "The image depicts a well-organized kitchen scene with a focus on a wooden dining table and several chairs arranged around it. The table is rectangular and has a smooth, polished surface, suggesting it is made of a durable material like wood or laminate. The chairs are evenly spaced around the table, with each chair having a simple, straightforward design with a backrest and four legs. The chairs are of a similar color and style, contributing to the overall homely and inviting atmosphere of",
+    "present": [
+      "banana",
+      "spoon",
+      "bowl"
+    ],
+    "absent": [
+      "person",
+      "cup",
+      "sandwich"
+    ],
+    "hallucinated": [],
+    "grounded_score": 0.5
+  },
+  {
+    "image": "COCO_val2014_000000515904.jpg",
+    "output": "The image depicts a well-organized bathroom with a modern and clean design. The room is divided into several distinct sections, each with its own unique features. \n\nStarting from the left side of the image, there is a large, rectangular sink with a white ceramic basin and a white faucet. The sink is placed on a light-colored countertop, which is partially visible. Above the sink, there is a window with a white frame, allowing natural light to enter the room",
+    "present": [
+      "vase",
+      "sink",
+      "potted plant"
+    ],
+    "absent": [
+      "dining table",
+      "bottle",
+      "person"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000437347.jpg",
+    "output": "The image depicts a street scene with two individuals engaged in what appears to be a casual, leisurely activity. The primary focus is on the two people, who are positioned on the left side of the image. They are dressed in casual clothing, suggesting a relaxed and leisurely atmosphere.\n\nThe person on the left is wearing a white shirt and dark pants, while the person on the right is wearing a light-colored shirt and dark pants. Both individuals are wearing helmets,",
+    "present": [
+      "baseball glove",
+      "person",
+      "sports ball"
+    ],
+    "absent": [
+      "baseball bat",
+      "car",
+      "tennis racket"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000354229.jpg",
+    "output": "The image depicts a bus parked on a narrow street. The bus is a standard-sized vehicle with a long, rectangular body and a flat roof. It has a few windows along its side, and the front of the bus features a large, rectangular windshield with a few small, circular windows. The bus is painted in a dark color, possibly black or dark gray, and has a logo on its front that appears to be a stylized letter \"C\" with a small circle",
+    "present": [
+      "person",
+      "car",
+      "bus"
+    ],
+    "absent": [
+      "dining table",
+      "truck",
+      "traffic light"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000538236.jpg",
+    "output": "The image depicts a display of pastries, specifically croissants, arranged on a wooden surface. The croissants are golden brown and appear to be freshly baked, indicating a high level of quality and freshness. They are cut into various shapes, suggesting they are likely to be individually wrapped or individually served. The croissants are presented in a neat and orderly fashion, with each one clearly visible and distinct from the others.\n\nIn the background, there are other pastries and",
+    "present": [
+      "person",
+      "dining table",
+      "handbag"
+    ],
+    "absent": [
+      "car",
+      "cup",
+      "backpack"
+    ],
+    "hallucinated": [],
+    "grounded_score": 0.5
+  },
+  {
+    "image": "COCO_val2014_000000236865.jpg",
+    "output": "The image depicts a young girl standing on a paved sidewalk in what appears to be a residential neighborhood. The girl is in the foreground, facing the camera, with her body slightly turned to the right. She has short, dark hair and is wearing a black floral dress with short sleeves. The dress has a floral pattern with white and light green flowers, and it appears to be made of a lightweight fabric suitable for casual wear.\n\nThe girl is holding a red frisbee",
+    "present": [
+      "person",
+      "orange",
+      "car"
+    ],
+    "absent": [
+      "dining table",
+      "bowl",
+      "truck"
+    ],
+    "hallucinated": [],
+    "grounded_score": 0.5
+  },
+  {
+    "image": "COCO_val2014_000000217397.jpg",
+    "output": "The image depicts a scene of two individuals engaged in a conversation at a restaurant. The setting appears to be a casual dining environment, with a table covered with a white tablecloth and a plate of food prominently displayed. The plate contains a salad with a variety of vegetables, including lettuce, tomatoes, cucumbers, and onions. The salad is dressed with a light vinaigrette, and there are two glasses of wine on the table, one of which is a bottle of \"B",
+    "present": [
+      "person",
+      "wine glass",
+      "bottle"
+    ],
+    "absent": [
+      "car",
+      "cup",
+      "spoon"
+    ],
+    "hallucinated": [],
+    "grounded_score": 1.0
+  },
+  {
+    "image": "COCO_val2014_000000060213.jpg",
+    "output": "The image depicts a neatly made hotel room with a bed as the central focus. The bed is covered with a white comforter and has a few pillows on it. There is a small bag placed on the bed, which appears to be made of a soft material. The bed is positioned against a wall that has a wooden headboard and a light-colored wall.\n\nTo the right of the bed, there is a small table with a lamp on it. The lamp",
+    "present": [
+      "backpack",
+      "bed",
+      "book"
+    ],
+    "absent": [
+      "person",
+      "dining table",
+      "tv"
+    ],
+    "hallucinated": [
+      "dining table"
+    ],
+    "grounded_score": 0.5
+  },
+  {
+    "image": "COCO_val2014_000000054025.jpg",
+    "output": "The image depicts a bustling urban scene featuring a bus driving on a busy road. The bus is prominently positioned in the foreground, with its white and blue color scheme dominating the scene. The bus has a large, rectangular sign on its side, which appears to be advertising a specific service or destination. The sign is white with blue text, and it likely indicates the route or destination of the bus.\n\nThe bus is moving towards the right side of the image, and it appears",
+    "present": [
+      "traffic light",
+      "person",
+      "backpack"
+    ],
+    "absent": [
+      "truck",
+      "dining table",
+      "skis"
+    ],
+    "hallucinated": [],
+    "grounded_score": 0.5
+  }
+]

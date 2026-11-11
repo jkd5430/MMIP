@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "strategy": "cot",
+  "strategy_desc": "Chain-of-Thought：逐步推理並以「最終答案：」收尾",
+  "precision": "fp16",
+  "items": 20,
+  "auto_accuracy": 0.75,
+  "total_new_tokens": 1127,
+  "tokens_per_s": 17.79,
+  "mean_latency_s": 3.159,
+  "weights_mib": 2944.4,
+  "memory": {
+    "samples": 2075,
+    "interval_s": 0.02,
+    "avg_allocated_mib": 2958.9,
+    "avg_reserved_mib": 3182.0,
+    "avg_device_used_mib": 4376.6,
+    "peak_allocated_mib": 2966.2,
+    "peak_reserved_mib": 3182.0
+  },
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_mean_score": 4.9,
+  "gemini_correct_rate": 0.45
+}

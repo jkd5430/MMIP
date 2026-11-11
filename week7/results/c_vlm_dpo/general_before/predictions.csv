@@ -1,0 +1,21 @@
+﻿id,category,source,image,question,reference,output,auto_score,new_tokens,latency_s
+B01,計數,synthetic,B01.png,How many red circles are in the image? Answer with a number.,5,5.,1.0,4,0.27
+B02,計數,synthetic,B02.png,How many blue squares are in the image? Answer with a number.,3（另有 2 個紅色圓形為干擾）,4.,0.0,4,0.257
+B03,顏色辨識,synthetic,B03.png,What color is the large square? Answer with one word.,green,Green.,1.0,3,0.249
+B04,形狀辨識,synthetic,B04.png,What shape is shown in the image? Answer with one word.,triangle,Triangle.,1.0,3,0.24
+B05,文字辨識(OCR),synthetic,B05.png,What text is written in the image?,MMIP 2026,MMIP 2026,1.0,8,0.54
+B06,文字辨識(OCR),synthetic,B06.png,"According to the sign, what time does the shop close?",5 PM,5PM,1.0,4,0.287
+B07,空間關係,synthetic,B07.png,Is the red circle on the left side or the right side of the blue square? Answer left or right.,left,Left.,1.0,3,0.22
+B08,圖表理解,synthetic,B08.png,"This is a bar chart with bars A, B, C and D. Which bar is the tallest? Answer with the letter.",C,C,1.0,2,0.149
+B09,視覺數學,synthetic,B09.png,Solve the math problem shown in the image. Answer with a number.,19,12 + 7 = 25,0.0,11,0.694
+B10,視覺推理,synthetic,B10.png,Which is the largest digit shown in the image? Answer with a number.,8,3,0.0,3,0.217
+B11,情境分類,synthetic,B11.png,"This is a traffic light. Which light is currently on: red, yellow or green?",green（下方綠燈亮）,Red.,0.0,3,0.215
+B12,空間關係,synthetic,B12.png,"The image is a 3x3 grid with one yellow cell. Is the yellow cell in the top, middle or bottom row?",middle row（第二列最右格）,Middle.,1.0,3,0.214
+B13,物件存在判斷,POPE/COCO,COCO_val2014_000000310196.jpg,Is there a snowboard in the image? Answer yes or no.,yes,No.,0.0,3,0.211
+B14,物件存在判斷,POPE/COCO,COCO_val2014_000000210789.jpg,Is there a car in the image? Answer yes or no.,no,Yes.,0.0,3,0.223
+B15,物件辨識(選擇題),POPE/COCO,COCO_val2014_000000429109.jpg,Which of the following objects appears in the image? A) truck B) dining table C) person D) motorcycle Answer with the letter.,C) person,Answer: B,0.0,4,0.279
+B16,物件辨識(選擇題),POPE/COCO,COCO_val2014_000000211674.jpg,Which of the following objects appears in the image? A) dining table B) vase C) truck D) person Answer with the letter.,D) person,Answer: B,0.0,4,0.269
+B17,影像描述,POPE/COCO,COCO_val2014_000000458338.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：traffic light, person, car；不存在的物件：bus, dining table, truck",In this image we can see a car. There are some objects on the car. There are some people in the car. There are some objects on the car. There is a person sitting in the car. There is a person standing in the car. There is a person holding a mobile phone. There is a person holding a mobile phone. There is a person holding a mobile phone. There is a person holding a mobile phone. There is a person holding a mobile phone.,1.0,96,5.605
+B18,影像描述,POPE/COCO,COCO_val2014_000000283412.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：dog, dining table, bed；不存在的物件：person, chair, book",In this image we can see a dog on the table. There is a paper on the table. There is a cup on the table.,1.0,29,1.951
+B19,影像描述,POPE/COCO,COCO_val2014_000000265719.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：person, spoon, fork；不存在的物件：car, cup, dining table","In this image we can see a person holding a spoon and a fork. In the background we can see a table, a paper, a cup, a glass, a book, a window, a building, a wall, a door, a floor.",0.5,52,3.161
+B20,影像描述,POPE/COCO,COCO_val2014_000000461331.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：tv, toaster, microwave；不存在的物件：person, book, bottle","In this image we can see a wall, a poster, a microwave oven, a toaster, a refrigerator, a paper, a poster and a few other objects.",1.0,35,2.084

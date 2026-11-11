@@ -1,0 +1,20 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "tag": "before",
+  "items": 20,
+  "auto_score": 0.575,
+  "synthetic_auto": 0.6667,
+  "real_auto": 0.4375,
+  "mean_latency_s": 0.867,
+  "elapsed_s": 19.73,
+  "weights_mib": 967.9,
+  "memory": {
+    "samples": 649,
+    "interval_s": 0.02,
+    "avg_allocated_mib": 1007.9,
+    "avg_reserved_mib": 1148.0,
+    "avg_device_used_mib": 2362.6,
+    "peak_allocated_mib": 1113.8,
+    "peak_reserved_mib": 1148.0
+  }
+}

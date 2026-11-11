@@ -1,0 +1,21 @@
+﻿id,category,source,image,question,reference,output,auto_score,new_tokens,latency_s
+B01,計數,synthetic,B01.png,How many red circles are in the image? Answer with a number.,5,5,1.0,2,0.234
+B02,計數,synthetic,B02.png,How many blue squares are in the image? Answer with a number.,3（另有 2 個紅色圓形為干擾）,3,1.0,2,0.212
+B03,顏色辨識,synthetic,B03.png,What color is the large square? Answer with one word.,green,green,1.0,2,0.249
+B04,形狀辨識,synthetic,B04.png,What shape is shown in the image? Answer with one word.,triangle,Triangle,1.0,2,0.216
+B05,文字辨識(OCR),synthetic,B05.png,What text is written in the image?,MMIP 2026,"The text in the image is ""MMIP 2026"".",1.0,16,1.124
+B06,文字辨識(OCR),synthetic,B06.png,"According to the sign, what time does the shop close?",5 PM,The shop closes at 5 PM.,1.0,9,0.655
+B07,空間關係,synthetic,B07.png,Is the red circle on the left side or the right side of the blue square? Answer left or right.,left,Left,1.0,2,0.213
+B08,圖表理解,synthetic,B08.png,"This is a bar chart with bars A, B, C and D. Which bar is the tallest? Answer with the letter.",C,C,1.0,2,0.198
+B09,視覺數學,synthetic,B09.png,Solve the math problem shown in the image. Answer with a number.,19,19,1.0,3,0.274
+B10,視覺推理,synthetic,B10.png,Which is the largest digit shown in the image? Answer with a number.,8,8,1.0,2,0.207
+B11,情境分類,synthetic,B11.png,"This is a traffic light. Which light is currently on: red, yellow or green?",green（下方綠燈亮）,The traffic light is currently showing a green light.,1.0,11,0.758
+B12,空間關係,synthetic,B12.png,"The image is a 3x3 grid with one yellow cell. Is the yellow cell in the top, middle or bottom row?",middle row（第二列最右格）,The yellow cell is in the top row.,0.0,10,0.728
+B13,物件存在判斷,POPE/COCO,COCO_val2014_000000310196.jpg,Is there a snowboard in the image? Answer yes or no.,yes,Yes.,1.0,3,0.371
+B14,物件存在判斷,POPE/COCO,COCO_val2014_000000210789.jpg,Is there a car in the image? Answer yes or no.,no,Yes.,0.0,3,0.3
+B15,物件辨識(選擇題),POPE/COCO,COCO_val2014_000000429109.jpg,Which of the following objects appears in the image? A) truck B) dining table C) person D) motorcycle Answer with the letter.,C) person,C,1.0,2,0.291
+B16,物件辨識(選擇題),POPE/COCO,COCO_val2014_000000211674.jpg,Which of the following objects appears in the image? A) dining table B) vase C) truck D) person Answer with the letter.,D) person,D,1.0,2,0.277
+B17,影像描述,POPE/COCO,COCO_val2014_000000458338.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：traffic light, person, car；不存在的物件：bus, dining table, truck","The image shows the interior of a vehicle, likely a car, with a windshield decorated with a garland of grapes and a small statue or figurine. The car is driving on a rainy day, as evidenced by the raindrops on the windshield and the wet road. The interior also features a clock and some other items, but the focus is on the decorative elements on the windshield.",1.0,78,5.184
+B18,影像描述,POPE/COCO,COCO_val2014_000000283412.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：dog, dining table, bed；不存在的物件：person, chair, book","The image shows a small, white dog lying on a table next to a stack of newspapers and a white mug. The dog appears to be resting or looking at the newspapers.",1.0,36,2.688
+B19,影像描述,POPE/COCO,COCO_val2014_000000265719.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：person, spoon, fork；不存在的物件：car, cup, dining table","The image shows a man in a yellow jacket and plaid shirt eating a pastry with a fork and knife. The background features a modern office setting with large windows, a desk, and some office supplies.",1.0,42,3.242
+B20,影像描述,POPE/COCO,COCO_val2014_000000461331.jpg,Describe this image in one or two sentences.,"圖中確實存在的物件：tv, toaster, microwave；不存在的物件：person, book, bottle",The image shows a kitchen setting with a shelf containing two microwave ovens and a toaster oven. There is a sign on the wall with instructions on how to safely use the appliances.,1.0,37,2.733

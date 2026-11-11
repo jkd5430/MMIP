@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "strategy": "few_shot",
+  "strategy_desc": "Few-shot：先給 3 組示範問答",
+  "precision": "fp16",
+  "items": 20,
+  "auto_accuracy": 0.8,
+  "total_new_tokens": 350,
+  "tokens_per_s": 17.6,
+  "mean_latency_s": 0.985,
+  "weights_mib": 2944.4,
+  "memory": {
+    "samples": 653,
+    "interval_s": 0.02,
+    "avg_allocated_mib": 2961.3,
+    "avg_reserved_mib": 3181.9,
+    "avg_device_used_mib": 4376.5,
+    "peak_allocated_mib": 2977.7,
+    "peak_reserved_mib": 3182.0
+  },
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_mean_score": 8.15,
+  "gemini_correct_rate": 0.8
+}

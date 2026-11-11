@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+data/huggingface/
+results/**/adapter/
+results/smoke/
+results/gemini_cache.json

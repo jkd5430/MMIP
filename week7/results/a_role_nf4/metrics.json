@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "strategy": "role",
+  "strategy_desc": "Role / System Prompt：指定角色與格式規範",
+  "precision": "nf4",
+  "items": 20,
+  "auto_accuracy": 0.7,
+  "total_new_tokens": 555,
+  "tokens_per_s": 9.46,
+  "mean_latency_s": 2.923,
+  "weights_mib": 1070.2,
+  "memory": {
+    "samples": 1923,
+    "interval_s": 0.02,
+    "avg_allocated_mib": 1113.0,
+    "avg_reserved_mib": 1163.8,
+    "avg_device_used_mib": 2368.4,
+    "peak_allocated_mib": 1144.3,
+    "peak_reserved_mib": 1186.0
+  },
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_mean_score": 6.8,
+  "gemini_correct_rate": 0.6
+}

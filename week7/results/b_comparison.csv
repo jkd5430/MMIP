@@ -1,0 +1,3 @@
+﻿model,auto_score,synthetic_auto,real_auto,gemini_mean_score,gemini_correct_rate,mean_latency_s
+Qwen/Qwen2-VL-2B-Instruct,0.9,0.9167,0.875,8.85,0.9,1.008
+HuggingFaceTB/SmolVLM-500M-Instruct,0.575,0.6667,0.4375,5.55,0.5,1.047

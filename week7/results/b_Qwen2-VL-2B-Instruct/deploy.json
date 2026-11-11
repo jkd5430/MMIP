@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "parameters": 2208985600,
+  "dtype": "torch.float16",
+  "sample_output": "The image is a simple, solid green square. It has no additional elements, shapes, or patterns within it. The background is white, and the square is centered within the frame.",
+  "latency_s": 3.097
+}

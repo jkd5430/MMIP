@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "strategy": "baseline",
+  "strategy_desc": "預設：只給題目（模型預設 system prompt）",
+  "precision": "int8",
+  "items": 20,
+  "auto_accuracy": 0.8,
+  "total_new_tokens": 675,
+  "tokens_per_s": 2.54,
+  "mean_latency_s": 13.3,
+  "weights_mib": 1694.9,
+  "memory": {
+    "samples": 8728,
+    "interval_s": 0.02,
+    "avg_allocated_mib": 1789.9,
+    "avg_reserved_mib": 1872.9,
+    "avg_device_used_mib": 3077.5,
+    "peak_allocated_mib": 1849.9,
+    "peak_reserved_mib": 1876.0
+  },
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_mean_score": 8.05,
+  "gemini_correct_rate": 0.8
+}

@@ -1,0 +1,185 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "objective": "描述/回答照片時不提及不存在的物件（POPE 物件幻覺）",
+  "lora": {
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "trainable_params": 8683520,
+    "total_params": 516165824
+  },
+  "train": {
+    "pairs": 150,
+    "epochs": 3,
+    "beta": 0.1,
+    "lr": 5e-05,
+    "grad_accum": 4,
+    "optimizer_steps": 114,
+    "train_seconds": 324.2,
+    "peak_train_allocated_mib": 1621.3
+  },
+  "before": {
+    "original": {
+      "questions": 150,
+      "accuracy": 0.8133,
+      "precision": 0.9123,
+      "recall": 0.6933,
+      "f1": 0.7879,
+      "yes_ratio": 0.38,
+      "hallucination_rate": 0.0667,
+      "unparsed": 0
+    },
+    "dark": {
+      "questions": 150,
+      "accuracy": 0.7667,
+      "precision": 0.9167,
+      "recall": 0.5867,
+      "f1": 0.7154,
+      "yes_ratio": 0.32,
+      "hallucination_rate": 0.0533,
+      "unparsed": 0
+    },
+    "bright": {
+      "questions": 150,
+      "accuracy": 0.8133,
+      "precision": 0.8852,
+      "recall": 0.72,
+      "f1": 0.7941,
+      "yes_ratio": 0.4067,
+      "hallucination_rate": 0.0933,
+      "unparsed": 0
+    },
+    "low_contrast": {
+      "questions": 150,
+      "accuracy": 0.8133,
+      "precision": 0.9434,
+      "recall": 0.6667,
+      "f1": 0.7812,
+      "yes_ratio": 0.3533,
+      "hallucination_rate": 0.04,
+      "unparsed": 0
+    },
+    "blur": {
+      "questions": 150,
+      "accuracy": 0.7133,
+      "precision": 0.8333,
+      "recall": 0.5333,
+      "f1": 0.6504,
+      "yes_ratio": 0.32,
+      "hallucination_rate": 0.1067,
+      "unparsed": 0
+    },
+    "jpeg_q5": {
+      "questions": 150,
+      "accuracy": 0.7467,
+      "precision": 0.9111,
+      "recall": 0.5467,
+      "f1": 0.6833,
+      "yes_ratio": 0.3,
+      "hallucination_rate": 0.0533,
+      "unparsed": 0
+    },
+    "low_res": {
+      "questions": 150,
+      "accuracy": 0.7067,
+      "precision": 0.8298,
+      "recall": 0.52,
+      "f1": 0.6393,
+      "yes_ratio": 0.3133,
+      "hallucination_rate": 0.1067,
+      "unparsed": 0
+    },
+    "description": {
+      "images": 25,
+      "hallucinated_description_rate": 0.08,
+      "mean_grounded_score": 0.82
+    }
+  },
+  "after": {
+    "original": {
+      "questions": 150,
+      "accuracy": 0.8333,
+      "precision": 0.8788,
+      "recall": 0.7733,
+      "f1": 0.8227,
+      "yes_ratio": 0.44,
+      "hallucination_rate": 0.1067,
+      "unparsed": 0
+    },
+    "dark": {
+      "questions": 150,
+      "accuracy": 0.7733,
+      "precision": 0.8596,
+      "recall": 0.6533,
+      "f1": 0.7424,
+      "yes_ratio": 0.38,
+      "hallucination_rate": 0.1067,
+      "unparsed": 0
+    },
+    "bright": {
+      "questions": 150,
+      "accuracy": 0.7733,
+      "precision": 0.7887,
+      "recall": 0.7467,
+      "f1": 0.7671,
+      "yes_ratio": 0.4733,
+      "hallucination_rate": 0.2,
+      "unparsed": 0
+    },
+    "low_contrast": {
+      "questions": 150,
+      "accuracy": 0.7933,
+      "precision": 0.8667,
+      "recall": 0.6933,
+      "f1": 0.7704,
+      "yes_ratio": 0.4,
+      "hallucination_rate": 0.1067,
+      "unparsed": 0
+    },
+    "blur": {
+      "questions": 150,
+      "accuracy": 0.7467,
+      "precision": 0.8033,
+      "recall": 0.6533,
+      "f1": 0.7206,
+      "yes_ratio": 0.4067,
+      "hallucination_rate": 0.16,
+      "unparsed": 0
+    },
+    "jpeg_q5": {
+      "questions": 150,
+      "accuracy": 0.7667,
+      "precision": 0.8448,
+      "recall": 0.6533,
+      "f1": 0.7368,
+      "yes_ratio": 0.3867,
+      "hallucination_rate": 0.12,
+      "unparsed": 0
+    },
+    "low_res": {
+      "questions": 150,
+      "accuracy": 0.7067,
+      "precision": 0.7719,
+      "recall": 0.5867,
+      "f1": 0.6667,
+      "yes_ratio": 0.38,
+      "hallucination_rate": 0.1733,
+      "unparsed": 0
+    },
+    "description": {
+      "images": 25,
+      "hallucinated_description_rate": 0.04,
+      "mean_grounded_score": 0.86
+    }
+  },
+  "general_before": {
+    "auto_score": 0.575,
+    "synthetic_auto": 0.6667,
+    "real_auto": 0.4375
+  },
+  "general_after": {
+    "auto_score": 0.525,
+    "synthetic_auto": 0.5833,
+    "real_auto": 0.4375
+  }
+}

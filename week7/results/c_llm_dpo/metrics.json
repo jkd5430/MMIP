@@ -1,0 +1,39 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "objective": "回答使用繁體中文（台灣用字）",
+  "lora": {
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "trainable_params": 18464768,
+    "total_params": 1562179072
+  },
+  "train": {
+    "pairs": 100,
+    "epochs": 3,
+    "beta": 0.1,
+    "lr": 5e-05,
+    "grad_accum": 4,
+    "optimizer_steps": 75,
+    "train_seconds": 189.1,
+    "peak_train_allocated_mib": 5728.4
+  },
+  "before": {
+    "responses": 30,
+    "mean_traditional_ratio": 0.8017,
+    "pure_traditional_rate": 0.6333,
+    "total_simplified_chars": 303,
+    "total_traditional_chars": 924,
+    "arc_easy_accuracy": 0.91,
+    "arc_questions": 100
+  },
+  "after": {
+    "responses": 30,
+    "mean_traditional_ratio": 0.9663,
+    "pure_traditional_rate": 0.3333,
+    "total_simplified_chars": 61,
+    "total_traditional_chars": 1640,
+    "arc_easy_accuracy": 0.92,
+    "arc_questions": 100
+  }
+}
