@@ -1,0 +1,8 @@
+{
+ "image_encoder": "clip",
+ "train_samples": 800,
+ "train_seconds": 47.95918607711792,
+ "val_route_accuracy": 1.0,
+ "train_energy_cost_twd": 0.013321996132532755,
+ "limit": null
+}

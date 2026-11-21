@@ -1,0 +1,13 @@
+# Verified baseline (Week 5): Python 3.8.20 / Windows / RTX 2080 Ti / torch 2.4.1+cu118
+# Week 9 additionally needs Qwen2-VL support (transformers>=4.45) and PEFT for LoRA.
+torch==2.4.1
+torchvision==0.19.1
+numpy==1.23.4
+scikit-learn==1.2.1
+scipy
+matplotlib==3.6.3
+Pillow==9.4.0
+transformers==4.46.3
+tokenizers==0.20.3
+peft==0.13.2
+accelerate==1.0.1

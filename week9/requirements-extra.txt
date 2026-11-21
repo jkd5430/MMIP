@@ -1,0 +1,5 @@
+# Install into a CLONE of allen_liver (see README); keeps Week 5's transformers 4.44.2 untouched.
+transformers==4.46.3
+tokenizers==0.20.3
+peft==0.13.2
+accelerate==1.0.1

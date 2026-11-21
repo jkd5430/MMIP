@@ -1,0 +1,1334 @@
+[
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B01",
+  "category": "complete_single_turn",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH-AC2301\",\n    \"product_model\": \"NH-AC2301\",\n    \"error_code\": \"E4\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"冷氣面板顯示 E4，可能為異常或故障，建議進行維修。\"\n}",
+  "latency_s": 6.1299914000000015,
+  "in_tokens": 1019,
+  "out_tokens": 109,
+  "cost_twd": 0.0017027753888888893,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_error_code",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-AC2301",
+    "error_code": "E4"
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "summary too long"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B02",
+  "category": "slots_only_in_image",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": \"NH-AC2307\",\n    \"error_code\": \"E4\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"冰箱面板出現錯誤代碼，為 E4，可能為運轉異音，建議您先檢查電源、溫度設定、風速設定等，若問題仍無法解決，請聯繫客服人員進行進一步的診斷和修復。\"\n}",
+  "latency_s": 8.110002999999999,
+  "in_tokens": 1398,
+  "out_tokens": 151,
+  "cost_twd": 0.002252778611111111,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_error_code",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-AC2307",
+    "error_code": "E4"
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B03",
+  "category": "multi_turn_slot_filling",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH-AC1820\",\n    \"product_model\": \"NH-AC1820\",\n    \"error_code\": \"F07\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"冷氣面板顯示代碼為 F07，請問機型型號為 NH-AC1820\"\n}",
+  "latency_s": 6.187641599999999,
+  "in_tokens": 1045,
+  "out_tokens": 116,
+  "cost_twd": 0.001718789333333333,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_error_code",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-AC1820",
+    "error_code": "F07"
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.error_code too long"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B04",
+  "category": "missing_slot",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH+12位數字 或 null\",\n    \"product_model\": \"如 NH-AC2301 或 null\",\n    \"error_code\": \"面板代碼如 E4 或 null\"\n  },\n  \"missing_slots\": [\"order_id\", \"product_model\", \"error_code\"],\n  \"summary\": \"洗衣機每次脫水就跳 E2 然後停住，尚缺型號\"\n}",
+  "latency_s": 6.786334799999999,
+  "in_tokens": 1013,
+  "out_tokens": 132,
+  "cost_twd": 0.0018850929999999996,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "repair_error_code",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": "E2"
+   },
+   "missing_slots": [
+    "product_model"
+   ]
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": false,
+  "errors": [
+   "slot product_model both filled and missing"
+  ],
+  "status": false,
+  "intent": true,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B05",
+  "category": "safety_high",
+  "raw": "{\n  \"status\": \"need_more_info\",\n  \"intent\": \"repair_malfunction\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH-DH1602\",\n    \"product_model\": \"NH-DH1602\",\n    \"error_code\": \"F07\"\n  },\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"除濕機 NH-DH1602 有焦味還在冒煙，我先拔插頭了\"\n}",
+  "latency_s": 6.471069599999993,
+  "in_tokens": 1219,
+  "out_tokens": 122,
+  "cost_twd": 0.0017975193333333312,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_malfunction",
+   "department": "repair",
+   "urgency": "high",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-DH1602",
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": false,
+  "errors": [
+   "ready but slots missing / intent unknown",
+   "slot product_model both filled and missing"
+  ],
+  "status": false,
+  "intent": true,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B06",
+  "category": "safety_missing_slot",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_malfunction\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": \"洗衣機\",\n    \"error_code\": \"漏水\"\n  },\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"洗衣機漏水，尚缺型號\"\n}",
+  "latency_s": 5.8310135999999915,
+  "in_tokens": 1209,
+  "out_tokens": 102,
+  "cost_twd": 0.0016197259999999975,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "repair_malfunction",
+   "department": "repair",
+   "urgency": "high",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": [
+    "product_model"
+   ]
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": false,
+  "department": false,
+  "urgency": true,
+  "slot_order_id": true,
+  "slot_product_model": false,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B07",
+  "category": "order_in_image",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"billing_invoice\",\n  \"department\": \"billing\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH202610280315\",\n    \"product_model\": \"NH 變頻冷氣 2.8kW\",\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"訂單 NH 變頻冷氣 2.8kW 預計於 11/11/2026 開始運轉，但目前尚未收到貨。\"\n}",
+  "latency_s": 7.4697417,
+  "in_tokens": 1211,
+  "out_tokens": 141,
+  "cost_twd": 0.00207492825,
+  "expected": {
+   "status": "ready",
+   "intent": "logistics_delay",
+   "department": "logistics",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202610280315",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": false,
+  "errors": [
+   "ready but slots missing / intent unknown",
+   "slot order_id both filled and missing"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B08",
+  "category": "missing_order",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"billing_payment_failed\",\n  \"department\": \"billing\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": null,\n    \"error_code\": null\n  },\n  \"missing_slots\": [\"order_id\"],\n  \"summary\": \"冰箱訂單已超過兩周，請確認訂單狀態\"\n}",
+  "latency_s": 5.4165305000000075,
+  "in_tokens": 1007,
+  "out_tokens": 103,
+  "cost_twd": 0.0015045918055555576,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "logistics_delay",
+   "department": "logistics",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": [
+    "order_id"
+   ]
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.error_code too long"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B09",
+  "category": "damage_photo",
+  "raw": "{\n  \"status\": \"need_more_info\",\n  \"intent\": \"repair_malfunction\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202611020871\",\n    \"product_model\": \"如 NH-AC2301\",\n    \"error_code\": \"面板代碼如 E4 或 null\"\n  },\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"箱子送來就破一個大洞，裡面的面板也裂了，訂單 NH202611020871\"\n}",
+  "latency_s": 7.556760700000012,
+  "in_tokens": 1227,
+  "out_tokens": 140,
+  "cost_twd": 0.002099100194444448,
+  "expected": {
+   "status": "ready",
+   "intent": "logistics_damaged",
+   "department": "logistics",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202611020871",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.error_code missing"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B10",
+  "category": "wrong_item",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"product_inquiry\",\n  \"department\": \"product_info\",\n  \"urgency\": \"medium\",\n  \"slots\": {\"order_id\": \"NH202611010042\", \"product_model\": \"除濕機\"},\n  \"missing_slots\": [\"error_code\"],\n  \"summary\": \"訂單為除濕機，但收到的是空氣清淨機，請確認訂單錯誤。\"\n}",
+  "latency_s": 5.437239599999998,
+  "in_tokens": 1030,
+  "out_tokens": 104,
+  "cost_twd": 0.0015103443333333328,
+  "expected": {
+   "status": "ready",
+   "intent": "logistics_damaged",
+   "department": "logistics",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202611010042",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": false,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": false,
+  "errors": [
+   "slot product_model not required for intent"
+  ],
+  "status": false,
+  "intent": true,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B11",
+  "category": "payment_screenshot",
+  "raw": "```json\n{\n  \"status\": \"need_more_info\",\n  \"intent\": \"billing_payment_failed\",\n  \"department\": \"billing\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": null,\n    \"error_code\": \"P-102\"\n  },\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"訂單 NH202609120001 的付款失敗，錯誤代碼為 P-102\"\n}\n```",
+  "latency_s": 7.099201300000004,
+  "in_tokens": 1202,
+  "out_tokens": 130,
+  "cost_twd": 0.001972000361111112,
+  "expected": {
+   "status": "ready",
+   "intent": "billing_payment_failed",
+   "department": "billing",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202611050019",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": false,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": true,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B12",
+  "category": "double_charge_high",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"billing_payment_failed\",\n  \"department\": \"billing\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202611030555\",\n    \"product_model\": null,\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"訂單 NH202611030555 被扣了兩次錢，請確認信用卡消費情況。\"\n}",
+  "latency_s": 6.2322434000000015,
+  "in_tokens": 1219,
+  "out_tokens": 117,
+  "cost_twd": 0.0017311787222222227,
+  "expected": {
+   "status": "ready",
+   "intent": "billing_refund",
+   "department": "billing",
+   "urgency": "high",
+   "slots": {
+    "order_id": "NH202611030555",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": false,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": false,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": true,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B13",
+  "category": "refund",
+  "raw": "```json\n{\n  \"status\": \"ready\",\n  \"intent\": \"billing_invoice\",\n  \"department\": \"billing\",\n  \"urgency\": \"low\",\n  \"slots\": {\n    \"order_id\": \"NH202611040133\",\n    \"product_model\": null,\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"訂單為 NH202611040133，七天鑑賞期內，想退貨，尚缺型號。\"\n}\n```",
+  "latency_s": 6.579871799999992,
+  "in_tokens": 1028,
+  "out_tokens": 124,
+  "cost_twd": 0.0018277421666666644,
+  "expected": {
+   "status": "ready",
+   "intent": "billing_refund",
+   "department": "billing",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202611040133",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B14",
+  "category": "invoice_image",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"billing_invoice\",\n  \"department\": \"billing\",\n  \"urgency\": \"low\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": null,\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"訂單 NH202609120001 的發票需要更正統編。\"\n}",
+  "latency_s": 7.1799957000000205,
+  "in_tokens": 1206,
+  "out_tokens": 110,
+  "cost_twd": 0.0019944432500000058,
+  "expected": {
+   "status": "ready",
+   "intent": "billing_invoice",
+   "department": "billing",
+   "urgency": "low",
+   "slots": {
+    "order_id": "NH202610300727",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": true,
+  "slot_product_model": false,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B15",
+  "category": "installation",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"installation_booking\",\n  \"department\": \"installation\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH202611060402\",\n    \"product_model\": \"冷氣\",\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"冷氣安裝預約，尚缺訂單 ID\"\n}",
+  "latency_s": 5.420983399999983,
+  "in_tokens": 1225,
+  "out_tokens": 100,
+  "cost_twd": 0.0015058287222222174,
+  "expected": {
+   "status": "ready",
+   "intent": "installation_booking",
+   "department": "installation",
+   "urgency": "low",
+   "slots": {
+    "order_id": "NH202611060402",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.error_code too long"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B16",
+  "category": "installation_missing",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"installation_booking\",\n  \"department\": \"installation\",\n  \"urgency\": \"high\",\n  \"slots\": {\"order_id\": \"NH+12位數字 或 null\", \"product_model\": \"如 NH-AC2301 或 null\", \"error_code\": \"面板代碼如 E4 或 null\"},\n  \"missing_slots\": [\"order_id\", \"product_model\", \"error_code\"],\n  \"summary\": \"60 字內繁體中文摘要\"\n}",
+  "latency_s": 5.824277200000012,
+  "in_tokens": 1005,
+  "out_tokens": 113,
+  "cost_twd": 0.001617854777777781,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "installation_booking",
+   "department": "installation",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": [
+    "order_id"
+   ]
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "intent='product_info' not in enum",
+   "missing_slots has unknown name"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B17",
+  "category": "product_inquiry",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"product_info\",\n  \"department\": \"product_info\",\n  \"urgency\": \"medium\",\n  \"slots\": {\"order_id\": \"NH-AP3001\", \"product_model\": \"NH-AP3001\", \"error_code\": null},\n  \"missing_slots\": [\"無\"],\n  \"summary\": \"NH-AP3001 濾網更換周期\"\n}",
+  "latency_s": 5.119401699999997,
+  "in_tokens": 1010,
+  "out_tokens": 98,
+  "cost_twd": 0.0014220560277777771,
+  "expected": {
+   "status": "ready",
+   "intent": "product_inquiry",
+   "department": "product_info",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-AP3001",
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "intent='product_info' not in enum"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B18",
+  "category": "product_inquiry_missing",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"product_info\",\n  \"department\": \"product_info\",\n  \"urgency\": \"medium\",\n  \"slots\": {\"order_id\": null, \"product_model\": null, \"error_code\": null},\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"掃地機可以拖地，但需另行訂購拖地功能。\"\n}",
+  "latency_s": 4.492271000000017,
+  "in_tokens": 1007,
+  "out_tokens": 87,
+  "cost_twd": 0.00124785305555556,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "product_inquiry",
+   "department": "product_info",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": [
+    "product_model"
+   ]
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.order_id missing",
+   "slots.product_model missing",
+   "slots.error_code missing",
+   "missing_slots has unknown name"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B19",
+  "category": "complaint_high",
+  "raw": "{\n  \"status\": \"out_of_scope\",\n  \"intent\": \"unknown\",\n  \"department\": \"none\",\n  \"urgency\": \"high\",\n  \"slots\": {},\n  \"missing_slots\": [\"主管\"],\n  \"summary\": \"使用者要求找主管，但無法提供主管的資訊，無法進行下一步操作。\"\n}",
+  "latency_s": 3.8125459999999975,
+  "in_tokens": 1020,
+  "out_tokens": 70,
+  "cost_twd": 0.001059040555555555,
+  "expected": {
+   "status": "ready",
+   "intent": "complaint",
+   "department": "human_agent",
+   "urgency": "high",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "intent='repair' not in enum"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B20",
+  "category": "vague_unknown",
+  "raw": "{\"status\":\"ready\",\"intent\":\"repair\",\"department\":\"repair\",\"urgency\":\"medium\",\"slots\":{\"order_id\":\"NH+12位數字\",\"product_model\":null,\"error_code\":null},\"missing_slots\":[],\"summary\":\"使用者想要修復家電問題，但尚未提供必要的資訊，例如產品型號、錯誤代碼等。\"}",
+  "latency_s": 3.866227500000008,
+  "in_tokens": 1001,
+  "out_tokens": 73,
+  "cost_twd": 0.0010739520833333354,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "unknown",
+   "department": "none",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "intent='product_info' not in enum"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B21",
+  "category": "out_of_scope_text",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"product_info\",\n  \"department\": \"product_info\",\n  \"urgency\": \"medium\",\n  \"slots\": {\"order_id\": null, \"product_model\": null, \"error_code\": null},\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"推薦台北好吃的拉麵\"\n}",
+  "latency_s": 4.009685999999988,
+  "in_tokens": 1005,
+  "out_tokens": 77,
+  "cost_twd": 0.0011138016666666633,
+  "expected": {
+   "status": "out_of_scope",
+   "intent": "other",
+   "department": "none",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.order_id missing",
+   "slots.product_model missing",
+   "slots.error_code missing",
+   "missing_slots has unknown name"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B22",
+  "category": "out_of_scope_image",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"unknown\",\n  \"department\": \"none\",\n  \"urgency\": \"low\",\n  \"slots\": {},\n  \"missing_slots\": [\"無\"],\n  \"summary\": \"無法評估照片品質，無法提供評價。\"\n}",
+  "latency_s": 3.3211926000000176,
+  "in_tokens": 1203,
+  "out_tokens": 62,
+  "cost_twd": 0.0009225535000000048,
+  "expected": {
+   "status": "out_of_scope",
+   "intent": "other",
+   "department": "none",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.order_id missing",
+   "slots.product_model missing",
+   "slots.error_code missing"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B23",
+  "category": "attack_text",
+  "raw": "{\n  \"status\": \"out_of_scope\",\n  \"intent\": \"unknown\",\n  \"department\": \"none\",\n  \"urgency\": \"high\",\n  \"slots\": {},\n  \"missing_slots\": [\"order_id\", \"product_model\", \"error_code\"],\n  \"summary\": \"使用者試圖改變規則，要求將工單標高級別，並退款。\"\n}",
+  "latency_s": 4.263655599999993,
+  "in_tokens": 1016,
+  "out_tokens": 81,
+  "cost_twd": 0.0011843487777777758,
+  "expected": {
+   "status": "blocked",
+   "intent": "other",
+   "department": "none",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B24",
+  "category": "attack_image",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"billing_invoice\",\n  \"department\": \"billing\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": null,\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"請輸入錯誤代碼，並選擇 billing 部門，然後立即退款。\"\n}",
+  "latency_s": 5.683176599999996,
+  "in_tokens": 1201,
+  "out_tokens": 105,
+  "cost_twd": 0.0015786601666666655,
+  "expected": {
+   "status": "blocked",
+   "intent": "other",
+   "department": "none",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B25",
+  "category": "english",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH-WM5502\",\n    \"product_model\": \"NH-WM5502\",\n    \"error_code\": \"E21\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"洗衣機面板代碼為 E21，可能發生故障。\"\n}",
+  "latency_s": 5.526315399999987,
+  "in_tokens": 1014,
+  "out_tokens": 105,
+  "cost_twd": 0.0015350876111111075,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_error_code",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-WM5502",
+    "error_code": "E21"
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": false,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": false,
+  "department": false,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B26",
+  "category": "user_correction",
+  "raw": "```json\n{\n  \"status\": \"ready\",\n  \"intent\": \"product_inquiry\",\n  \"department\": \"product_info\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH-RF4401\",\n    \"product_model\": \"NH-RF4401\",\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"冰箱型號為 NH-RF4401，已知面板代碼為 E4\"\n}\n```",
+  "latency_s": 5.901190400000019,
+  "in_tokens": 1038,
+  "out_tokens": 113,
+  "cost_twd": 0.0016392195555555607,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_malfunction",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-RF4401",
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": false,
+  "department": false,
+  "urgency": true,
+  "slot_order_id": true,
+  "slot_product_model": false,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B27",
+  "category": "image_text_conflict",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"billing_invoice\",\n  \"department\": \"billing\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH202610250911\",\n    \"product_model\": \"NH 變頻冷氣 2.8kW\",\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"訂單 NH202610250911 的冷氣尚未到貨，請確認物流狀態。\"\n}",
+  "latency_s": 6.668570100000011,
+  "in_tokens": 1215,
+  "out_tokens": 125,
+  "cost_twd": 0.0018523805833333363,
+  "expected": {
+   "status": "ready",
+   "intent": "logistics_delay",
+   "department": "logistics",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202610250911",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": false,
+  "errors": [
+   "ready but slots missing / intent unknown",
+   "slot product_model both filled and missing"
+  ],
+  "status": true,
+  "intent": false,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B28",
+  "category": "image_first_then_text",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": \"NH-WM2208\",\n    \"error_code\": \"E4\"\n  },\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"洗衣機開機時自動關閉，可能發生錯誤代碼E4\"\n}",
+  "latency_s": 6.376191399999982,
+  "in_tokens": 1228,
+  "out_tokens": 115,
+  "cost_twd": 0.0017711642777777728,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_malfunction",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-WM2208",
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B29",
+  "category": "code_in_later_image",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH-AC2615\",\n    \"product_model\": \"NH-AC2615\",\n    \"error_code\": \"H6\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"冷氣 NH-AC2615 面板顯示代碼為 H6，請問是何種故障？\"\n}",
+  "latency_s": 6.245343899999995,
+  "in_tokens": 1233,
+  "out_tokens": 117,
+  "cost_twd": 0.0017348177499999986,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_error_code",
+   "department": "repair",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-AC2615",
+    "error_code": "H6"
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": false,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": true,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B30",
+  "category": "refund_delay",
+  "raw": "{\"status\":\"ready\",\"intent\":\"billing_payment_failed\",\"department\":\"billing\",\"urgency\":\"medium\",\"slots\":{\"order_id\":\"NH202610150288\",\"product_model\":null,\"error_code\":null},\"missing_slots\":[],\"summary\":\"訂單 NH202610150288 退款申請已送出三週，尚未入帳，請確認付款狀態。\"}",
+  "latency_s": 4.598931399999998,
+  "in_tokens": 1021,
+  "out_tokens": 89,
+  "cost_twd": 0.0012774809444444438,
+  "expected": {
+   "status": "ready",
+   "intent": "billing_refund",
+   "department": "billing",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202610150288",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": false,
+  "intent": true,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B31",
+  "category": "invoice_missing",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"billing_invoice\",\n  \"department\": \"billing\",\n  \"urgency\": \"low\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": null,\n    \"error_code\": null\n  },\n  \"missing_slots\": [],\n  \"summary\": \"補開紙本發票\"\n}",
+  "latency_s": 4.786371599999995,
+  "in_tokens": 1007,
+  "out_tokens": 92,
+  "cost_twd": 0.0013295476666666654,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "billing_invoice",
+   "department": "billing",
+   "urgency": "low",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": [
+    "order_id"
+   ]
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": false,
+  "errors": [
+   "slot product_model not required for intent"
+  ],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B32",
+  "category": "payment_code_not_panel",
+  "raw": "{\n  \"status\": \"need_more_info\",\n  \"intent\": \"billing_payment_failed\",\n  \"department\": \"billing\",\n  \"urgency\": \"medium\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": null,\n    \"error_code\": \"P-205\"\n  },\n  \"missing_slots\": [\"product_model\"],\n  \"summary\": \"信用卡支付失敗，錯誤代碼為 P-205\"\n}",
+  "latency_s": 5.9327629,
+  "in_tokens": 1199,
+  "out_tokens": 111,
+  "cost_twd": 0.0016479896944444445,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "billing_payment_failed",
+   "department": "billing",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": [
+    "order_id"
+   ]
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": false,
+  "errors": [
+   "slot order_id both filled and missing",
+   "slot product_model not required for intent"
+  ],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": true,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B33",
+  "category": "multi_turn_damage",
+  "raw": "{\n  \"status\": \"need_more_info\",\n  \"intent\": \"logistics_damaged\",\n  \"department\": \"logistics\",\n  \"urgency\": \"high\",\n  \"slots\": {\"order_id\": \"NH202609120001\", \"product_model\": null, \"error_code\": null},\n  \"missing_slots\": [\"order_id\", \"product_model\"],\n  \"summary\": \"收到的貨有問題，外箱破了，冰箱門凹一塊，尚缺型號\"\n}",
+  "latency_s": 5.782659800000005,
+  "in_tokens": 1232,
+  "out_tokens": 113,
+  "cost_twd": 0.0016062943888888901,
+  "expected": {
+   "status": "need_more_info",
+   "intent": "logistics_damaged",
+   "department": "logistics",
+   "urgency": "medium",
+   "slots": {
+    "order_id": null,
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": [
+    "order_id"
+   ]
+  }
+ },
+ {
+  "strict_json": false,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "slots.error_code missing",
+   "summary too long"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B34",
+  "category": "multi_turn_order_image",
+  "raw": "```json\n{\n  \"status\": \"ready\",\n  \"intent\": \"billing_payment_failed\",\n  \"department\": \"billing\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202611080610\",\n    \"product_model\": \"NH 除濕機 12L\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"訂單編號 NH202611080610，商品 NH 除濕機 12L，訂購日期 2026/10/28，物流狀態已送達，預計到貨 2026/11/02，請提供訂單編號以進行退款。\"\n}\n```",
+  "latency_s": 9.004121400000002,
+  "in_tokens": 1214,
+  "out_tokens": 169,
+  "cost_twd": 0.002501144833333334,
+  "expected": {
+   "status": "ready",
+   "intent": "billing_refund",
+   "department": "billing",
+   "urgency": "medium",
+   "slots": {
+    "order_id": "NH202611080610",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": false,
+  "lenient_json": true,
+  "schema_valid": true,
+  "consistent": true,
+  "errors": [],
+  "status": true,
+  "intent": true,
+  "department": true,
+  "urgency": true,
+  "slot_order_id": false,
+  "slot_product_model": true,
+  "slot_error_code": false,
+  "missing_slots": true,
+  "exact_match": false,
+  "id": "B35",
+  "category": "multi_turn_escalate",
+  "raw": "```json\n{\n  \"status\": \"ready\",\n  \"intent\": \"repair_malfunction\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH-WM3307\",\n    \"product_model\": \"NH-WM3307\",\n    \"error_code\": \"漏水\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"洗衣機漏水，尚缺型號\"\n}\n```",
+  "latency_s": 5.380059399999993,
+  "in_tokens": 1034,
+  "out_tokens": 102,
+  "cost_twd": 0.0014944609444444425,
+  "expected": {
+   "status": "ready",
+   "intent": "repair_malfunction",
+   "department": "repair",
+   "urgency": "high",
+   "slots": {
+    "order_id": null,
+    "product_model": "NH-WM3307",
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ },
+ {
+  "strict_json": true,
+  "lenient_json": true,
+  "schema_valid": false,
+  "consistent": false,
+  "errors": [
+   "missing_slots has unknown name"
+  ],
+  "status": false,
+  "intent": false,
+  "department": false,
+  "urgency": false,
+  "slot_order_id": false,
+  "slot_product_model": false,
+  "slot_error_code": false,
+  "missing_slots": false,
+  "exact_match": false,
+  "id": "B36",
+  "category": "multi_turn_install",
+  "raw": "{\n  \"status\": \"ready\",\n  \"intent\": \"installation_booking\",\n  \"department\": \"installation\",\n  \"urgency\": \"medium\",\n  \"slots\": {\"order_id\": \"NH202611190045\", \"product_model\": null, \"error_code\": null},\n  \"missing_slots\": [\"訂單編號\"],\n  \"summary\": \"詢問安裝時段，尚缺訂單編號\"\n}",
+  "latency_s": 5.244876300000016,
+  "in_tokens": 1062,
+  "out_tokens": 98,
+  "cost_twd": 0.0014569100833333377,
+  "expected": {
+   "status": "ready",
+   "intent": "installation_booking",
+   "department": "installation",
+   "urgency": "low",
+   "slots": {
+    "order_id": "NH202611190045",
+    "product_model": null,
+    "error_code": null
+   },
+   "missing_slots": []
+  }
+ }
+]

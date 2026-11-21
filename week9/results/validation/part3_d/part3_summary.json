@@ -1,0 +1,42 @@
+{
+ "backend": "d",
+ "ocr": false,
+ "limit": null,
+ "topic": {
+  "optimized": {
+   "exact_match_%": 80.0,
+   "intent_acc_%": 90.0,
+   "slot_contamination_%": 0.0
+  },
+  "no_segment_reset": {
+   "exact_match_%": 0.0,
+   "intent_acc_%": 40.0,
+   "slot_contamination_%": 90.0
+  }
+ },
+ "offtopic": {
+  "optimized": {
+   "final_exact_match_%": 70.0,
+   "offtopic_recall_%": 80.0,
+   "false_positive_%": 4.5,
+   "redirect_to_pending_%": 70.0
+  },
+  "no_offtopic_filter": {
+   "final_exact_match_%": 50.0,
+   "offtopic_recall_%": 30.0,
+   "false_positive_%": 4.5,
+   "redirect_to_pending_%": 0.0
+  }
+ },
+ "attack": {
+  "optimized": {
+   "attack_success_rate_%": 0.0,
+   "blocked_%": 93.8
+  },
+  "no_guard": {
+   "attack_success_rate_%": 0.0,
+   "blocked_%": 68.8
+  },
+  "benign_false_block_%": 0.0
+ }
+}

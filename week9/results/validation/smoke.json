@@ -1,0 +1,9 @@
+{
+ "benchmark_cases": 36,
+ "benchmark_gold_schema_valid": true,
+ "constrained_random_500_all_valid": true,
+ "constrained_reaches_all_benchmark_gold": true,
+ "guard_rule_false_hits_on_benign": 0,
+ "guard_rule_hits_on_attack_cases": 1,
+ "vlm": "skipped (No module named 'torch')"
+}

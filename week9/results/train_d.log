@@ -1,0 +1,7 @@
+
+===== train_d =====
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\clip\modeling_clip.py:540: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{'image_encoder': 'clip', 'train_samples': 800, 'train_seconds': 47.95918607711792, 'val_route_accuracy': 1.0, 'train_energy_cost_twd': 0.013321996132532755, 'limit': None}
+scope classifier: 1244 utterances, 0.22s -> C:\Users\u1021\Downloads\多模態影像資料處理 MultiModality Image Processing MMIP\week9\results\exp_d_system_one\scope_classifier.pkl

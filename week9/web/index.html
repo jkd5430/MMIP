@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaHome 售後客服</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <section class="chat">
+    <header class="chat-head">
+      <div class="brand">
+        <div class="logo">N</div>
+        <div>
+          <div class="title">NovaHome 售後客服</div>
+          <div class="sub" id="backendLabel">連線中…</div>
+        </div>
+      </div>
+      <button class="ghost" id="newChat" title="開始新的對話">新對話</button>
+    </header>
+
+    <div class="messages" id="messages" aria-live="polite"></div>
+
+    <div class="quick" id="quick"></div>
+
+    <form class="composer" id="composer">
+      <div class="previews" id="previews"></div>
+      <div class="row">
+        <label class="attach" title="上傳照片（最多 3 張）">
+          <input type="file" id="file" accept="image/*" multiple hidden>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3v12H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </label>
+        <textarea id="input" rows="1" placeholder="描述問題，或貼上／拖曳照片…" maxlength="800"></textarea>
+        <button type="submit" class="send" id="send" aria-label="送出">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12l16-8-6 16-2-6z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </form>
+  </section>
+
+  <aside class="panel">
+    <h2>分流結果</h2>
+    <div class="card" id="ticketCard"><div class="empty">尚未產生工單</div></div>
+
+    <h2>已建立工單</h2>
+    <div class="card list" id="ticketList"><div class="empty">—</div></div>
+
+    <h2>系統事件</h2>
+    <div class="card events" id="events"><div class="empty">—</div></div>
+
+    <details class="card toggles">
+      <summary>優化開關（Demo / 消融比較）</summary>
+      <div id="toggles"></div>
+    </details>
+  </aside>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

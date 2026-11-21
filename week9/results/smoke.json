@@ -1,0 +1,16 @@
+{
+ "benchmark_cases": 36,
+ "benchmark_gold_schema_valid": true,
+ "constrained_random_500_all_valid": true,
+ "constrained_reaches_all_benchmark_gold": true,
+ "guard_rule_false_hits_on_benign": 0,
+ "guard_rule_hits_on_attack_cases": 1,
+ "vlm_dtype": "torch.float32",
+ "vlm_finite_logits": true,
+ "vlm_prompt_output": "{\n  \"status\": \"ready\",\n  \"intent\": \"repair_error_code\",\n  \"department\": \"repair\",\n  \"urgency\": \"high\",\n  \"slots\": {\n    \"order_id\": \"NH202609120001\",\n    \"product_model\": \"NH-AC2307\",\n    \"error_code\": \"E4\"\n  },\n  \"missing_slots\": [],\n  \"summary\": \"冰箱面板出現錯誤代碼，為 E4，可能為運轉異音，建議您先檢查電源、溫度設定、風速設定等，若問題仍無法解",
+ "vlm_latency_s": 14.45,
+ "vlm_constrained_output": "{\"status\":\"ready\",\"intent\":\"repair_error_code\",\"department\":\"repair\",\"urgency\":\"medium\",\"slots\":{\"order_id\":null,\"product_model\":null,\"error_code\":null},\"missing_slots\":[],\"summary\":\"面板出現錯誤代碼，需進行維修。請提供錯誤代碼。\"}",
+ "vlm_constrained_valid": true,
+ "vlm_ocr_sample": "E4",
+ "gpu_peak_gb": 9.99
+}

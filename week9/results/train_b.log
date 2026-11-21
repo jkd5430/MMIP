@@ -1,0 +1,33 @@
+
+===== train_b =====
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.36s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.87s/it]trainable params 18464768 / 2227450368 (0.829%)
+epoch 1 step 10/200 loss 1.8407
+epoch 1 step 20/200 loss 1.1056
+epoch 1 step 30/200 loss 0.7651
+epoch 1 step 40/200 loss 0.5863
+epoch 1 step 50/200 loss 0.4737
+epoch 1 step 60/200 loss 0.3971
+epoch 1 step 70/200 loss 0.3415
+epoch 1 step 80/200 loss 0.2997
+epoch 1 step 90/200 loss 0.2671
+epoch 1 step 100/200 loss 0.2407
+{"epoch": 1, "train_loss": 0.2407416569045745, "val_loss": 0.0029858208238147197, "elapsed_s": 563.8187260627747}
+epoch 2 step 110/200 loss 0.0031
+epoch 2 step 120/200 loss 0.0029
+epoch 2 step 130/200 loss 0.0024
+epoch 2 step 140/200 loss 0.0024
+epoch 2 step 150/200 loss 0.0021
+epoch 2 step 160/200 loss 0.0019
+epoch 2 step 170/200 loss 0.0018
+epoch 2 step 180/200 loss 0.0016
+epoch 2 step 190/200 loss 0.0015
+epoch 2 step 200/200 loss 0.0014
+{"epoch": 2, "train_loss": 0.001378448464893154, "val_loss": 0.00044360200969094875, "elapsed_s": 1131.2659351825714}
+
+C:\Users\u1021\Downloads\多模態影像資料處理 MultiModality Image Processing MMIP\week9\code\sft.py:85: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=use_amp)
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\qwen2_vl\modeling_qwen2_vl.py:827: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\torch\utils\checkpoint.py:1399: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with device_autocast_ctx, torch.cpu.amp.autocast(**cpu_autocast_kwargs), recompute_context:  # type: ignore[attr-defined]

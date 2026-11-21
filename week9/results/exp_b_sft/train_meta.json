@@ -1,0 +1,32 @@
+{
+ "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+ "train_samples": 800,
+ "val_samples": 100,
+ "epochs": 2,
+ "grad_accum": 8,
+ "lr": 0.0002,
+ "lora_r": 16,
+ "train_dtype": "float16",
+ "max_pixels": 200704,
+ "trainable_params": 18464768,
+ "total_params": 2227450368,
+ "train_seconds": 1131.8698658943176,
+ "peak_gpu_mem_gb": 5.439478874206543,
+ "best_val_loss": 0.00044360200969094875,
+ "train_energy_cost_twd": 0.3144082960817549,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.2407416569045745,
+   "val_loss": 0.0029858208238147197,
+   "elapsed_s": 563.8187260627747
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.001378448464893154,
+   "val_loss": 0.00044360200969094875,
+   "elapsed_s": 1131.2659351825714
+  }
+ ],
+ "limit": null
+}

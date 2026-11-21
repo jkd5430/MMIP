@@ -1,0 +1,9 @@
+.env
+__pycache__/
+data/huggingface/
+data/train/
+data/uploads/
+data/cache/
+data/part3/images/
+results/*/adapter/
+results/tickets/

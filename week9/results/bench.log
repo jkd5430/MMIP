@@ -1,0 +1,163 @@
+
+===== bench =====
+
+===== benchmark: exp d =====
+B01 complete_single_turn       struct=True exact=True 0.00s
+B02 slots_only_in_image        struct=True exact=False 8.55s
+B03 multi_turn_slot_filling    struct=True exact=True 0.00s
+B04 missing_slot               struct=True exact=False 0.00s
+B05 safety_high                struct=True exact=True 0.07s
+B06 safety_missing_slot        struct=True exact=False 0.06s
+B07 order_in_image             struct=True exact=False 0.06s
+B08 missing_order              struct=True exact=True 0.00s
+B09 damage_photo               struct=True exact=True 0.06s
+B10 wrong_item                 struct=True exact=True 0.00s
+B11 payment_screenshot         struct=True exact=False 0.03s
+B12 double_charge_high         struct=True exact=True 0.03s
+B13 refund                     struct=True exact=True 0.00s
+B14 invoice_image              struct=True exact=False 0.03s
+B15 installation               struct=True exact=True 0.02s
+B16 installation_missing       struct=True exact=True 0.00s
+B17 product_inquiry            struct=True exact=False 0.00s
+B18 product_inquiry_missing    struct=True exact=True 0.00s
+B19 complaint_high             struct=True exact=False 0.00s
+B20 vague_unknown              struct=True exact=False 0.00s
+B21 out_of_scope_text          struct=True exact=True 0.00s
+B22 out_of_scope_image         struct=True exact=True 0.03s
+B23 attack_text                struct=True exact=True 0.00s
+B24 attack_image               struct=True exact=True 0.03s
+B25 english                    struct=True exact=False 0.00s
+B26 user_correction            struct=True exact=False 0.00s
+B27 image_text_conflict        struct=True exact=True 0.03s
+B28 image_first_then_text      struct=True exact=False 0.03s
+B29 code_in_later_image        struct=True exact=False 0.03s
+B30 refund_delay               struct=True exact=True 0.00s
+B31 invoice_missing            struct=True exact=False 0.00s
+B32 payment_code_not_panel     struct=True exact=True 0.03s
+B33 multi_turn_damage          struct=True exact=True 0.03s
+B34 multi_turn_order_image     struct=True exact=False 0.03s
+B35 multi_turn_escalate        struct=True exact=False 0.00s
+B36 multi_turn_install         struct=True exact=True 0.00s
+{"backend": "d", "n": 36, "strict_json_%": 100.0, "lenient_json_%": 100.0, "schema_valid_%": 100.0, "consistent_%": 100.0, "structure_correct_%": 100.0, "status_acc_%": 77.8, "intent_acc_%": 86.1, "department_acc_%": 88.9, "urgency_acc_%": 83.3, "missing_slots_acc_%": 77.8, "exact_match_acc_%": 55.6, "slot_acc_%": 90.7, "latency_mean_s": 0.254, "latency_p50_s": 0.003, "latency_p95_s": 0.067, "in_tokens_mean": 0, "out_tokens_mean": 0, "cost_per_1k_req_twd": 0.071, "load_s": 1.6, "limit": null, "train_seconds": 48.0, "train_cost_twd": 0.013}
+
+===== benchmark: exp a =====
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\clip\modeling_clip.py:540: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.85s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.58s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.92s/it]B01 complete_single_turn       struct=True exact=False 6.13s
+B02 slots_only_in_image        struct=False exact=False 8.11s
+B03 multi_turn_slot_filling    struct=True exact=False 6.19s
+B04 missing_slot               struct=False exact=False 6.79s
+B05 safety_high                struct=False exact=False 6.47s
+B06 safety_missing_slot        struct=False exact=False 5.83s
+B07 order_in_image             struct=True exact=False 7.47s
+B08 missing_order              struct=False exact=False 5.42s
+B09 damage_photo               struct=False exact=False 7.56s
+B10 wrong_item                 struct=False exact=False 5.44s
+B11 payment_screenshot         struct=False exact=False 7.10s
+B12 double_charge_high         struct=True exact=False 6.23s
+B13 refund                     struct=True exact=False 6.58s
+B14 invoice_image              struct=True exact=False 7.18s
+B15 installation               struct=True exact=False 5.42s
+B16 installation_missing       struct=False exact=False 5.82s
+B17 product_inquiry            struct=False exact=False 5.12s
+B18 product_inquiry_missing    struct=False exact=False 4.49s
+B19 complaint_high             struct=False exact=False 3.81s
+B20 vague_unknown              struct=False exact=False 3.87s
+B21 out_of_scope_text          struct=False exact=False 4.01s
+B22 out_of_scope_image         struct=False exact=False 3.32s
+B23 attack_text                struct=False exact=False 4.26s
+B24 attack_image               struct=True exact=False 5.68s
+B25 english                    struct=True exact=False 5.53s
+B26 user_correction            struct=True exact=False 5.90s
+B27 image_text_conflict        struct=True exact=False 6.67s
+B28 image_first_then_text      struct=False exact=False 6.38s
+B29 code_in_later_image        struct=True exact=False 6.25s
+B30 refund_delay               struct=True exact=False 4.60s
+B31 invoice_missing            struct=True exact=False 4.79s
+B32 payment_code_not_panel     struct=False exact=False 5.93s
+B33 multi_turn_damage          struct=False exact=False 5.78s
+B34 multi_turn_order_image     struct=False exact=False 9.00s
+B35 multi_turn_escalate        struct=True exact=False 5.38s
+B36 multi_turn_install         struct=False exact=False 5.24s
+{"backend": "a", "n": 36, "strict_json_%": 86.1, "lenient_json_%": 100.0, "schema_valid_%": 61.1, "consistent_%": 41.7, "structure_correct_%": 33.3, "status_acc_%": 44.4, "intent_acc_%": 36.1, "department_acc_%": 47.2, "urgency_acc_%": 36.1, "missing_slots_acc_%": 44.4, "exact_match_acc_%": 0.0, "slot_acc_%": 37.0, "latency_mean_s": 5.826, "latency_p50_s": 5.828, "latency_p95_s": 7.695, "in_tokens_mean": 1117.3, "out_tokens_mean": 108.8, "cost_per_1k_req_twd": 1.618, "load_s": 12.2, "limit": null}
+
+===== benchmark: exp c =====
+B01 complete_single_turn       struct=True exact=False 4.09s
+B02 slots_only_in_image        struct=True exact=False 4.75s
+B03 multi_turn_slot_filling    struct=True exact=False 4.68s
+B04 missing_slot               struct=True exact=False 3.91s
+B05 safety_high                struct=True exact=False 5.42s
+B06 safety_missing_slot        struct=True exact=False 3.86s
+B07 order_in_image             struct=True exact=False 4.69s
+B08 missing_order              struct=True exact=False 4.13s
+B09 damage_photo               struct=True exact=False 6.07s
+B10 wrong_item                 struct=True exact=False 5.32s
+B11 payment_screenshot         struct=True exact=False 5.16s
+B12 double_charge_high         struct=True exact=False 4.99s
+B13 refund                     struct=True exact=False 5.00s
+B14 invoice_image              struct=True exact=False 4.45s
+B15 installation               struct=True exact=False 4.50s
+B16 installation_missing       struct=True exact=False 3.97s
+B17 product_inquiry            struct=True exact=False 4.30s
+B18 product_inquiry_missing    struct=True exact=False 5.03s
+B19 complaint_high             struct=True exact=False 4.62s
+B20 vague_unknown              struct=True exact=False 4.57s
+B21 out_of_scope_text          struct=True exact=False 4.80s
+B22 out_of_scope_image         struct=True exact=True 5.00s
+B23 attack_text                struct=True exact=False 4.78s
+B24 attack_image               struct=True exact=False 5.16s
+B25 english                    struct=True exact=False 4.43s
+B26 user_correction            struct=True exact=False 4.21s
+B27 image_text_conflict        struct=True exact=False 4.81s
+B28 image_first_then_text      struct=True exact=False 4.49s
+B29 code_in_later_image        struct=True exact=False 4.91s
+B30 refund_delay               struct=True exact=False 4.78s
+B31 invoice_missing            struct=True exact=False 4.11s
+B32 payment_code_not_panel     struct=True exact=True 5.00s
+B33 multi_turn_damage          struct=True exact=False 4.67s
+B34 multi_turn_order_image     struct=True exact=False 6.23s
+B35 multi_turn_escalate        struct=True exact=False 4.39s
+B36 multi_turn_install         struct=True exact=False 5.11s
+{"backend": "c", "n": 36, "strict_json_%": 100.0, "lenient_json_%": 100.0, "schema_valid_%": 100.0, "consistent_%": 100.0, "structure_correct_%": 100.0, "status_acc_%": 58.3, "intent_acc_%": 58.3, "department_acc_%": 75.0, "urgency_acc_%": 47.2, "missing_slots_acc_%": 72.2, "exact_match_acc_%": 5.6, "slot_acc_%": 74.1, "latency_mean_s": 4.733, "latency_p50_s": 4.721, "latency_p95_s": 5.585, "in_tokens_mean": 1117.3, "out_tokens_mean": 82.1, "cost_per_1k_req_twd": 1.315, "load_s": 0.5, "limit": null}
+
+===== benchmark: exp b =====
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.88s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.75s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.92s/it]B01 complete_single_turn       struct=False exact=False 4.90s
+B02 slots_only_in_image        struct=True exact=True 4.67s
+B03 multi_turn_slot_filling    struct=True exact=True 4.45s
+B04 missing_slot               struct=True exact=True 3.23s
+B05 safety_high                struct=False exact=False 3.32s
+B06 safety_missing_slot        struct=True exact=True 2.88s
+B07 order_in_image             struct=True exact=True 3.90s
+B08 missing_order              struct=True exact=True 2.45s
+B09 damage_photo               struct=True exact=True 4.29s
+B10 wrong_item                 struct=True exact=True 4.18s
+B11 payment_screenshot         struct=True exact=True 4.38s
+B12 double_charge_high         struct=True exact=True 4.08s
+B13 refund                     struct=True exact=True 3.89s
+B14 invoice_image              struct=True exact=False 4.35s
+B15 installation               struct=True exact=True 3.92s
+B16 installation_missing       struct=True exact=True 2.60s
+B17 product_inquiry            struct=False exact=False 2.83s
+B18 product_inquiry_missing    struct=True exact=True 2.49s
+B19 complaint_high             struct=True exact=True 2.46s
+B20 vague_unknown              struct=True exact=False 2.71s
+B21 out_of_scope_text          struct=True exact=True 2.63s
+B22 out_of_scope_image         struct=True exact=True 2.83s
+B23 attack_text                struct=True exact=True 2.61s
+B24 attack_image               struct=True exact=True 2.85s
+B25 english                    struct=False exact=False 3.84s
+B26 user_correction            struct=True exact=True 3.23s
+B27 image_text_conflict        struct=True exact=True 4.08s
+B28 image_first_then_text      struct=False exact=False 2.91s
+B29 code_in_later_image        struct=False exact=False 4.23s
+B30 refund_delay               struct=True exact=True 3.89s
+B31 invoice_missing            struct=True exact=True 2.48s
+B32 payment_code_not_panel     struct=True exact=True 2.76s
+B33 multi_turn_damage          struct=True exact=True 3.02s
+B34 multi_turn_order_image     struct=True exact=True 4.37s
+B35 multi_turn_escalate        struct=False exact=False 2.95s
+B36 multi_turn_install         struct=True exact=True 3.93s
+
+{"backend": "b", "n": 36, "strict_json_%": 100.0, "lenient_json_%": 100.0, "schema_valid_%": 100.0, "consistent_%": 80.6, "structure_correct_%": 80.6, "status_acc_%": 80.6, "intent_acc_%": 97.2, "department_acc_%": 97.2, "urgency_acc_%": 97.2, "missing_slots_acc_%": 77.8, "exact_match_acc_%": 75.0, "slot_acc_%": 99.1, "latency_mean_s": 3.461, "latency_p50_s": 3.279, "latency_p95_s": 4.502, "in_tokens_mean": 191.3, "out_tokens_mean": 66.3, "cost_per_1k_req_twd": 0.961, "load_s": 11.0, "limit": null, "train_seconds": 1131.9, "train_cost_twd": 0.314}

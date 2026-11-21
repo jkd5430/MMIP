@@ -1,0 +1,8 @@
+{
+ "image_encoder": "simple",
+ "train_samples": 800,
+ "train_seconds": 2.175743818283081,
+ "val_route_accuracy": 1.0,
+ "train_energy_cost_twd": 0.0006043732828564114,
+ "limit": null
+}
