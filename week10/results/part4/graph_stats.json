@@ -1,0 +1,51 @@
+{
+ "text_units": 66,
+ "entities": 395,
+ "relations": 364,
+ "edges": 340,
+ "communities": 20,
+ "gleaned_items": 343,
+ "entity_types": {
+  "Method": 59,
+  "Model": 28,
+  "Baseline": 1,
+  "Dataset": 10,
+  "Metric": 14,
+  "Component": 38,
+  "Task": 9,
+  "Concept": 30,
+  "Finding": 103,
+  "Setting": 81,
+  "Organization": 14,
+  "Person": 8
+ },
+ "top_entities": [
+  "VideoRAG",
+  "VideoRAG-VT",
+  "VIDEORAG-V",
+  "k-means++",
+  "Uniform Sampling",
+  "clay",
+  "Retriever",
+  "LVLM",
+  "Adaptive Frame Selection",
+  "Retrieved Video Generated Answer",
+  "R@1",
+  "LVLMs",
+  "Comb",
+  "InternVideo2",
+  "ROUGE-L"
+ ],
+ "build_s": 182.58353686332703,
+ "usage": {
+  "calls": 35,
+  "cached": 160,
+  "in_tokens": 33298,
+  "out_tokens": 14328,
+  "errors": 2,
+  "by_model": {
+   "qwen/qwen3-vl-8b": 35
+  },
+  "cost_twd": 0.0
+ }
+}

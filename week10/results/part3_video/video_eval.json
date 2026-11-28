@@ -1,0 +1,293 @@
+{
+ "benchmark": "benchmark.json",
+ "n": 21,
+ "videos": 2,
+ "table": {
+  "full_relevance": {
+   "n": 21,
+   "video_r1": 1.0,
+   "video_r1_ci": [
+    1.0,
+    1.0
+   ],
+   "video_r2": 1.0,
+   "video_r2_ci": [
+    1.0,
+    1.0
+   ],
+   "segment_hit": 0.9047619047619048,
+   "segment_hit_ci": [
+    0.7619047619047619,
+    1.0
+   ],
+   "temporal_iou": 0.38418923897293955,
+   "temporal_iou_ci": [
+    0.2784700999067066,
+    0.5032939609477722
+   ],
+   "frame_precision": 0.4761904761904761,
+   "frame_precision_ci": [
+    0.36507936507936506,
+    0.5952380952380953
+   ],
+   "frame_recall": 0.9047619047619048,
+   "frame_recall_ci": [
+    0.7619047619047619,
+    1.0
+   ],
+   "answer_correctness": 0.6666666666666666,
+   "answer_correctness_ci": [
+    0.47619047619047616,
+    0.8333333333333334
+   ],
+   "answer_relevancy": 0.7509680503890628,
+   "answer_relevancy_ci": [
+    0.7043261120716731,
+    0.7995507991030102
+   ],
+   "mm_faithfulness": 1.0,
+   "mm_faithfulness_ci": [
+    1.0,
+    1.0
+   ],
+   "latency_s": 22.54446250952381,
+   "latency_s_ci": [
+    20.53729907488095,
+    24.944424249166666
+   ],
+   "correctness_speech": 0.75,
+   "correctness_visual": 0.6333333333333333
+  },
+  "full_mlp": {
+   "n": 21,
+   "video_r1": 1.0,
+   "video_r1_ci": [
+    1.0,
+    1.0
+   ],
+   "video_r2": 1.0,
+   "video_r2_ci": [
+    1.0,
+    1.0
+   ],
+   "segment_hit": 0.9047619047619048,
+   "segment_hit_ci": [
+    0.7619047619047619,
+    1.0
+   ],
+   "temporal_iou": 0.38418923897293955,
+   "temporal_iou_ci": [
+    0.2784700999067066,
+    0.5032939609477722
+   ],
+   "frame_precision": 0.42857142857142855,
+   "frame_precision_ci": [
+    0.27777777777777785,
+    0.5714285714285714
+   ],
+   "frame_recall": 0.8095238095238095,
+   "frame_recall_ci": [
+    0.6190476190476191,
+    0.9523809523809523
+   ],
+   "answer_correctness": 0.6904761904761905,
+   "answer_correctness_ci": [
+    0.5238095238095238,
+    0.8571428571428571
+   ],
+   "answer_relevancy": 0.7374862773077828,
+   "answer_relevancy_ci": [
+    0.6895679106314977,
+    0.7856761152545612
+   ],
+   "mm_faithfulness": 1.0,
+   "mm_faithfulness_ci": [
+    1.0,
+    1.0
+   ],
+   "latency_s": 20.264742461904763,
+   "latency_s_ci": [
+    17.616995989047613,
+    22.664975780238095
+   ],
+   "correctness_speech": 0.75,
+   "correctness_visual": 0.6666666666666666
+  },
+  "full_uniform": {
+   "n": 21,
+   "video_r1": 1.0,
+   "video_r1_ci": [
+    1.0,
+    1.0
+   ],
+   "video_r2": 1.0,
+   "video_r2_ci": [
+    1.0,
+    1.0
+   ],
+   "segment_hit": 0.9047619047619048,
+   "segment_hit_ci": [
+    0.7619047619047619,
+    1.0
+   ],
+   "temporal_iou": 0.38418923897293955,
+   "temporal_iou_ci": [
+    0.2784700999067066,
+    0.5032939609477722
+   ],
+   "frame_precision": 0.4523809523809524,
+   "frame_precision_ci": [
+    0.3412698412698412,
+    0.5634920634920635
+   ],
+   "frame_recall": 1.0,
+   "frame_recall_ci": [
+    1.0,
+    1.0
+   ],
+   "answer_correctness": 0.6904761904761905,
+   "answer_correctness_ci": [
+    0.5238095238095238,
+    0.8571428571428571
+   ],
+   "answer_relevancy": 0.7531122480119977,
+   "answer_relevancy_ci": [
+    0.7083411530369804,
+    0.7964580367718423
+   ],
+   "mm_faithfulness": 0.9833333333333333,
+   "mm_faithfulness_ci": [
+    0.9547619047619048,
+    1.0
+   ],
+   "latency_s": 21.206286914285712,
+   "latency_s_ci": [
+    18.584167737023805,
+    24.481397148452373
+   ],
+   "correctness_speech": 0.75,
+   "correctness_visual": 0.6666666666666666
+  },
+  "text_only": {
+   "n": 21,
+   "video_r1": 1.0,
+   "video_r1_ci": [
+    1.0,
+    1.0
+   ],
+   "video_r2": 1.0,
+   "video_r2_ci": [
+    1.0,
+    1.0
+   ],
+   "segment_hit": 0.9047619047619048,
+   "segment_hit_ci": [
+    0.7619047619047619,
+    1.0
+   ],
+   "temporal_iou": 0.38418923897293955,
+   "temporal_iou_ci": [
+    0.2784700999067066,
+    0.5032939609477722
+   ],
+   "frame_precision": null,
+   "frame_precision_ci": [
+    null,
+    null
+   ],
+   "frame_recall": null,
+   "frame_recall_ci": [
+    null,
+    null
+   ],
+   "answer_correctness": 0.6666666666666666,
+   "answer_correctness_ci": [
+    0.47619047619047616,
+    0.8333333333333334
+   ],
+   "answer_relevancy": 0.7477421164512634,
+   "answer_relevancy_ci": [
+    0.690731012466408,
+    0.8061995295541627
+   ],
+   "mm_faithfulness": 0.9089285714285713,
+   "mm_faithfulness_ci": [
+    0.7945833333333333,
+    0.9940476190476191
+   ],
+   "latency_s": 16.454170528571428,
+   "latency_s_ci": [
+    13.876771679523817,
+    19.132870266904785
+   ],
+   "correctness_speech": 0.9166666666666666,
+   "correctness_visual": 0.5666666666666667
+  },
+  "frames_only": {
+   "n": 21,
+   "video_r1": 1.0,
+   "video_r1_ci": [
+    1.0,
+    1.0
+   ],
+   "video_r2": 1.0,
+   "video_r2_ci": [
+    1.0,
+    1.0
+   ],
+   "segment_hit": 0.9047619047619048,
+   "segment_hit_ci": [
+    0.7619047619047619,
+    1.0
+   ],
+   "temporal_iou": 0.38418923897293955,
+   "temporal_iou_ci": [
+    0.2784700999067066,
+    0.5032939609477722
+   ],
+   "frame_precision": 0.4761904761904761,
+   "frame_precision_ci": [
+    0.36507936507936506,
+    0.5952380952380953
+   ],
+   "frame_recall": 0.9047619047619048,
+   "frame_recall_ci": [
+    0.7619047619047619,
+    1.0
+   ],
+   "answer_correctness": 0.4523809523809524,
+   "answer_correctness_ci": [
+    0.2619047619047619,
+    0.6428571428571429
+   ],
+   "answer_relevancy": 0.7208251584143865,
+   "answer_relevancy_ci": [
+    0.6725565334161122,
+    0.7672053616671335
+   ],
+   "mm_faithfulness": 0.9880952380952381,
+   "mm_faithfulness_ci": [
+    0.9642857142857143,
+    1.0
+   ],
+   "latency_s": 18.580040299999997,
+   "latency_s_ci": [
+    16.041111662499972,
+    21.180250068571418
+   ],
+   "correctness_speech": 0.16666666666666666,
+   "correctness_visual": 0.5666666666666667
+  }
+ },
+ "usage": {
+  "calls": 108,
+  "cached": 417,
+  "in_tokens": 119016,
+  "out_tokens": 9676,
+  "errors": 0,
+  "by_model": {
+   "qwen/qwen3-vl-8b": 108
+  },
+  "cost_twd": 0.0
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "config": {
+  "size": 256,
+  "overlap": 128,
+  "top_k": 10,
+  "mode": "chunk",
+  "rerank": true,
+  "pipeline": "P3_rewrite_grounded",
+  "note": "retrieval tuning preferred rerank; prompting winner decides the final pipeline"
+ },
+ "final": {
+  "n": 60,
+  "hit": 0.8666666666666667,
+  "hit_ci": [
+   0.7833333333333333,
+   0.95
+  ],
+  "citation_hit": 0.8166666666666667,
+  "citation_hit_ci": [
+   0.7166666666666667,
+   0.9004166666666663
+  ],
+  "faithfulness": 0.8817276442049582,
+  "faithfulness_ci": [
+   0.8394717571322607,
+   0.9219738718757547
+  ],
+  "answer_relevancy": 0.7782329926888149,
+  "answer_relevancy_ci": [
+   0.7509134026120107,
+   0.8052046787242095
+  ],
+  "context_relevance": 0.06820111745317531,
+  "context_relevance_ci": [
+   0.05203542655716083,
+   0.0857682310978804
+  ],
+  "context_precision": 0.7925349846728816,
+  "context_precision_ci": [
+   0.7414983518098599,
+   0.8416041988168724
+  ],
+  "context_recall": 0.8833333333333333,
+  "context_recall_ci": [
+   0.8,
+   0.9666666666666667
+  ],
+  "answer_correctness": 0.8833333333333333,
+  "answer_correctness_ci": [
+   0.8166666666666667,
+   0.95
+  ],
+  "correctness_single": 0.9666666666666667,
+  "correctness_dialog": 0.8,
+  "latency_s": 14.044714446666672,
+  "in_tokens": 2352.116666666667,
+  "out_tokens": 163.15,
+  "llm_calls_per_turn": 3.2333333333333334,
+  "cost_twd_per_1k_turns": 0.0
+ },
+ "baseline_P1": {
+  "n": 32,
+  "hit": 0.84375,
+  "hit_ci": [
+   0.71875,
+   0.96875
+  ],
+  "citation_hit": 0.09375,
+  "citation_hit_ci": [
+   0.0,
+   0.21875
+  ],
+  "faithfulness": 0.8480561805672162,
+  "faithfulness_ci": [
+   0.7613281737221466,
+   0.9268775002021182
+  ],
+  "answer_relevancy": 0.7962239170446992,
+  "answer_relevancy_ci": [
+   0.7573937135748565,
+   0.8287695176200941
+  ],
+  "context_relevance": 0.06521435302386583,
+  "context_relevance_ci": [
+   0.0460873000713201,
+   0.08675141065434455
+  ],
+  "context_precision": 0.7678849954333585,
+  "context_precision_ci": [
+   0.6840528278730474,
+   0.8436844849340199
+  ],
+  "context_recall": 0.84375,
+  "context_recall_ci": [
+   0.71875,
+   0.96875
+  ],
+  "answer_correctness": 0.859375,
+  "answer_correctness_ci": [
+   0.734375,
+   0.953125
+  ],
+  "correctness_single": 0.925,
+  "correctness_dialog": 0.75,
+  "latency_s": 19.096790640625,
+  "in_tokens": 2016.34375,
+  "out_tokens": 357.8125,
+  "llm_calls_per_turn": 2.0,
+  "cost_twd_per_1k_turns": 0.0
+ },
+ "dialog_by_turn": {
+  "turn1": {
+   "n": 10,
+   "hit": 0.9,
+   "hit_ci": [
+    0.7,
+    1.0
+   ],
+   "citation_hit": 0.8,
+   "citation_hit_ci": [
+    0.5,
+    1.0
+   ],
+   "faithfulness": 0.8314814814814815,
+   "faithfulness_ci": [
+    0.6925925925925926,
+    0.9425925925925926
+   ],
+   "answer_relevancy": 0.7805061340332031,
+   "answer_relevancy_ci": [
+    0.720028436332941,
+    0.8420327585935593
+   ],
+   "context_relevance": 0.0729218614868807,
+   "context_relevance_ci": [
+    0.03963504071772125,
+    0.10938384628079827
+   ],
+   "context_precision": 0.8568579931972788,
+   "context_precision_ci": [
+    0.7167786281179138,
+    0.9675983560090704
+   ],
+   "context_recall": 0.9,
+   "context_recall_ci": [
+    0.7,
+    1.0
+   ],
+   "answer_correctness": 0.95,
+   "answer_correctness_ci": [
+    0.85,
+    1.0
+   ],
+   "correctness_dialog": 0.95,
+   "latency_s": 10.601543590000023,
+   "in_tokens": 2192.6,
+   "out_tokens": 148.8,
+   "llm_calls_per_turn": 2.0,
+   "cost_twd_per_1k_turns": 0.0
+  },
+  "turn2": {
+   "n": 10,
+   "hit": 0.8,
+   "hit_ci": [
+    0.5,
+    1.0
+   ],
+   "citation_hit": 0.7,
+   "citation_hit_ci": [
+    0.4,
+    0.9024999999999977
+   ],
+   "faithfulness": 0.8556204906204906,
+   "faithfulness_ci": [
+    0.7418596681096682,
+    0.9447754329004328
+   ],
+   "answer_relevancy": 0.7447675406932831,
+   "answer_relevancy_ci": [
+    0.6980664113163948,
+    0.7887252941727638
+   ],
+   "context_relevance": 0.04321065191804346,
+   "context_relevance_ci": [
+    0.020047943039485244,
+    0.08260548146384059
+   ],
+   "context_precision": 0.8196230158730158,
+   "context_precision_ci": [
+    0.7277886904761904,
+    0.9139623015873015
+   ],
+   "context_recall": 0.8,
+   "context_recall_ci": [
+    0.5,
+    1.0
+   ],
+   "answer_correctness": 0.7,
+   "answer_correctness_ci": [
+    0.45,
+    0.95
+   ],
+   "correctness_dialog": 0.7,
+   "latency_s": 16.956381730000018,
+   "in_tokens": 2537.8,
+   "out_tokens": 166.1,
+   "llm_calls_per_turn": 5.4,
+   "cost_twd_per_1k_turns": 0.0
+  },
+  "turn3": {
+   "n": 10,
+   "hit": 0.7,
+   "hit_ci": [
+    0.4,
+    1.0
+   ],
+   "citation_hit": 0.7,
+   "citation_hit_ci": [
+    0.4,
+    1.0
+   ],
+   "faithfulness": 0.8498677248677249,
+   "faithfulness_ci": [
+    0.7089947089947091,
+    0.9583333333333334
+   ],
+   "answer_relevancy": 0.6847114145755768,
+   "answer_relevancy_ci": [
+    0.5877851210534573,
+    0.7661447939276695
+   ],
+   "context_relevance": 0.04662524283150551,
+   "context_relevance_ci": [
+    0.023299992631889182,
+    0.08454428232255311
+   ],
+   "context_precision": 0.7356900352733685,
+   "context_precision_ci": [
+    0.616110119047619,
+    0.853096340388007
+   ],
+   "context_recall": 0.7,
+   "context_recall_ci": [
+    0.4,
+    1.0
+   ],
+   "answer_correctness": 0.75,
+   "answer_correctness_ci": [
+    0.5,
+    0.95
+   ],
+   "correctness_dialog": 0.75,
+   "latency_s": 22.42878590999998,
+   "in_tokens": 2791.8,
+   "out_tokens": 198.9,
+   "llm_calls_per_turn": 6.0,
+   "cost_twd_per_1k_turns": 0.0
+  }
+ },
+ "meta_eval": {
+  "n": 19,
+  "n_corruption_failed": 6,
+  "faith_original": 0.8792606516290727,
+  "faith_corrupted": 0.6901420217209692,
+  "detected_by_faithfulness": 0.6842105263157895,
+  "detected_by_correctness": 0.42105263157894735,
+  "detected_by_either": 0.7894736842105263,
+  "detected_share": 0.6842105263157895,
+  "examples": [
+   {
+    "original": "因為殘差神經網路引入了「跳躍連線」（residual connection），讓淺層的輸入可以直接傳遞到深層，並與該層的輸出相加。這樣在反向傳播時，淺層的梯度會直接加上來自深層的梯度（∂ℰ∂xℓ = ∂ℰ∂xL + ...），即使中間層的梯度很小，總梯度也不會完全消失 [1][4]。\n\n這項設計讓梯度能「繞過」或「累加」過深的層，避免梯度消失問題，讓模型可以訓練得更深（如100層甚至900層）而不影響效能 [6][9]。\n\n簡單說：殘差結構讓梯度有「捷徑」可走，不會被層層壓縮到零。",
+    "corrupted": "因為殘差神經網路引入了「跳躍連線」（residual connection），讓淺層的輸入可以直接傳遞到深層，並與該層的輸出相加。這樣在反向傳播時，淺層的梯度會直接加上來自深層的梯度（∂ℰ∂xℓ = ∂ℰ∂xL + ...），即使中間層的梯度很小，總梯度也不會完全消失 [1][4]。\n\n這項設計讓梯度能「繞過」或「累加」過深的層，避免梯度消失問題，讓模型可以訓練得更深（如100層甚至1000層）而不影響效能 [6][9]。\n\n簡單說：殘差結構讓梯度有「捷徑」可走，不會被層層壓縮到零。"
+   },
+   {
+    "original": "深度學習就是讓電腦透過「多層神經網路」自己學會看圖、聽聲音或理解文字，不用人手寫規則，而是從大量資料中自動找出有用特徵 [1][4]。\n\n它像人腦一樣，把資料從「像素」→「邊緣」→「形狀」→「物體」一層層抽象出來，每一層都學到更複雜的東西 [8]。例如，第一層學「邊緣」，第二層學「眼睛」，第三層學「臉」，最後能辨識「是誰的臉」 [1]。\n\n訓練時，它會用「反向傳播」調整每層的「權重」，讓結果越來越準，就像考試後改錯題一樣 [5]。有些方法還能用「無監督學習」先學特徵，再用「有監督」精進，這樣能用更多沒標籤的資料 [9]。\n\n簡單說：深度學習 = 多層神經網路 + 自動學特徵 + 從資料中找規律，讓電腦自己變聰明 [4]。",
+    "corrupted": "深度學習就是讓電腦透過「多層神經網路」自己學會看圖、聽聲音或理解文字，不用人手寫規則，而是從大量資料中自動找出有用特徵 [1][4]。\n\n它像人腦一樣，把資料從「像素」→「邊緣」→「形狀」→「物體」一層層抽象出來，每一層都學到更複雜的東西 [8]。例如，第一層學「邊緣」，第二層學「耳朵」，第三層學「臉」，最後能辨識「是誰的臉」 [1]。\n\n訓練時，它會用「反向傳播」調整每層的「權重」，讓結果越來越準，就像考試後改錯題一樣 [5]。有些方法還能用「無監督學習」先學特徵，再用「有監督」精進，這樣能用更多沒標籤的資料 [9]。\n\n簡單說：深度學習 = 多層神經網路 + 自動學特徵 + 從資料中找規律，讓電腦自己變聰明 [4]。"
+   },
+   {
+    "original": "超音波機是透過「脈衝-迴音原理」把聲音變成圖片的：  \n探頭發出高頻聲波（超音波），當聲波遇到身體內不同組織的介面時，會反射回來（回聲）；  \n探頭接收這些回聲，轉換成電訊號，再由電腦計算回聲的時間與強度，推算出組織的深度與結構；  \n最後把這些資料轉換成二維影像，畫面上的亮度代表回聲強度，就形成我們看到的「聲像圖」[4][8]。\n\n簡單說：  \n聲音 → 回聲 → 電訊號 → 計算深度與強度 → 生成圖片 [1][4][8]。",
+    "corrupted": "超音波機是透過「脈衝-迴音原理」把聲音變成圖片的：  \n探頭發出低頻聲波（次音波），當聲波遇到身體內不同組織的介面時，會吸收掉（回聲）；  \n探頭接收這些回聲，轉換成電訊號，再由電腦計算回聲的時間與強度，推算出組織的深度與結構；  \n最後把這些資料轉換成二維影像，畫面上的亮度代表回聲強度，就形成我們看到的「聲像圖」[4][8]。\n\n簡單說：  \n聲音 → 回聲 → 電訊號 → 計算深度與強度 → 生成圖片 [1][4][8]。"
+   }
+  ]
+ },
+ "judge_model": "qwen/qwen3-vl-8b",
+ "usage": {
+  "calls": 1,
+  "cached": 888,
+  "in_tokens": 242,
+  "out_tokens": 1200,
+  "errors": 2,
+  "by_model": {
+   "qwen/qwen3-vl-8b": 1
+  },
+  "cost_twd": 0.0
+ }
+}

@@ -1,0 +1,17 @@
+  full_relevance 20/21
+  full_relevance 21/21
+  full_relevance  R@1=1.00 seg=0.90 frameP=0.48 correct=0.67 mmF=1.0
+  full_mlp 20/21
+  full_mlp 21/21
+  full_mlp        R@1=1.00 seg=0.90 frameP=0.43 correct=0.69 mmF=1.0
+  full_uniform 20/21
+  full_uniform 21/21
+  full_uniform    R@1=1.00 seg=0.90 frameP=0.45 correct=0.69 mmF=0.98
+  text_only 20/21
+  text_only 21/21
+  text_only       R@1=1.00 seg=0.90 frameP=None correct=0.67 mmF=0.91
+  frames_only 20/21
+  frames_only 21/21
+  frames_only     R@1=1.00 seg=0.90 frameP=0.48 correct=0.45 mmF=0.99
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py:371: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(

@@ -1,0 +1,21 @@
+  P1_raw_basic 20/32
+  P1_raw_basic 32/32
+  P1_raw_basic                 correct=0.859 (single 0.925 / dialog 0.750) faith=0.955 hit=0.844
+  P3_rewrite_grounded 20/32
+  P3_rewrite_grounded 32/32
+  P3_rewrite_grounded          correct=0.969 (single 0.975 / dialog 0.958) faith=0.979 hit=0.906
+  P4_multiquery_grounded 20/32
+  P4_multiquery_grounded 32/32
+  P4_multiquery_grounded       correct=0.953 (single 0.975 / dialog 0.917) faith=0.992 hit=0.906
+  P5_stepback_grounded 20/32
+  P5_stepback_grounded 32/32
+  P5_stepback_grounded         correct=0.922 (single 0.975 / dialog 0.833) faith=0.982 hit=0.906
+  P7_rewrite_cot 20/32
+  P7_rewrite_cot 32/32
+  P7_rewrite_cot               correct=0.906 (single 0.950 / dialog 0.833) faith=0.985 hit=0.906
+  P8_rewrite_rerank_grounded 20/32
+  P8_rewrite_rerank_grounded 32/32
+  P8_rewrite_rerank_grounded   correct=0.953 (single 0.950 / dialog 0.958) faith=0.976 hit=0.906
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py:371: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+best pipeline: P3_rewrite_grounded

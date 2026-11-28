@@ -1,0 +1,27 @@
+{
+ "articles": 81,
+ "chars": 341230,
+ "passages": 521,
+ "kb_qa": 684,
+ "kb_qa_rejected_unverifiable_or_dup": 96,
+ "eval_single": 54,
+ "eval_dialogues": 20,
+ "eval_turns": 60,
+ "types": {
+  "factoid": 233,
+  "explanation": 196,
+  "number_date": 138,
+  "list": 117
+ },
+ "usage": {
+  "calls": 40,
+  "cached": 320,
+  "in_tokens": 48742,
+  "out_tokens": 16034,
+  "errors": 0,
+  "by_model": {
+   "qwen/qwen3-vl-8b": 40
+  },
+  "cost_twd": 0.0
+ }
+}

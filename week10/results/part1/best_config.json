@@ -1,0 +1,9 @@
+{
+ "size": 256,
+ "overlap": 128,
+ "top_k": 10,
+ "mode": "chunk",
+ "rerank": true,
+ "pipeline": "P3_rewrite_grounded",
+ "note": "retrieval tuning preferred rerank; prompting winner decides the final pipeline"
+}

@@ -1,0 +1,30 @@
+  人工智慧            15380 chars 117 paragraphs
+  skip 人工智慧史 (missing or too short)
+  機器學習             7541 chars  77 paragraphs
+  深度學習             7329 chars  47 paragraphs
+  skip 人工神經網路 (missing or too short)
+  感知器              3426 chars  34 paragraphs
+  skip 多層感知器 (missing or too short)
+  429, wait 31s
+  skip 反向傳播算法 (missing or too short)
+  梯度下降法            1294 chars  16 paragraphs
+  skip 隨機梯度下降法 (missing or too short)
+  過適               1984 chars  14 paragraphs
+  skip 激活函數 (missing or too short)
+  skip 線性整流函數 (missing or too short)
+  skip Softmax函數 (missing or too short)
+  交叉熵               921 chars  15 paragraphs
+  監督學習             1783 chars  24 paragraphs
+  skip 無監督學習 (missing or too short)
+  429, wait 40s
+  skip 半監督學習 (missing or too short)
+  skip 強化學習 (missing or too short)
+  skip 遷移學習 (missing or too short)
+  支援向量機            6501 chars  63 paragraphs
+  skip 決策樹學習 (missing or too short)
+  隨機森林             4629 chars  63 paragraphs
+  skip K-平均演算法 (missing or too short)
+  主成分分析            3507 chars  47 paragraphs
+  skip 自編碼器 (missing or too short)
+  skip 變分自編碼器 (missing or too short)
+  429, wait 39s

@@ -1,0 +1,32 @@
+  size= 128 overlap=   0 chunks= 2692 hit@5=0.728
+  size= 128 overlap=  16 chunks= 3150 hit@5=0.719
+  size= 128 overlap=  32 chunks= 3632 hit@5=0.781
+  size= 128 overlap=  64 chunks= 4994 hit@5=0.789
+  size= 256 overlap=   0 chunks= 1372 hit@5=0.789
+  size= 256 overlap=  32 chunks= 1611 hit@5=0.807
+  size= 256 overlap=  64 chunks= 1798 hit@5=0.789
+  size= 256 overlap= 128 chunks= 2604 hit@5=0.798
+  size= 384 overlap=   0 chunks=  921 hit@5=0.842
+  size= 384 overlap=  48 chunks= 1061 hit@5=0.833
+  size= 384 overlap=  96 chunks= 1199 hit@5=0.833
+  size= 384 overlap= 192 chunks= 1734 hit@5=0.825
+  size= 512 overlap=   0 chunks=  701 hit@5=0.860
+  size= 512 overlap=  64 chunks=  800 hit@5=0.860
+  size= 512 overlap= 128 chunks=  903 hit@5=0.833
+  size= 512 overlap= 256 chunks= 1300 hit@5=0.895
+  size= 768 overlap=   0 chunks=  484 hit@5=0.877
+  size= 768 overlap=  96 chunks=  540 hit@5=0.895
+  size= 768 overlap= 192 chunks=  604 hit@5=0.912
+  size= 768 overlap= 384 chunks=  850 hit@5=0.904
+  size=1024 overlap=   0 chunks=  374 hit@5=0.904
+  size=1024 overlap= 128 chunks=  413 hit@5=0.904
+  size=1024 overlap= 256 chunks=  458 hit@5=0.886
+  size=1024 overlap= 512 chunks=  624 hit@5=0.886
+best (stability, budget 2600 chars): {'size': 256, 'overlap': 128, 'top_k': 10, 'hit': 0.8947368421052632, 'mrr': 0.6716409078251183, 'stability': 0.8508771929824561}
+  mode chunk           hit=0.895 mrr=0.672
+  mode qa              hit=0.474 mrr=0.346
+  mode hybrid          hit=0.904 mrr=0.563
+  mode chunk+rerank    hit=0.930 mrr=0.749
+  mode hybrid+rerank   hit=0.930 mrr=0.744
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py:371: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(

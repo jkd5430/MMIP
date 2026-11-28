@@ -1,0 +1,17 @@
+  no_rag 20/32
+  no_rag 32/32
+  no_rag       correct=0.250 (local 0.23 / relational 0.29 / global 0.30) faith=None
+  naive_rag 20/32
+  naive_rag 32/32
+  naive_rag    correct=0.797 (local 0.75 / relational 1.00 / global 0.70) faith=0.959
+  graph_local 20/32
+  [llm] local call failed: HTTP 400 {"error":"Context size has been exceeded."}
+  [llm] local call failed: HTTP 400 {"error":"Context size has been exceeded."}
+  graph_local 32/32
+  graph_local  correct=0.703 (local 0.65 / relational 0.79 / global 0.80) faith=0.978
+  graph_global 20/32
+  graph_global 32/32
+  graph_global correct=0.328 (local 0.33 / relational 0.29 / global 0.40) faith=0.845
+  graph_auto   correct=0.656 routed_global=4
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py:371: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(

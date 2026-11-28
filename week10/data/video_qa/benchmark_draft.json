@@ -1,0 +1,292 @@
+[
+ {
+  "video": "transcript_talk.mp4",
+  "start": 0,
+  "end": 10,
+  "modality": "visual",
+  "id": "transcript_t-0",
+  "question": "畫面中顯示的郵件封面地址是哪一所大學？",
+  "answer": "立聯合大學",
+  "history": []
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 0,
+  "end": 10,
+  "modality": "visual",
+  "id": "transcript_t-0f",
+  "question": "那這封郵件是什麼用途的？",
+  "answer": "這是註冊單相關的郵件，處理日期為114/07/21。",
+  "history": [
+   {
+    "role": "user",
+    "content": "畫面中顯示的郵件封面地址是哪一所大學？"
+   },
+   {
+    "role": "assistant",
+    "content": "立聯合大學"
+   }
+  ]
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 20,
+  "end": 30,
+  "modality": "visual",
+  "id": "transcript_t-1",
+  "question": "成績單上「西班牙文(一)」的成績是多少？",
+  "answer": "53",
+  "history": []
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 20,
+  "end": 30,
+  "modality": "visual",
+  "id": "transcript_t-1f",
+  "question": "這門課為什麼成績這麼低？",
+  "answer": "學生表示完全學不起來。",
+  "history": [
+   {
+    "role": "user",
+    "content": "成績單上「西班牙文(一)」的成績是多少？"
+   },
+   {
+    "role": "assistant",
+    "content": "53"
+   }
+  ]
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 30,
+  "end": 40,
+  "modality": "visual",
+  "id": "transcript_t-2",
+  "question": "學生提到「全民國防教育軍事訓練(一)」成績接近不及格，實際成績是多少？",
+  "answer": "64",
+  "history": []
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 30,
+  "end": 40,
+  "modality": "visual",
+  "id": "transcript_t-2f",
+  "question": "那他後來怎麼處理兵役見面？",
+  "answer": "他因體重過重，不用兵役見面。",
+  "history": [
+   {
+    "role": "user",
+    "content": "學生提到「全民國防教育軍事訓練(一)」成績接近不及格，實際成績是多少？"
+   },
+   {
+    "role": "assistant",
+    "content": "64"
+   }
+  ]
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 20,
+  "end": 30,
+  "modality": "speech",
+  "id": "transcript_t-3",
+  "question": "學生在影片中提到「日文(一)」和「日文(二)」成績分別是多少？",
+  "answer": "88 和 87",
+  "history": []
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 20,
+  "end": 30,
+  "modality": "speech",
+  "id": "transcript_t-3f",
+  "question": "那他為什麼能過這兩門課？",
+  "answer": "因為老師請他幫忙，所以剛好可以過。",
+  "history": [
+   {
+    "role": "user",
+    "content": "學生在影片中提到「日文(一)」和「日文(二)」成績分別是多少？"
+   },
+   {
+    "role": "assistant",
+    "content": "88 和 87"
+   }
+  ]
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 70,
+  "end": 73,
+  "modality": "visual",
+  "id": "transcript_t-4",
+  "question": "成績單底部顯示的「學業平均成績」是多少？",
+  "answer": "74.8",
+  "history": []
+ },
+ {
+  "video": "transcript_talk.mp4",
+  "start": 70,
+  "end": 73,
+  "modality": "visual",
+  "id": "transcript_t-4f",
+  "question": "這平均成績代表什麼？",
+  "answer": "代表學生整體學業表現，未達優等標準。",
+  "history": [
+   {
+    "role": "user",
+    "content": "成績單底部顯示的「學業平均成績」是多少？"
+   },
+   {
+    "role": "assistant",
+    "content": "74.8"
+   }
+  ]
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 0,
+  "end": 10,
+  "modality": "visual",
+  "id": "phone_operat-0",
+  "question": "使用者在影片中是如何啟用藍牙功能的？",
+  "answer": "使用者從手機主螢幕滑動開啟控制中心，並點擊「藍牙」圖示啟用藍牙功能。",
+  "history": []
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 0,
+  "end": 10,
+  "modality": "visual",
+  "id": "phone_operat-0f",
+  "question": "那下一步呢？",
+  "answer": "使用者點擊螢幕右上角的「藍色圓形」按鈕，切換至快速設定面板後再次點擊「藍牙」圖示。",
+  "history": [
+   {
+    "role": "user",
+    "content": "使用者在影片中是如何啟用藍牙功能的？"
+   },
+   {
+    "role": "assistant",
+    "content": "使用者從手機主螢幕滑動開啟控制中心，並點擊「藍牙」圖示啟用藍牙功能。"
+   }
+  ]
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 20,
+  "end": 21,
+  "modality": "visual",
+  "id": "phone_operat-1",
+  "question": "在藍牙設定頁面中，使用者點選了哪個選項來查看已連接的裝置？",
+  "answer": "使用者點選了「已連接的裝置」選項。",
+  "history": []
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 20,
+  "end": 21,
+  "modality": "visual",
+  "id": "phone_operat-1f",
+  "question": "那這個裝置叫什麼名字？",
+  "answer": "裝置名稱是「古 No name」。",
+  "history": [
+   {
+    "role": "user",
+    "content": "在藍牙設定頁面中，使用者點選了哪個選項來查看已連接的裝置？"
+   },
+   {
+    "role": "assistant",
+    "content": "使用者點選了「已連接的裝置」選項。"
+   }
+  ]
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 10,
+  "end": 20,
+  "modality": "visual",
+  "id": "phone_operat-2",
+  "question": "使用者在快速設定面板中點擊了哪個圖示來切換藍牙？",
+  "answer": "使用者點擊了「藍牙」圖示。",
+  "history": []
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 10,
+  "end": 20,
+  "modality": "visual",
+  "id": "phone_operat-2f",
+  "question": "那這個面板還有哪些其他功能？",
+  "answer": "面板上還有 Wi-Fi、音量、位置、飛行模式和夜間模式等選項。",
+  "history": [
+   {
+    "role": "user",
+    "content": "使用者在快速設定面板中點擊了哪個圖示來切換藍牙？"
+   },
+   {
+    "role": "assistant",
+    "content": "使用者點擊了「藍牙」圖示。"
+   }
+  ]
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 0,
+  "end": 10,
+  "modality": "visual",
+  "id": "phone_operat-3",
+  "question": "影片中顯示的時間是幾點几分？",
+  "answer": "影片中顯示的時間是 23:48。",
+  "history": []
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 0,
+  "end": 10,
+  "modality": "visual",
+  "id": "phone_operat-3f",
+  "question": "那日期是幾號？",
+  "answer": "日期是 11月18日星期四。",
+  "history": [
+   {
+    "role": "user",
+    "content": "影片中顯示的時間是幾點几分？"
+   },
+   {
+    "role": "assistant",
+    "content": "影片中顯示的時間是 23:48。"
+   }
+  ]
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 20,
+  "end": 21,
+  "modality": "visual",
+  "id": "phone_operat-4",
+  "question": "使用者在藍牙設定頁面點擊「連接」按鈕後，會發生什麼事？",
+  "answer": "使用者點擊「連接」按鈕後，會建立與「古 No name」裝置的藍牙連接。",
+  "history": []
+ },
+ {
+  "video": "phone_operation.mp4",
+  "start": 20,
+  "end": 21,
+  "modality": "visual",
+  "id": "phone_operat-4f",
+  "question": "那這個裝置是什麼類型？",
+  "answer": "根據畫面文字，這個裝置名稱為「古 No name」，應為已連接的藍牙裝置。",
+  "history": [
+   {
+    "role": "user",
+    "content": "使用者在藍牙設定頁面點擊「連接」按鈕後，會發生什麼事？"
+   },
+   {
+    "role": "assistant",
+    "content": "使用者點擊「連接」按鈕後，會建立與「古 No name」裝置的藍牙連接。"
+   }
+  ]
+ }
+]

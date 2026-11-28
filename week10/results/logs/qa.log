@@ -1,0 +1,20 @@
+passages: 521 (eval sampled from 71 of them)
+  KB QA 20/260
+  KB QA 40/260
+  KB QA 60/260
+  KB QA 80/260
+  KB QA 100/260
+  KB QA 120/260
+  KB QA 140/260
+  KB QA 160/260
+  KB QA 180/260
+  KB QA 200/260
+  KB QA 220/260
+  KB QA 240/260
+  KB QA 260/260
+  eval QA 20/60
+  eval QA 40/60
+  eval QA 60/60
+  dialogues 20/40
+  dialogues 40/40
+{'articles': 81, 'chars': 341230, 'passages': 521, 'kb_qa': 684, 'kb_qa_rejected_unverifiable_or_dup': 96, 'eval_single': 54, 'eval_dialogues': 20, 'eval_turns': 60, 'types': {'factoid': 233, 'explanation': 196, 'number_date': 138, 'list': 117}, 'usage': {'calls': 40, 'cached': 320, 'in_tokens': 48742, 'out_tokens': 16034, 'errors': 0, 'by_model': {'qwen/qwen3-vl-8b': 40}, 'cost_twd': 0.0}}

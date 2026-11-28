@@ -1,0 +1,147 @@
+{
+ "n": 32,
+ "table": {
+  "no_rag": {
+   "n": 32,
+   "correctness": 0.25,
+   "correctness_ci": [
+    0.15625,
+    0.328125
+   ],
+   "faithfulness": null,
+   "faithfulness_ci": [
+    null,
+    null
+   ],
+   "latency_s": 9.792577209375,
+   "latency_s_ci": [
+    8.61887588203125,
+    11.068564339375
+   ],
+   "in_tokens": 75.40625,
+   "in_tokens_ci": [
+    73.59296875,
+    77.46953125
+   ],
+   "correctness_local": 0.225,
+   "correctness_relational": 0.2857142857142857,
+   "correctness_global": 0.3
+  },
+  "naive_rag": {
+   "n": 32,
+   "correctness": 0.796875,
+   "correctness_ci": [
+    0.6875,
+    0.890625
+   ],
+   "faithfulness": 0.9593750000000001,
+   "faithfulness_ci": [
+    0.909375,
+    0.9922265625
+   ],
+   "latency_s": 15.942188287500002,
+   "latency_s_ci": [
+    13.589107804140623,
+    18.928267963515626
+   ],
+   "in_tokens": 1566.78125,
+   "in_tokens_ci": [
+    1452.328125,
+    1722.13671875
+   ],
+   "correctness_local": 0.75,
+   "correctness_relational": 1.0,
+   "correctness_global": 0.7
+  },
+  "graph_local": {
+   "n": 32,
+   "correctness": 0.703125,
+   "correctness_ci": [
+    0.59375,
+    0.8125
+   ],
+   "faithfulness": 0.9783870967741936,
+   "faithfulness_ci": [
+    0.9583790322580645,
+    0.9945161290322581
+   ],
+   "latency_s": 16.71755825625,
+   "latency_s_ci": [
+    14.40127983117187,
+    19.2918519703125
+   ],
+   "in_tokens": 3522.78125,
+   "in_tokens_ci": [
+    3250.85625,
+    3753.75234375
+   ],
+   "correctness_local": 0.65,
+   "correctness_relational": 0.7857142857142857,
+   "correctness_global": 0.8
+  },
+  "graph_global": {
+   "n": 32,
+   "correctness": 0.328125,
+   "correctness_ci": [
+    0.203125,
+    0.453125
+   ],
+   "faithfulness": 0.845,
+   "faithfulness_ci": [
+    0.71965625,
+    0.9487578125000001
+   ],
+   "latency_s": 119.19044382499999,
+   "latency_s_ci": [
+    103.08069365312505,
+    137.57505390062494
+   ],
+   "in_tokens": 6756.90625,
+   "in_tokens_ci": [
+    6620.75390625,
+    6874.34140625
+   ],
+   "correctness_local": 0.325,
+   "correctness_relational": 0.2857142857142857,
+   "correctness_global": 0.4
+  },
+  "graph_auto": {
+   "n": 32,
+   "routed_global": 4,
+   "correctness": 0.65625,
+   "correctness_ci": [
+    0.53125,
+    0.78125
+   ],
+   "faithfulness": 0.9783870967741936,
+   "faithfulness_ci": [
+    0.9590161290322581,
+    0.9945161290322581
+   ],
+   "latency_s": 36.21447229062498,
+   "latency_s_ci": [
+    18.002821708125005,
+    59.047172844531204
+   ],
+   "in_tokens": 3970.53125,
+   "in_tokens_ci": [
+    3550.73828125,
+    4392.557031249999
+   ],
+   "correctness_local": 0.65,
+   "correctness_relational": 0.7142857142857143,
+   "correctness_global": 0.6
+  }
+ },
+ "usage": {
+  "calls": 1,
+  "cached": 509,
+  "in_tokens": 1823,
+  "out_tokens": 1200,
+  "errors": 2,
+  "by_model": {
+   "qwen/qwen3-vl-8b": 1
+  },
+  "cost_twd": 0.0
+ }
+}

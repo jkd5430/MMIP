@@ -1,0 +1,10 @@
+  ingest transcript_talk.mp4 (talking)
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\clip\modeling_clip.py:540: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\whisper\generation_whisper.py:509: FutureWarning: The input name `inputs` is deprecated. Please make sure to use `input_features` instead.
+  warnings.warn(
+You have passed task=transcribe, but also have set `forced_decoder_ids` to [[1, None], [2, 50359]] which creates a conflict. `forced_decoder_ids` will be ignored in favor of task=transcribe.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+    73s video, 73 frames, 64 key frames, 23 ASR chunks, 8 segments, 91s
+  ingest phone_operation.mp4 (silent)
+    21s video, 21 frames, 21 key frames, 0 ASR chunks, 3 segments, 21s

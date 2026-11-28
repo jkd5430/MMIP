@@ -1,0 +1,10 @@
+[11:58:06] qa done
+[11:58:19] tune (LLM unloaded, embeddings on GPU)
+[11:59:59] prompting
+[12:29:36] rag_demo
+[12:31:07] part3
+[13:01:50] graph_build
+[13:03:39] graph_eval
+[13:19:21] video (demo corpus)
+[13:23:36] report
+[13:23:38] all done

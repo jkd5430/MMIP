@@ -1,0 +1,7 @@
+{
+ "size": 256,
+ "overlap": 128,
+ "top_k": 10,
+ "mode": "chunk",
+ "rerank": true
+}

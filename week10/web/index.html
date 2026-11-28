@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MMIP 第十週 RAG 實驗室</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">MMIP 第十週 · 檢索增強生成實驗室</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="rag" role="tab">作業一 · 多輪 RAG</button>
+    <button class="tab" data-tab="video" role="tab">作業二 · VideoRAG</button>
+    <button class="tab" data-tab="graph" role="tab">作業四 · GraphRAG</button>
+  </nav>
+  <div class="status" id="status">載入中…</div>
+</header>
+
+<main>
+  <!-- ======================= RAG ======================= -->
+  <section class="pane active" id="pane-rag">
+    <div class="chat">
+      <div class="settings">
+        <label>Chunk <select id="r-size"><option>128</option><option selected>256</option><option>384</option><option>512</option><option>768</option><option>1024</option></select></label>
+        <label>Overlap <select id="r-overlap"><option value="0">0%</option><option value="0.125">12.5%</option><option value="0.25" selected>25%</option><option value="0.5">50%</option></select></label>
+        <label>Top-K <select id="r-topk"><option>1</option><option>2</option><option>3</option><option selected>5</option><option>8</option><option>10</option></select></label>
+        <label>檢索 <select id="r-mode"><option value="hybrid">hybrid</option><option value="chunk">chunk</option><option value="qa">QA 問題索引</option></select></label>
+        <label>Prompting <select id="r-pipe"></select></label>
+        <button class="ghost" id="r-best" title="套用 tune / prompting 實驗選出的最佳設定">套用最佳設定</button>
+      </div>
+      <div class="msgs" id="r-msgs">
+        <div class="hint">知識庫：中文維基百科「AI／電腦視覺／醫學影像」條目。可以連續追問，例如：<br>
+          <button class="chip">卷積神經網路是誰提出的？</button><button class="chip">它跟 Transformer 有什麼不同？</button><button class="chip">那 ViT 呢？</button></div>
+      </div>
+      <form class="composer" id="r-form"><textarea id="r-input" rows="2" placeholder="輸入問題，Enter 送出，Shift+Enter 換行"></textarea><button>送出</button><button type="button" class="ghost" id="r-clear">清除對話</button></form>
+    </div>
+    <aside class="side">
+      <h3>檢索過程</h3>
+      <div id="r-trace" class="trace muted">送出問題後，這裡會顯示改寫後的獨立問題、檢索查詢與參考段落。</div>
+      <h3>Reference</h3>
+      <div id="r-refs" class="refs"></div>
+    </aside>
+  </section>
+
+  <!-- ======================= VIDEO ======================= -->
+  <section class="pane" id="pane-video">
+    <div class="chat">
+      <div class="settings">
+        <label>Frame selection <select id="v-sel"><option value="relevance">relevance + MMR</option><option value="mlp">MLP（講義 p61）</option><option value="uniform">uniform</option></select></label>
+        <span id="v-corpus" class="muted"></span>
+      </div>
+      <div class="msgs" id="v-msgs"><div class="hint">影片庫：data/videos/talking（有說話）與 data/videos/silent（操作影片）。可以問「影片裡第二步做了什麼？」再追問「那之後呢？」</div></div>
+      <form class="composer" id="v-form"><textarea id="v-input" rows="2" placeholder="問影片內容…"></textarea><button>送出</button><button type="button" class="ghost" id="v-clear">清除對話</button></form>
+    </div>
+    <aside class="side">
+      <video id="v-player" controls preload="metadata"></video>
+      <h3>選出的影格</h3>
+      <div id="v-frames" class="frames muted">—</div>
+      <h3>檢索到的片段</h3>
+      <div id="v-refs" class="refs"></div>
+    </aside>
+  </section>
+
+  <!-- ======================= GRAPH ======================= -->
+  <section class="pane" id="pane-graph">
+    <div class="chat">
+      <div class="settings">
+        <label>搜尋模式 <select id="g-mode"><option value="auto">auto（路由）</option><option value="local">local</option><option value="global">global</option></select></label>
+        <span class="muted">論文：VideoRAG (Jeong et al., ACL Findings 2025)</span>
+      </div>
+      <div class="msgs" id="g-msgs"><div class="hint">例如：<button class="chip">VideoRAG 的 frame selection 怎麼做？</button><button class="chip">請用 5W1H 摘要這篇論文</button></div></div>
+      <form class="composer" id="g-form"><textarea id="g-input" rows="2" placeholder="問這篇論文…"></textarea><button>送出</button><button type="button" class="ghost" id="g-clear">清除對話</button></form>
+    </div>
+    <aside class="side">
+      <h3>知識圖譜 <span class="muted" id="g-stats"></span></h3>
+      <div id="g-net"></div>
+      <h3>本輪用到的內容</h3>
+      <div id="g-trace" class="trace muted">—</div>
+    </aside>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

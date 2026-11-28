@@ -1,0 +1,6 @@
+.env
+__pycache__/
+data/huggingface/
+data/cache/
+data/video_index/
+data/uploads/

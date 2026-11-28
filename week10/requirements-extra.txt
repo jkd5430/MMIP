@@ -1,0 +1,15 @@
+# Week 10 runs in the Week 9 conda env (mmip_week9: python 3.10, torch 2.4.1+cu118, transformers 4.46.3).
+# Extra packages on top of it:
+opencc-python-reimplemented==0.1.7   # simplified -> Taiwan traditional
+networkx==3.1                        # graph + Louvain communities
+PyMuPDF==1.24.11                     # paper PDF text
+imageio-ffmpeg==0.5.1                # bundled ffmpeg for frame / audio extraction
+scikit-learn==1.2.1                  # K-means key frames, frame-selector MLP
+huggingface_hub==0.36.2
+matplotlib==3.6.3
+opencv-python==4.7.0.72
+requests==2.31.0
+
+# Not pip: LM Studio (https://lmstudio.ai) with model qwen/qwen3-vl-8b, CLI `lms` on PATH.
+# Models downloaded by `python main.py download` into data/models/:
+#   BAAI/bge-m3, BAAI/bge-reranker-v2-m3, openai/clip-vit-base-patch32, openai/whisper-medium

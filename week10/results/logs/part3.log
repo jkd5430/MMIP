@@ -1,0 +1,10 @@
+  P3_rewrite_grounded 20/60
+  P3_rewrite_grounded 40/60
+  P3_rewrite_grounded 60/60
+  P1_raw_basic 20/32
+  [llm] local call failed: HTTP 400 {"error":"Context size has been exceeded."}
+  [llm] local call failed: HTTP 400 {"error":"Context size has been exceeded."}
+  P1_raw_basic 32/32
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py:371: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+RAGAS final: {'hit': 0.867, 'citation_hit': 0.817, 'faithfulness': 0.882, 'answer_relevancy': 0.778, 'context_relevance': 0.068, 'context_precision': 0.793, 'context_recall': 0.883, 'answer_correctness': 0.883, 'correctness_single': 0.967, 'correctness_dialog': 0.8, 'latency_s': 14.045, 'in_tokens': 2352.117, 'out_tokens': 163.15, 'llm_calls_per_turn': 3.233, 'cost_twd_per_1k_turns': 0.0}
