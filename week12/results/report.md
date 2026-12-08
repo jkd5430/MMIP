@@ -168,6 +168,16 @@
 | 2 | 那東京呢？兩個地方現在差幾度？ | 那東京呢?兩個地方現在差幾度? | 0.0 | get_weather → calculator | 臺北現在18.1°C，東京9.1°C，兩地溫差是9.0°C。 | 1.5 | 4.4 | 0.5 | [使用者](../results/outputs/audio/voice_user_2.wav)／[Agent](../results/outputs/audio/voice_agent_2.wav) |
 | 3 | 好，最後幫我把船的那組照片拼成一張全景圖。 | 好,最後幫我把船的那組照片拼成一張全景圖 | 0.0 | stitch_images | 船的照片已拼接完成，全景圖存放在 results/outputs/boat_panorama.jpg，尺寸為 2763×686 像素，耗時 1.18 秒。 | 1.0 | 4.7 | 0.6 | [使用者](../results/outputs/audio/voice_user_3.wav)／[Agent](../results/outputs/audio/voice_agent_3.wav) |
 
+**真人麥克風錄音**（`python main.py hw2_mic`）：一段手機錄音依停頓切成 3 句，依序送進同一個流程。CER 是和事先準備的講稿比，講的時候用字和講稿不完全一樣，所以 CER 同時包含口誤與辨識錯誤。第 1 輪的 STT 秒數包含第一次載入 Whisper。
+
+| 輪 | 錄音片段（秒） | 講稿 | STT 結果 | CER（對講稿） | Agent 用的 Function | Agent 回答（節錄） | STT 秒 | Agent 秒 | TTS 秒 | 音檔 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1.0–4.7 | 台北現在的天氣怎麼樣？ | 臺北現在的天氣怎麼樣 | 0.0 | get_weather | 臺北現在氣溫23.5°C，體感溫度27.8°C，濕度93%，微風4.8公里/小時，局部多雲。今天最高溫29.8°C，最低21.7°C，降雨機率84%；明天最高23.4°C，最低20.1°C，降雨機率25%。 | 29.0 | 28.5 | 1.3 | [Agent](../results/outputs/audio/mic_agent_1.wav) |
+| 2 | 7.6–10.7 | 那東京呢？兩個地方差幾度？ | 那東京呢?兩個地方差多少度? | 0.182 | get_weather → calculator | 臺北現在23.5°C，東京11.8°C，兩地溫差11.7°C。東京較冷，且今天有雨，記得帶傘！ | 1.5 | 5.5 | 0.6 | [Agent](../results/outputs/audio/mic_agent_2.wav) |
+| 3 | 14.4–19.2 | 幫我把船的那組照片拼成一張全景圖。 | 然後幫我把船的那張照片拼成一張全鏡圖 | 0.25 | stitch_images | 船的照片已拼接完成，結果存放在 results/outputs/boat_panorama_mic.jpg，尺寸為 2763×686 像素，花費 1.51 秒。 | 1.2 | 5.6 | 0.6 | [Agent](../results/outputs/audio/mic_agent_3.wav) |
+
+註：第 3 輪的拼接結果原本寫到 results/outputs/boat_panorama.jpg，會蓋掉合成語音那次的結果，所以事後改名為 boat_panorama_mic.jpg（JSON 內 7 處路徑一併替換）。
+
 ## 作業三：更全能的 AI Agent
 
 ### 1. 兩個 Agent Skills

@@ -353,3 +353,69 @@ def hw2_voice(args):
                       'trace': tr, 'tts': tts, 'turn_seconds': round(total, 2)})
         _p('   STT: %s (CER %.3f)\n   Agent: %s\n   %.1fs' % (stt['text'], turns[-1]['cer'], tr['final'], total))
     save_json(H2 / 'voice.json', {'turns': turns, 'tools': reg.names()})
+
+
+def split_utterances(audio, out_dir, min_gap=1.5, noise_db=-35):
+    """Cut one recording into utterances at pauses >= min_gap seconds (ffmpeg silencedetect)."""
+    import subprocess
+    import imageio_ffmpeg
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    r = subprocess.run([ff, '-hide_banner', '-i', str(audio), '-af', 'silencedetect=noise=%ddB:d=0.3' % noise_db,
+                        '-f', 'null', '-'], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    log = r.stderr.decode('utf-8', 'replace')
+    dur = float(re.search(r'Duration: (\d+):(\d+):([\d.]+)', log).group(3)) + \
+        60 * int(re.search(r'Duration: (\d+):(\d+)', log).group(2))
+    starts = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log)]
+    ends = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', log)]
+    silences = list(zip(starts, ends + [dur] * (len(starts) - len(ends))))
+    speech, t = [], 0.0                       # speech = gaps between silences
+    for s, e in silences:
+        if s - t > 0.2:
+            speech.append([t, s])
+        t = e
+    if dur - t > 0.2:
+        speech.append([t, dur])
+    utts = []
+    for seg in speech:                        # merge pieces separated by short pauses
+        if utts and seg[0] - utts[-1][1] < min_gap:
+            utts[-1][1] = seg[1]
+        else:
+            utts.append(seg)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    files = []
+    for i, (s, e) in enumerate(utts, 1):
+        s, e = max(0.0, s - 0.3), min(dur, e + 0.3)
+        f = out_dir / ('mic_utt_%d.wav' % i)
+        subprocess.run([ff, '-y', '-hide_banner', '-loglevel', 'error', '-i', str(audio), '-ss', '%.2f' % s,
+                        '-to', '%.2f' % e, '-ac', '1', '-ar', '16000', str(f)], check=True)
+        files.append({'file': f, 'start': round(s, 2), 'end': round(e, 2)})
+    return files
+
+
+MIC_SCRIPT = ['台北現在的天氣怎麼樣？', '那東京呢？兩個地方差幾度？', '幫我把船的那組照片拼成一張全景圖。']   # what the user planned to say
+
+
+def hw2_mic(args):
+    """Same 3-turn conversation, but the user speech is a real microphone recording (one file, split at pauses)."""
+    from . import tools_speech as sp
+    src = resolve(args.question or 'data/audio/mic/mic_recording.m4a')
+    reg = toolsets.get('all')
+    utts = split_utterances(src, DATA / 'audio' / 'mic')
+    _p('%d utterances: %s' % (len(utts), [(u['start'], u['end']) for u in utts]))
+    history, turns = [], []
+    for i, u in enumerate(utts, 1):
+        said = MIC_SCRIPT[i - 1] if i <= len(MIC_SCRIPT) else ''
+        t0 = time.perf_counter()
+        stt = sp.speech_to_text(str(u['file']))
+        ag = Agent(reg, style=args.style, max_steps=12, use_llm_cache=False, extra=VOICE_CONTEXT, max_tokens=700)
+        tr = ag.run(stt['text'], history=history)
+        tts = sp.text_to_speech(tr['final'] or '', output_name='mic_agent_%d' % i)
+        total = time.perf_counter() - t0
+        history += [{'role': 'user', 'content': stt['text']}, {'role': 'assistant', 'content': tr['final'] or ''}]
+        turns.append({'turn': i, 'script': said, 'segment_s': [u['start'], u['end']],
+                      'user_audio': str(u['file'].relative_to(DATA.parent)).replace('\\', '/'),
+                      'stt': stt, 'cer_vs_script': cer(said, stt['text']) if said else None,
+                      'agent': {k: tr[k] for k in ('final', 'tools_used', 'n_steps', 'wall_s', 'files')},
+                      'trace': tr, 'tts': tts, 'turn_seconds': round(total, 2)})
+        _p('== turn %d  STT: %s\n   Agent: %s\n   %.1fs' % (i, stt['text'], tr['final'], total))
+    save_json(H2 / 'voice_mic.json', {'source': str(src.name), 'turns': turns, 'tools': reg.names()})

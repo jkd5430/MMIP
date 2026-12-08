@@ -1,0 +1,430 @@
+{
+ "source": "mic_recording.m4a",
+ "turns": [
+  {
+   "turn": 1,
+   "script": "台北現在的天氣怎麼樣？",
+   "segment_s": [
+    1.04,
+    4.7
+   ],
+   "user_audio": "data/audio/mic/mic_utt_1.wav",
+   "stt": {
+    "text": "臺北現在的天氣怎麼樣",
+    "audio": "data/audio/mic/mic_utt_1.wav",
+    "duration_s": 3.66,
+    "model": "whisper-medium",
+    "asr_seconds": 29.02
+   },
+   "cer_vs_script": 0.0,
+   "agent": {
+    "final": "臺北現在氣溫23.5°C，體感溫度27.8°C，濕度93%，微風4.8公里/小時，局部多雲。今天最高溫29.8°C，最低21.7°C，降雨機率84%；明天最高23.4°C，最低20.1°C，降雨機率25%。",
+    "tools_used": [
+     "get_weather"
+    ],
+    "n_steps": 2,
+    "wall_s": 28.522,
+    "files": []
+   },
+   "trace": {
+    "question": "臺北現在的天氣怎麼樣",
+    "model": "qwen/qwen3-vl-8b",
+    "style": "zeroshot",
+    "tools": [
+     "get_current_time",
+     "get_weather",
+     "search_wikipedia",
+     "calculator",
+     "convert_currency",
+     "detect_features",
+     "match_images",
+     "stitch_images",
+     "fetch_image",
+     "text_to_speech",
+     "speech_to_text"
+    ],
+    "steps": [
+     {
+      "i": 1,
+      "raw": "Thought: 我需要查詢臺北的即時天氣，才能提供準確資訊。\nAction: get_weather\nAction Input: {\"city\": \"台北\"}",
+      "thought": "我需要查詢臺北的即時天氣，才能提供準確資訊。",
+      "plan": "",
+      "decision": "",
+      "action": "get_weather",
+      "action_input": {
+       "city": "台北"
+      },
+      "category": "Function",
+      "llm_latency_s": 22.933,
+      "llm_cached": false,
+      "in_tokens": 1352,
+      "out_tokens": 35,
+      "observation": "{\"city\": \"臺北市\", \"country\": \"臺灣\", \"observed_at\": \"2026-12-08T23:15\", \"temperature_c\": 23.5, \"feels_like_c\": 27.8, \"humidity_pct\": 93, \"wind_kmh\": 4.8, \"condition\": \"局部多雲\", \"today\": {\"max_c\": 29.8, \"min_c\": 21.7, \"rain_prob_pct\": 84}, \"tomorrow\": {\"max_c\": 23.4, \"min_c\": 20.1, \"rain_prob_pct\": 25, \"condition\": \"毛毛雨\"}}",
+      "ok": true,
+      "tool_latency_s": 3.292,
+      "tool_cached": false,
+      "result": {
+       "city": "臺北市",
+       "country": "臺灣",
+       "observed_at": "2026-12-08T23:15",
+       "temperature_c": 23.5,
+       "feels_like_c": 27.8,
+       "humidity_pct": 93,
+       "wind_kmh": 4.8,
+       "condition": "局部多雲",
+       "today": {
+        "max_c": 29.8,
+        "min_c": 21.7,
+        "rain_prob_pct": 84
+       },
+       "tomorrow": {
+        "max_c": 23.4,
+        "min_c": 20.1,
+        "rain_prob_pct": 25,
+        "condition": "毛毛雨"
+       }
+      }
+     },
+     {
+      "i": 2,
+      "raw": "Thought: 我已經有足夠的資訊，可以回覆使用者。\nFinal Answer: 臺北現在氣溫23.5°C，體感溫度27.8°C，濕度93%，微風4.8公里/小時，局部多雲。今天最高溫29.8°C，最低21.7°C，降雨機率84%；明天最高23.4°C，最低20.1°C，降雨機率25%。",
+      "thought": "我已經有足夠的資訊，可以回覆使用者。",
+      "plan": "",
+      "decision": "",
+      "action": null,
+      "action_input": null,
+      "category": "Answer",
+      "llm_latency_s": 2.291,
+      "llm_cached": false,
+      "in_tokens": 1557,
+      "out_tokens": 105
+     }
+    ],
+    "final": "臺北現在氣溫23.5°C，體感溫度27.8°C，濕度93%，微風4.8公里/小時，局部多雲。今天最高溫29.8°C，最低21.7°C，降雨機率84%；明天最高23.4°C，最低20.1°C，降雨機率25%。",
+    "wall_s": 28.522,
+    "n_steps": 2,
+    "llm_calls": 2,
+    "llm_cached": 0,
+    "llm_live_s": 25.224,
+    "tool_s": 3.292,
+    "tool_cached": 0,
+    "in_tokens": 2909,
+    "out_tokens": 140,
+    "tools_used": [
+     "get_weather"
+    ],
+    "format_errors": 0,
+    "tool_errors": 0,
+    "files": []
+   },
+   "tts": {
+    "audio": "results/outputs/audio/mic_agent_1.wav",
+    "voice": "Microsoft Hanhan Desktop",
+    "duration_s": 29.46,
+    "characters": 103,
+    "synth_seconds": 1.32
+   },
+   "turn_seconds": 58.87
+  },
+  {
+   "turn": 2,
+   "script": "那東京呢？兩個地方差幾度？",
+   "segment_s": [
+    7.6,
+    10.68
+   ],
+   "user_audio": "data/audio/mic/mic_utt_2.wav",
+   "stt": {
+    "text": "那東京呢?兩個地方差多少度?",
+    "audio": "data/audio/mic/mic_utt_2.wav",
+    "duration_s": 3.08,
+    "model": "whisper-medium",
+    "asr_seconds": 1.54
+   },
+   "cer_vs_script": 0.182,
+   "agent": {
+    "final": "臺北現在23.5°C，東京11.8°C，兩地溫差11.7°C。東京較冷，且今天有雨，記得帶傘！",
+    "tools_used": [
+     "get_weather",
+     "calculator"
+    ],
+    "n_steps": 3,
+    "wall_s": 5.484,
+    "files": []
+   },
+   "trace": {
+    "question": "那東京呢?兩個地方差多少度?",
+    "model": "qwen/qwen3-vl-8b",
+    "style": "zeroshot",
+    "tools": [
+     "get_current_time",
+     "get_weather",
+     "search_wikipedia",
+     "calculator",
+     "convert_currency",
+     "detect_features",
+     "match_images",
+     "stitch_images",
+     "fetch_image",
+     "text_to_speech",
+     "speech_to_text"
+    ],
+    "steps": [
+     {
+      "i": 1,
+      "raw": "Thought: 我知道臺北的氣溫，但還不知道東京的氣溫，因此需要先查東京的天氣，再用 calculator 計算溫差。\nAction: get_weather\nAction Input: {\"city\": \"東京\"}",
+      "thought": "我知道臺北的氣溫，但還不知道東京的氣溫，因此需要先查東京的天氣，再用 calculator 計算溫差。",
+      "plan": "",
+      "decision": "",
+      "action": "get_weather",
+      "action_input": {
+       "city": "東京"
+      },
+      "category": "Function",
+      "llm_latency_s": 1.548,
+      "llm_cached": false,
+      "in_tokens": 1457,
+      "out_tokens": 56,
+      "observation": "{\"city\": \"東京\", \"country\": \"日本\", \"observed_at\": \"2026-12-09T00:15\", \"temperature_c\": 11.8, \"feels_like_c\": 11.5, \"humidity_pct\": 87, \"wind_kmh\": 2.0, \"condition\": \"毛毛雨\", \"today\": {\"max_c\": 11.9, \"min_c\": 8.1, \"rain_prob_pct\": 98}, \"tomorrow\": {\"max_c\": 8.1, \"min_c\": 6.0, \"rain_prob_pct\": 69, \"condition\": \"小雨\"}}",
+      "ok": true,
+      "tool_latency_s": 1.531,
+      "tool_cached": false,
+      "result": {
+       "city": "東京",
+       "country": "日本",
+       "observed_at": "2026-12-09T00:15",
+       "temperature_c": 11.8,
+       "feels_like_c": 11.5,
+       "humidity_pct": 87,
+       "wind_kmh": 2.0,
+       "condition": "毛毛雨",
+       "today": {
+        "max_c": 11.9,
+        "min_c": 8.1,
+        "rain_prob_pct": 98
+       },
+       "tomorrow": {
+        "max_c": 8.1,
+        "min_c": 6.0,
+        "rain_prob_pct": 69,
+        "condition": "小雨"
+       }
+      }
+     },
+     {
+      "i": 2,
+      "raw": "Thought: 我已取得東京氣溫（11.8°C），並知道臺北氣溫（23.5°C），現在用 calculator 計算溫差。\nAction: calculator\nAction Input: {\"expression\": \"23.5 - 11.8\"}",
+      "thought": "我已取得東京氣溫（11.8°C），並知道臺北氣溫（23.5°C），現在用 calculator 計算溫差。",
+      "plan": "",
+      "decision": "",
+      "action": "calculator",
+      "action_input": {
+       "expression": "23.5 - 11.8"
+      },
+      "category": "Function",
+      "llm_latency_s": 1.283,
+      "llm_cached": false,
+      "in_tokens": 1678,
+      "out_tokens": 63,
+      "observation": "{\"expression\": \"23.5 - 11.8\", \"result\": 11.7}",
+      "ok": true,
+      "tool_latency_s": 0.001,
+      "tool_cached": false,
+      "result": {
+       "expression": "23.5 - 11.8",
+       "result": 11.7
+      }
+     },
+     {
+      "i": 3,
+      "raw": "Thought: 我已經有足夠的資訊\nFinal Answer: 臺北現在23.5°C，東京11.8°C，兩地溫差11.7°C。東京較冷，且今天有雨，記得帶傘！",
+      "thought": "我已經有足夠的資訊",
+      "plan": "",
+      "decision": "",
+      "action": null,
+      "action_input": null,
+      "category": "Answer",
+      "llm_latency_s": 1.116,
+      "llm_cached": false,
+      "in_tokens": 1777,
+      "out_tokens": 58
+     }
+    ],
+    "final": "臺北現在23.5°C，東京11.8°C，兩地溫差11.7°C。東京較冷，且今天有雨，記得帶傘！",
+    "wall_s": 5.484,
+    "n_steps": 3,
+    "llm_calls": 3,
+    "llm_cached": 0,
+    "llm_live_s": 3.947,
+    "tool_s": 1.532,
+    "tool_cached": 0,
+    "in_tokens": 4912,
+    "out_tokens": 177,
+    "tools_used": [
+     "get_weather",
+     "calculator"
+    ],
+    "format_errors": 0,
+    "tool_errors": 0,
+    "files": []
+   },
+   "tts": {
+    "audio": "results/outputs/audio/mic_agent_2.wav",
+    "voice": "Microsoft Hanhan Desktop",
+    "duration_s": 12.83,
+    "characters": 47,
+    "synth_seconds": 0.61
+   },
+   "turn_seconds": 7.64
+  },
+  {
+   "turn": 3,
+   "script": "幫我把船的那組照片拼成一張全景圖。",
+   "segment_s": [
+    14.38,
+    19.22
+   ],
+   "user_audio": "data/audio/mic/mic_utt_3.wav",
+   "stt": {
+    "text": "然後幫我把船的那張照片拼成一張全鏡圖",
+    "audio": "data/audio/mic/mic_utt_3.wav",
+    "duration_s": 4.84,
+    "model": "whisper-medium",
+    "asr_seconds": 1.2
+   },
+   "cer_vs_script": 0.25,
+   "agent": {
+    "final": "船的照片已拼接完成，結果存放在 results/outputs/boat_panorama_mic.jpg，尺寸為 2763×686 像素，花費 1.51 秒。",
+    "tools_used": [
+     "stitch_images"
+    ],
+    "n_steps": 2,
+    "wall_s": 5.596,
+    "files": [
+     "results/outputs/boat_panorama_mic.jpg"
+    ]
+   },
+   "trace": {
+    "question": "然後幫我把船的那張照片拼成一張全鏡圖",
+    "model": "qwen/qwen3-vl-8b",
+    "style": "zeroshot",
+    "tools": [
+     "get_current_time",
+     "get_weather",
+     "search_wikipedia",
+     "calculator",
+     "convert_currency",
+     "detect_features",
+     "match_images",
+     "stitch_images",
+     "fetch_image",
+     "text_to_speech",
+     "speech_to_text"
+    ],
+    "steps": [
+     {
+      "i": 1,
+      "raw": "Thought: 我知道船的照片在 data/stitch/boat 資料夾，需要使用 stitch_images 工具將它們拼接成一張全景圖。\nAction: stitch_images\nAction Input: {\"image_paths\": [\"data/stitch/boat/boat1.jpg\", \"data/stitch/boat/boat2.jpg\", \"data/stitch/boat/boat3.jpg\", \"data/stitch/boat/boat4.jpg\", \"data/stitch/boat/boat5.jpg\", \"data/stitch/boat/boat6.jpg\"], \"output_name\": \"boat_panorama\", \"crop\": true}",
+      "thought": "我知道船的照片在 data/stitch/boat 資料夾，需要使用 stitch_images 工具將它們拼接成一張全景圖。",
+      "plan": "",
+      "decision": "",
+      "action": "stitch_images",
+      "action_input": {
+       "image_paths": [
+        "data/stitch/boat/boat1.jpg",
+        "data/stitch/boat/boat2.jpg",
+        "data/stitch/boat/boat3.jpg",
+        "data/stitch/boat/boat4.jpg",
+        "data/stitch/boat/boat5.jpg",
+        "data/stitch/boat/boat6.jpg"
+       ],
+       "output_name": "boat_panorama",
+       "crop": true
+      },
+      "category": "Function",
+      "llm_latency_s": 2.465,
+      "llm_cached": false,
+      "in_tokens": 1524,
+      "out_tokens": 131,
+      "observation": "{\"images\": [\"data/stitch/boat/boat1.jpg\", \"data/stitch/boat/boat2.jpg\", \"data/stitch/boat/boat3.jpg\", \"data/stitch/boat/boat4.jpg\", \"data/stitch/boat/boat5.jpg\", \"data/stitch/boat/boat6.jpg\"], \"n_images\": 6, \"status\": \"OK\", \"panorama_size\": [2763, 686], \"stitch_seconds\": 1.51, \"output\": \"results/outputs/boat_panorama_mic.jpg\"}",
+      "ok": true,
+      "tool_latency_s": 1.784,
+      "tool_cached": false,
+      "result": {
+       "images": [
+        "data/stitch/boat/boat1.jpg",
+        "data/stitch/boat/boat2.jpg",
+        "data/stitch/boat/boat3.jpg",
+        "data/stitch/boat/boat4.jpg",
+        "data/stitch/boat/boat5.jpg",
+        "data/stitch/boat/boat6.jpg"
+       ],
+       "n_images": 6,
+       "status": "OK",
+       "panorama_size": [
+        2763,
+        686
+       ],
+       "stitch_seconds": 1.51,
+       "output": "results/outputs/boat_panorama_mic.jpg"
+      }
+     },
+     {
+      "i": 2,
+      "raw": "Thought: 我已經有足夠的資訊，全景圖已成功拼接完成。\nFinal Answer: 船的照片已拼接完成，結果存放在 results/outputs/boat_panorama_mic.jpg，尺寸為 2763×686 像素，花費 1.51 秒。",
+      "thought": "我已經有足夠的資訊，全景圖已成功拼接完成。",
+      "plan": "",
+      "decision": "",
+      "action": null,
+      "action_input": null,
+      "category": "Answer",
+      "llm_latency_s": 1.343,
+      "llm_cached": false,
+      "in_tokens": 1789,
+      "out_tokens": 70
+     }
+    ],
+    "final": "船的照片已拼接完成，結果存放在 results/outputs/boat_panorama_mic.jpg，尺寸為 2763×686 像素，花費 1.51 秒。",
+    "wall_s": 5.596,
+    "n_steps": 2,
+    "llm_calls": 2,
+    "llm_cached": 0,
+    "llm_live_s": 3.808,
+    "tool_s": 1.784,
+    "tool_cached": 0,
+    "in_tokens": 3313,
+    "out_tokens": 201,
+    "tools_used": [
+     "stitch_images"
+    ],
+    "format_errors": 0,
+    "tool_errors": 0,
+    "files": [
+     "results/outputs/boat_panorama_mic.jpg"
+    ]
+   },
+   "tts": {
+    "audio": "results/outputs/audio/mic_agent_3.wav",
+    "voice": "Microsoft Hanhan Desktop",
+    "duration_s": 14.2,
+    "characters": 76,
+    "synth_seconds": 0.61
+   },
+   "turn_seconds": 7.41
+  }
+ ],
+ "tools": [
+  "get_current_time",
+  "get_weather",
+  "search_wikipedia",
+  "calculator",
+  "convert_currency",
+  "detect_features",
+  "match_images",
+  "stitch_images",
+  "fetch_image",
+  "text_to_speech",
+  "speech_to_text"
+ ],
+ "note": "第 3 輪的拼接結果原本寫到 results/outputs/boat_panorama.jpg，會蓋掉合成語音那次的結果，所以事後改名為 boat_panorama_mic.jpg（JSON 內 7 處路徑一併替換）"
+}

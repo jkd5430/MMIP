@@ -210,6 +210,22 @@ def hw2(out):
                          '%.1f' % t['tts']['synth_seconds'], link(t['user_audio'], '使用者') + '／' + link(t['tts']['audio'], 'Agent')])
         out.append(table(['輪', '使用者說的話', 'STT 結果', 'CER', 'Agent 用的 Function', 'Agent 回答（節錄）',
                           'STT 秒', 'Agent 秒', 'TTS 秒', '音檔'], rows) + '\n')
+    m = read_json(RESULTS / 'hw2' / 'voice_mic.json', {})
+    if m.get('turns'):
+        out.append('**真人麥克風錄音**（`python main.py hw2_mic`）：一段手機錄音依停頓切成 %d 句，依序送進同一個流程。'
+                   'CER 是和事先準備的講稿比，講的時候用字和講稿不完全一樣，所以 CER 同時包含口誤與辨識錯誤。'
+                   '第 1 輪的 STT 秒數包含第一次載入 Whisper。\n' % len(m['turns']))
+        rows = []
+        for t in m['turns']:
+            rows.append([t['turn'], '%.1f–%.1f' % tuple(t['segment_s']), t['script'], t['stt']['text'],
+                         '' if t['cer_vs_script'] is None else t['cer_vs_script'],
+                         ' → '.join(t['agent']['tools_used']) or '（無）', short(t['agent']['final'], 120),
+                         '%.1f' % t['stt']['asr_seconds'], '%.1f' % t['agent']['wall_s'], '%.1f' % t['tts']['synth_seconds'],
+                         link(t['tts']['audio'], 'Agent')])
+        out.append(table(['輪', '錄音片段（秒）', '講稿', 'STT 結果', 'CER（對講稿）', 'Agent 用的 Function',
+                          'Agent 回答（節錄）', 'STT 秒', 'Agent 秒', 'TTS 秒', '音檔'], rows) + '\n')
+        if m.get('note'):
+            out.append('註：%s。\n' % m['note'])
 
 
 # ============================================================================ HW3

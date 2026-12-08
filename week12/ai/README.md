@@ -15,6 +15,7 @@
 | TTS／STT | TTS 用 Windows 內建 SAPI 中文語音（離線、免費）。STT 用 Whisper-medium（第十週已下載）。 |
 | 兩個 Agent Skill | `panorama-stitching`、`photo-enhancement`。依 Anthropic Agent Skills 格式撰寫（SKILL.md front matter＋scripts＋references），三層漸進揭露。兩個技能都刻意**不提供**小行星（tiny planet）效果，只在 `references/projections.md` 寫原理與公式，讓「自行撰寫程式碼」有明確的觸發情境。 |
 | 商用 Agent 測試 | 原本打算用 `claude -p` headless 自動測試並記錄（`python main.py hw3_claude`），但在 Claude Code 桌面版裡巢狀啟動時顯示 "Not logged in"。我沒有借用桌面版自己的登入憑證，改成由我自己在 Claude Code 裡測試並截圖。 |
+| Claude Code 測試環境 | 預設的 `python` 沒有 OpenCV，技能腳本會失敗。在 `week12/CLAUDE.md` 寫明要用 `mmip_week9` 環境的直譯器，prompt 本身不提技能名稱。 |
 | 截圖 | 用 Edge headless 把真實的回傳 JSON 與 ReAct 過程畫成卡片後截圖（`code/shots.py`），可以重現。網頁介面另外提供「函數測試台」，方便手動截圖。 |
 
 ## AI 產生的部分
@@ -22,7 +23,8 @@
 - `code/`、`web/`、`skills/` 全部檔案，以及 `main.py`。
 - 測試任務與問法（`code/experiments.py` 的 TASKS、`code/hw3.py` 的 TASKS）由 AI 設計，判分規則依同一次執行的工具回傳值自動檢查，不是人工判定。
 - 報告的討論文字（`第十二週作業報告.md`）由 AI 根據 `results/` 的數據撰寫。**我需要讀過並改成自己的話。**
-- 自動截圖是程式繪製的卡片，不是真實介面截圖。真實介面截圖（麥克風對話、Claude Code 測試）**要我自己補。**
+- 自動截圖是程式繪製的卡片，不是真實介面截圖。Claude Code 測試的截圖是我自己在 Claude 桌面版操作後截的（`results/screenshots/claude_code/`）。
+- 真人語音：我自己錄了三句話（m4a），由 `python main.py hw2_mic` 依停頓切句後送進流程；切句與執行的程式由 AI 撰寫。
 
 ## 作業三 Agent 的迭代過程
 

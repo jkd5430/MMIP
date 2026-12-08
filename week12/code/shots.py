@@ -118,6 +118,10 @@ def traces():
     for t in v.get('turns', []):
         jobs.append(('hw2_voice_turn%d' % t['turn'], '作業二 語音對話第 %d 輪（STT：%s）' % (t['turn'], t['stt']['text']),
                      t['trace']))
+    m = read_json(RESULTS / 'hw2' / 'voice_mic.json', {})
+    for t in m.get('turns', []):
+        jobs.append(('hw2_mic_turn%d' % t['turn'], '作業二 真人麥克風對話第 %d 輪（STT：%s）' % (t['turn'], t['stt']['text']),
+                     t['trace']))
     h3 = read_json(RESULTS / 'hw3' / 'agent_runs.json', {})
     for r in h3.get('runs', []):
         jobs.append(('hw3_%s' % r['task'], '作業三 %s' % r['task_name'], r))

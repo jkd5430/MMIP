@@ -12,8 +12,8 @@
 | # | 事項 | 期限／必要性 | 怎麼做 |
 |---|---|---|---|
 | 1 | **填期末報告構想表單** | **2026/12/1（二）14:00 前，必做** | 打開 [Google 表單](https://docs.google.com/forms/d/e/1FAIpQLSfzlGCF35jNAAilcmJoGgKdaw36X9iAJkZfzytkaM2w6tIvMg/viewform) 自己填寫。這是作業三進階的一部分，AI 不能代填。 |
-| 2 | **用商用 AI Agent 測試 2 個 Skill 並截圖** | 作業三基礎，必做 | 見下方〈用 Claude Code／Codex 測試 Skill〉。我在這台電腦上沒辦法從 Claude Code 裡再啟動一個 Claude Code（巢狀執行時顯示 "Not logged in"），所以要由你自己跑。 |
-| 3 | **用麥克風實際對話一次並截圖** | 作業二進階，建議做 | `python main.py serve` → 瀏覽 http://127.0.0.1:8012 → 函數集選「作業二進階：11 個（+TTS/STT）」並勾選「語音回覆（TTS）」→ 按麥克風說話，再按一次送出。截下有 STT 文字、ReAct 過程和語音播放器的畫面。程式產生的 3 輪語音對話（TTS 合成的使用者語音）已經在 report 裡。 |
+| 2 | ~~用商用 AI Agent 測試 2 個 Skill 並截圖~~ **已完成（12/8）** | 作業三基礎 | 在 Claude 桌面版 Code 分頁測試，截圖在 `results/screenshots/claude_code/`，討論寫在報告 3.2 節。 |
+| 3 | ~~用麥克風實際對話一次並截圖~~ **已完成（12/8）** | 作業二進階 | 三句話的真人錄音用 `python main.py hw2_mic` 跑過，結果在 `results/hw2/voice_mic.json`，截圖 `results/screenshots/traces/hw2_mic_turn1～3.png`，報告 2.5 節。 |
 | 4 | 看過自動截圖，必要時重截 | 建議 | `results/screenshots/functions/` 有 11 張 Function 呼叫截圖，`traces/` 有 34 張 ReAct 過程截圖，都是程式把真實回傳值畫成卡片後用 Edge 截圖。如果老師要求真實介面的截圖，可以在網頁「函數測試台」分頁逐一呼叫後自己截。 |
 | 5 | 讀過報告的討論，改成自己的話 | 必做 | [第十二週作業報告.md](第十二週作業報告.md) 的觀察與討論是 AI 根據實驗數據寫的，請確認內容並改成自己的語氣。 |
 | 6 | （可選）用自己拍的照片做拼接 | 可選 | 原地轉身拍 4–6 張、相鄰重疊約 30–50%，放到 `data/stitch/<名稱>/`，在網頁對話裡請 Agent 拼接。目前用的 boat1–6 來自 OpenCV 官方測試資料。 |
@@ -82,8 +82,8 @@ New-Item -ItemType Directory -Force "$HOME\.codex\skills"; Copy-Item -Recurse -F
 | 二 基礎 | 8 個 Function 的 ReAct 做 Image Stitching | Agent 只知道 8 個 Function，自行完成檢查 → 比對 → 拼接 | `results/hw2/basic.json`、`results/outputs/panorama_boat.jpg` |
 | 二 基礎 | 第 9 個 Function 取得照片，再做影像任務 | `fetch_image`（Wikimedia 搜尋、網址下載、AI 繪圖）；F1–F3 | `results/hw2/basic.json`、report 作業二 §3 |
 | 二 進階 | 快取設計，比較前後速度與品質 | 工具快取、LLM 快取、語意快取三層，各重複 3 次，另測換句話說與相似但不同的問題 | `code/cache.py`、`code/registry.py`、`results/hw2/cache.json` |
-| 二 進階 | TTS（第 10 個）＋STT（第 11 個）語音對話 | Windows SAPI 中文語音、Whisper-medium；網頁麥克風對話 | `code/tools_speech.py`、`results/hw2/voice.json`、`web/` |
-| 三 基礎 | 2 個 Agent Skills，用商用／開源 Agent 測試 | `panorama-stitching`、`photo-enhancement`（SKILL.md＋scripts＋references，三層漸進揭露） | `skills/`、`.claude/skills/`；**Claude Code 測試截圖待你補**（見上方第 2 項） |
+| 二 進階 | TTS（第 10 個）＋STT（第 11 個）語音對話 | Windows SAPI 中文語音、Whisper-medium；網頁麥克風對話 | `code/tools_speech.py`、`results/hw2/voice.json`、`voice_mic.json`（真人錄音）、`web/` |
+| 三 基礎 | 2 個 Agent Skills，用商用／開源 Agent 測試 | `panorama-stitching`、`photo-enhancement`（SKILL.md＋scripts＋references，三層漸進揭露） | `skills/`、`.claude/skills/`；Claude Code 測試截圖 `results/screenshots/claude_code/`（報告 3.2 節） |
 | 三 基礎 | 影像任務至少用到一個 skill | H3_main（兩個技能都用到）、H3_mix | `results/hw3/agent_runs.json` |
 | 三 基礎 | 自行撰寫程式碼的機制 | `write_and_run_code`：技能沒有小行星功能，Agent 讀 `references/projections.md` 後自己寫程式並執行 | `code/skills.py`、`results/hw3/generated_code/` |
 | 三 進階 | 展開 ReAct，證明每次都在 2 Skill／11 Function／自寫之間選擇 | 每步要求先寫 `Decision:`，程式再比對實際呼叫的類別 | report 作業三 §4 |

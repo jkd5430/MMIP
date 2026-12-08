@@ -7,6 +7,7 @@ python main.py hw1_prompting        # HW1 adv.: 2 LLMs x 3 prompting styles on t
 python main.py hw2                  # HW2 basic: stitching with 8 functions; fetch + process with 9 functions
 python main.py hw2_cache            # HW2 adv.: with / without the 3 cache layers (speed, quality)
 python main.py hw2_voice            # HW2 adv.: spoken conversation (TTS -> STT -> agent -> TTS), 3 turns
+python main.py hw2_mic [file.m4a]   # HW2 adv.: same, from a real microphone recording split at pauses
 python main.py hw3_claude           # HW3: test the 2 Agent Skills with Claude Code (headless)
 python main.py hw3                  # HW3: image task with skills + self-written code; decision trace
 python main.py shots                # render function returns / traces to PNG "screenshots" (Edge headless)
@@ -75,6 +76,9 @@ def main():
     elif t == 'hw2_voice':
         from code import experiments
         experiments.hw2_voice(args)
+    elif t == 'hw2_mic':
+        from code import experiments
+        experiments.hw2_mic(args)
     elif t == 'hw3_claude':
         from code import hw3
         hw3.claude_code_test(args)
