@@ -1,0 +1,6 @@
+== H3_main 全景＋畫質＋小行星（Skill + Code）
+   steps=15 categories=['Skill', 'Skill', 'Skill', 'Skill', 'Skill', 'Code', 'Code', 'Code', 'Code', 'Code', 'Code', 'Code', 'Code', 'Code', 'Answer'] files=['results/outputs/boat_panorama.jpg', 'results/outputs/boat_enhanced.jpg', 'results/outputs/tiny_planet.jpg']
+== H3_func 純 Function 任務
+   steps=4 categories=['Function', 'Function', 'Function', 'Answer'] files=[]
+== H3_mix 上網取得照片＋技能增強（Function + Skill）
+   steps=6 categories=['Function', 'Skill', 'Skill', 'Skill', 'Skill', 'Answer'] files=['data/images/wikimedia/chihkan_original_1.jpg', 'results/outputs/chihkan_enhanced.jpg']

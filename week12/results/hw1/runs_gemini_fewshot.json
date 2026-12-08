@@ -1,0 +1,1817 @@
+[
+ {
+  "question": "請告訴我：(1) 東京現在幾點？(2) 東京現在天氣如何？(3) 台北和東京目前的氣溫相差幾度？",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要先查詢東京目前的當地時間與天氣狀況，以及台北目前的天氣狀況，以便計算溫差。首先查詢東京的時間。\nAction: get_current_time\nAction Input: {\"location\": \"東京\"}",
+    "thought": "我需要先查詢東京目前的當地時間與天氣狀況，以及台北目前的天氣狀況，以便計算溫差。首先查詢東京的時間。",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 5.012,
+    "llm_cached": false,
+    "in_tokens": 954,
+    "out_tokens": 49,
+    "observation": "{\"location\": \"東京\", \"timezone\": \"Asia/Tokyo\", \"datetime\": \"2026-11-29 17:33:29\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+9\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "東京",
+     "timezone": "Asia/Tokyo",
+     "datetime": "2026-11-29 17:33:29",
+     "weekday": "星期日",
+     "utc_offset": "UTC+9"
+    }
+   },
+   {
+    "i": 2,
+    "raw": "Thought: 已經知道東京現在的時間是 2026-11-29 17:33 星期日。接下來需要查詢東京的天氣與台北的天氣。先查東京的天氣。\nAction: get_weather\nAction Input: {\"city\": \"東京\"}",
+    "thought": "已經知道東京現在的時間是 2026-11-29 17:33 星期日。接下來需要查詢東京的天氣與台北的天氣。先查東京的天氣。",
+    "plan": "",
+    "decision": "",
+    "action": "get_weather",
+    "action_input": {
+     "city": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.989,
+    "llm_cached": false,
+    "in_tokens": 1062,
+    "out_tokens": 63,
+    "observation": "{\"city\": \"東京\", \"country\": \"日本\", \"observed_at\": \"2026-11-29T17:30\", \"temperature_c\": 9.3, \"feels_like_c\": 5.6, \"humidity_pct\": 43, \"wind_kmh\": 8.4, \"condition\": \"晴\", \"today\": {\"max_c\": 13.3, \"min_c\": 6.3, \"rain_prob_pct\": 57}, \"tomorrow\": {\"max_c\": 14.2, \"min_c\": 4.2, \"rain_prob_pct\": 0, \"condition\": \"大致晴朗\"}}",
+    "ok": true,
+    "tool_latency_s": 1.53,
+    "tool_cached": false,
+    "result": {
+     "city": "東京",
+     "country": "日本",
+     "observed_at": "2026-11-29T17:30",
+     "temperature_c": 9.3,
+     "feels_like_c": 5.6,
+     "humidity_pct": 43,
+     "wind_kmh": 8.4,
+     "condition": "晴",
+     "today": {
+      "max_c": 13.3,
+      "min_c": 6.3,
+      "rain_prob_pct": 57
+     },
+     "tomorrow": {
+      "max_c": 14.2,
+      "min_c": 4.2,
+      "rain_prob_pct": 0,
+      "condition": "大致晴朗"
+     }
+    }
+   },
+   {
+    "i": 3,
+    "raw": "Thought: 已經取得東京的天氣（溫度 9.3°C）。接下來查詢台北的天氣，以取得台北的氣溫。\nAction: get_weather\nAction Input: {\"city\": \"台北\"}",
+    "thought": "已經取得東京的天氣（溫度 9.3°C）。接下來查詢台北的天氣，以取得台北的氣溫。",
+    "plan": "",
+    "decision": "",
+    "action": "get_weather",
+    "action_input": {
+     "city": "台北"
+    },
+    "category": "Function",
+    "llm_latency_s": 7.839,
+    "llm_cached": false,
+    "in_tokens": 1289,
+    "out_tokens": 46,
+    "observation": "{\"city\": \"臺北市\", \"country\": \"臺灣\", \"observed_at\": \"2026-11-29T16:30\", \"temperature_c\": 18.5, \"feels_like_c\": 15.9, \"humidity_pct\": 58, \"wind_kmh\": 18.2, \"condition\": \"晴\", \"today\": {\"max_c\": 21.7, \"min_c\": 15.1, \"rain_prob_pct\": 0}, \"tomorrow\": {\"max_c\": 25.7, \"min_c\": 15.3, \"rain_prob_pct\": 0, \"condition\": \"陰\"}}",
+    "ok": true,
+    "tool_latency_s": 2.492,
+    "tool_cached": false,
+    "result": {
+     "city": "臺北市",
+     "country": "臺灣",
+     "observed_at": "2026-11-29T16:30",
+     "temperature_c": 18.5,
+     "feels_like_c": 15.9,
+     "humidity_pct": 58,
+     "wind_kmh": 18.2,
+     "condition": "晴",
+     "today": {
+      "max_c": 21.7,
+      "min_c": 15.1,
+      "rain_prob_pct": 0
+     },
+     "tomorrow": {
+      "max_c": 25.7,
+      "min_c": 15.3,
+      "rain_prob_pct": 0,
+      "condition": "陰"
+     }
+    }
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 東京氣溫為 9.3°C，台北氣溫為 18.5°C。我需要用 calculator 計算兩者氣溫相差幾度（18.5 - 9.3）。\nAction: calculator\nAction Input: {\"expression\": \"18.5 - 9.3\"}",
+    "thought": "東京氣溫為 9.3°C，台北氣溫為 18.5°C。我需要用 calculator 計算兩者氣溫相差幾度（18.5 - 9.3）。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "18.5 - 9.3"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.697,
+    "llm_cached": false,
+    "in_tokens": 1502,
+    "out_tokens": 71,
+    "observation": "{\"expression\": \"18.5 - 9.3\", \"result\": 9.2}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "18.5 - 9.3",
+     "result": 9.2
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: 我已經有足夠的資訊可以回答所有問題。\nFinal Answer: (1) 東京現在是 2026-11-29 17:33 星期日（UTC+9）。\n(2) 東京目前的天氣為晴天，氣溫 9.3°C（體感 5.6°C），濕度 43%，風速 8.4 km/h。\n(3) 台北目前的氣溫為 18.5°C，東京目前的氣溫為 9.3°C，兩地氣溫相差 9.2°C（台北比東京高）。",
+    "thought": "我已經有足夠的資訊可以回答所有問題。",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 8.959,
+    "llm_cached": false,
+    "in_tokens": 1599,
+    "out_tokens": 143
+   }
+  ],
+  "final": "(1) 東京現在是 2026-11-29 17:33 星期日（UTC+9）。\n(2) 東京目前的天氣為晴天，氣溫 9.3°C（體感 5.6°C），濕度 43%，風速 8.4 km/h。\n(3) 台北目前的氣溫為 18.5°C，東京目前的氣溫為 9.3°C，兩地氣溫相差 9.2°C（台北比東京高）。",
+  "wall_s": 35.525,
+  "n_steps": 5,
+  "llm_calls": 5,
+  "llm_cached": 0,
+  "llm_live_s": 31.496,
+  "tool_s": 4.022,
+  "tool_cached": 0,
+  "in_tokens": 6406,
+  "out_tokens": 372,
+  "tools_used": [
+   "get_current_time",
+   "get_weather",
+   "get_weather",
+   "calculator"
+  ],
+  "format_errors": 0,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T1",
+  "task_name": "東京旅遊：時間＋天氣＋溫差",
+  "phrasing": "a_條列",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "tokyo_c": 9.3,
+    "taipei_c": 18.5,
+    "diff_c": 9.2
+   },
+   "diff_in_answer": true,
+   "tokyo_temp_in_answer": true,
+   "tokyo_time_queried": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "我人在台北，下禮拜要去東京玩，想知道那邊現在大概幾點、天氣怎樣，跟台北比起來現在冷了幾度啊？",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要知道東京目前的時間、東京與台北的天氣（特別是氣溫），然後用計算機算出兩地目前的溫差。首先查詢東京的時間。\nAction: get_current_time\nAction Input: {\"location\": \"東京\"}",
+    "thought": "我需要知道東京目前的時間、東京與台北的天氣（特別是氣溫），然後用計算機算出兩地目前的溫差。首先查詢東京的時間。",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 0.773,
+    "llm_cached": false,
+    "in_tokens": 953,
+    "out_tokens": 54,
+    "observation": "{\"location\": \"東京\", \"timezone\": \"Asia/Tokyo\", \"datetime\": \"2026-11-29 17:34:00\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+9\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "東京",
+     "timezone": "Asia/Tokyo",
+     "datetime": "2026-11-29 17:34:00",
+     "weekday": "星期日",
+     "utc_offset": "UTC+9"
+    }
+   },
+   {
+    "i": 2,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 6.148,
+    "llm_cached": false,
+    "in_tokens": 1066,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 3,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 5.54,
+    "llm_cached": false,
+    "in_tokens": 1104,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 已經知道東京的時間。接著需要查詢東京與台北的天氣，才能比較兩地氣溫。先查東京的天氣。\nAction: get_weather\nAction Input: {\"city\": \"東京\"}",
+    "thought": "已經知道東京的時間。接著需要查詢東京與台北的天氣，才能比較兩地氣溫。先查東京的天氣。",
+    "plan": "",
+    "decision": "",
+    "action": "get_weather",
+    "action_input": {
+     "city": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 3.641,
+    "llm_cached": false,
+    "in_tokens": 1142,
+    "out_tokens": 46,
+    "observation": "{\"city\": \"東京\", \"country\": \"日本\", \"observed_at\": \"2026-11-29T17:30\", \"temperature_c\": 9.3, \"feels_like_c\": 5.6, \"humidity_pct\": 43, \"wind_kmh\": 8.4, \"condition\": \"晴\", \"today\": {\"max_c\": 13.3, \"min_c\": 6.3, \"rain_prob_pct\": 57}, \"tomorrow\": {\"max_c\": 14.2, \"min_c\": 4.2, \"rain_prob_pct\": 0, \"condition\": \"大致晴朗\"}}",
+    "ok": true,
+    "tool_latency_s": 1.53,
+    "tool_cached": false,
+    "result": {
+     "city": "東京",
+     "country": "日本",
+     "observed_at": "2026-11-29T17:30",
+     "temperature_c": 9.3,
+     "feels_like_c": 5.6,
+     "humidity_pct": 43,
+     "wind_kmh": 8.4,
+     "condition": "晴",
+     "today": {
+      "max_c": 13.3,
+      "min_c": 6.3,
+      "rain_prob_pct": 57
+     },
+     "tomorrow": {
+      "max_c": 14.2,
+      "min_c": 4.2,
+      "rain_prob_pct": 0,
+      "condition": "大致晴朗"
+     }
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: 已經知道東京的天氣（氣溫 9.3°C）。接下來需要查詢台北的天氣，才能比較兩地氣溫。\nAction: get_weather\nAction Input: {\"city\": \"台北\"}",
+    "thought": "已經知道東京的天氣（氣溫 9.3°C）。接下來需要查詢台北的天氣，才能比較兩地氣溫。",
+    "plan": "",
+    "decision": "",
+    "action": "get_weather",
+    "action_input": {
+     "city": "台北"
+    },
+    "category": "Function",
+    "llm_latency_s": 3.657,
+    "llm_cached": false,
+    "in_tokens": 1352,
+    "out_tokens": 48,
+    "observation": "{\"city\": \"臺北市\", \"country\": \"臺灣\", \"observed_at\": \"2026-11-29T16:30\", \"temperature_c\": 18.5, \"feels_like_c\": 15.9, \"humidity_pct\": 58, \"wind_kmh\": 18.2, \"condition\": \"晴\", \"today\": {\"max_c\": 21.7, \"min_c\": 15.1, \"rain_prob_pct\": 0}, \"tomorrow\": {\"max_c\": 25.7, \"min_c\": 15.3, \"rain_prob_pct\": 0, \"condition\": \"陰\"}}",
+    "ok": true,
+    "tool_latency_s": 2.513,
+    "tool_cached": false,
+    "result": {
+     "city": "臺北市",
+     "country": "臺灣",
+     "observed_at": "2026-11-29T16:30",
+     "temperature_c": 18.5,
+     "feels_like_c": 15.9,
+     "humidity_pct": 58,
+     "wind_kmh": 18.2,
+     "condition": "晴",
+     "today": {
+      "max_c": 21.7,
+      "min_c": 15.1,
+      "rain_prob_pct": 0
+     },
+     "tomorrow": {
+      "max_c": 25.7,
+      "min_c": 15.3,
+      "rain_prob_pct": 0,
+      "condition": "陰"
+     }
+    }
+   },
+   {
+    "i": 6,
+    "raw": "Thought: 東京目前氣溫是 9.3°C，台北目前氣溫是 18.5°C。我需要計算台北比東京溫暖多少度（或東京比台北冷了幾度），使用 calculator 工具計算 `18.5 - 9.3`。\nAction: calculator\nAction Input: {\"expression\": \"18.5 - 9.3\"}",
+    "thought": "東京目前氣溫是 9.3°C，台北目前氣溫是 18.5°C。我需要計算台北比東京溫暖多少度（或東京比台北冷了幾度），使用 calculator 工具計算 `18.5 - 9.3`。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "18.5 - 9.3"
+    },
+    "category": "Function",
+    "llm_latency_s": 2.232,
+    "llm_cached": false,
+    "in_tokens": 1567,
+    "out_tokens": 85,
+    "observation": "{\"expression\": \"18.5 - 9.3\", \"result\": 9.2}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "18.5 - 9.3",
+     "result": 9.2
+    }
+   },
+   {
+    "i": 7,
+    "raw": "Thought: 我已經有足夠的資訊：東京目前時間是 2026-11-29 星期日 17:34，天氣為晴，氣溫 9.3°C（體感 5.6°C）；台北目前氣溫是 18.5°C。計算出東京比台北冷了 9.2°C。\nFinal Answer: 東京現在是 2026-11-29 星期日 17:34。天氣狀況為晴，氣溫約 9.3°C（體感 5.6°C）。和台北目前的氣溫 18.5°C 相比，東京現在冷了 9.2°C，準備去東京玩記得要多穿一點保暖衣物喔！",
+    "thought": "我已經有足夠的資訊：東京目前時間是 2026-11-29 星期日 17:34，天氣為晴，氣溫 9.3°C（體感 5.6°C）；台北目前氣溫是 18.5°C。計算出東京比台北冷了 9.2°C。",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 5.334,
+    "llm_cached": false,
+    "in_tokens": 1678,
+    "out_tokens": 177
+   }
+  ],
+  "final": "東京現在是 2026-11-29 星期日 17:34。天氣狀況為晴，氣溫約 9.3°C（體感 5.6°C）。和台北目前的氣溫 18.5°C 相比，東京現在冷了 9.2°C，準備去東京玩記得要多穿一點保暖衣物喔！",
+  "wall_s": 31.375,
+  "n_steps": 7,
+  "llm_calls": 7,
+  "llm_cached": 0,
+  "llm_live_s": 27.325,
+  "tool_s": 4.043,
+  "tool_cached": 0,
+  "in_tokens": 8862,
+  "out_tokens": 410,
+  "tools_used": [
+   "get_current_time",
+   "get_weather",
+   "get_weather",
+   "calculator"
+  ],
+  "format_errors": 2,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T1",
+  "task_name": "東京旅遊：時間＋天氣＋溫差",
+  "phrasing": "b_口語",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "tokyo_c": 9.3,
+    "taipei_c": 18.5,
+    "diff_c": 9.2
+   },
+   "diff_in_answer": true,
+   "tokyo_temp_in_answer": true,
+   "tokyo_time_queried": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "I'm in Taipei and flying to Tokyo next week. What time is it in Tokyo right now, how is the weather there, and how many degrees colder is Tokyo than Taipei at the moment?",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要知道東京目前的當地時間、東京的即時天氣、以及台北的即時天氣，才能比較兩地的氣溫溫差。首先查詢東京的目前時間。\nAction: get_current_time\nAction Input: {\"location\": \"東京\"}",
+    "thought": "我需要知道東京目前的當地時間、東京的即時天氣、以及台北的即時天氣，才能比較兩地的氣溫溫差。首先查詢東京的目前時間。",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.755,
+    "llm_cached": false,
+    "in_tokens": 959,
+    "out_tokens": 57,
+    "observation": "{\"location\": \"東京\", \"timezone\": \"Asia/Tokyo\", \"datetime\": \"2026-11-29 17:34:35\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+9\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "東京",
+     "timezone": "Asia/Tokyo",
+     "datetime": "2026-11-29 17:34:35",
+     "weekday": "星期日",
+     "utc_offset": "UTC+9"
+    }
+   },
+   {
+    "i": 2,
+    "raw": "Thought: 東京現在的時間已經知道了。接著我需要查詢東京與台北的即時天氣，以便計算兩地的氣溫差。先查東京的天氣。\nAction: get_weather\nAction Input: {\"city\": \"東京\"}",
+    "thought": "東京現在的時間已經知道了。接著我需要查詢東京與台北的即時天氣，以便計算兩地的氣溫差。先查東京的天氣。",
+    "plan": "",
+    "decision": "",
+    "action": "get_weather",
+    "action_input": {
+     "city": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 20.307,
+    "llm_cached": false,
+    "in_tokens": 1075,
+    "out_tokens": 82,
+    "observation": "{\"city\": \"東京\", \"country\": \"日本\", \"observed_at\": \"2026-11-29T17:30\", \"temperature_c\": 9.3, \"feels_like_c\": 5.6, \"humidity_pct\": 43, \"wind_kmh\": 8.4, \"condition\": \"晴\", \"today\": {\"max_c\": 13.3, \"min_c\": 6.3, \"rain_prob_pct\": 57}, \"tomorrow\": {\"max_c\": 14.2, \"min_c\": 4.2, \"rain_prob_pct\": 0, \"condition\": \"大致晴朗\"}}",
+    "ok": true,
+    "tool_latency_s": 1.52,
+    "tool_cached": false,
+    "result": {
+     "city": "東京",
+     "country": "日本",
+     "observed_at": "2026-11-29T17:30",
+     "temperature_c": 9.3,
+     "feels_like_c": 5.6,
+     "humidity_pct": 43,
+     "wind_kmh": 8.4,
+     "condition": "晴",
+     "today": {
+      "max_c": 13.3,
+      "min_c": 6.3,
+      "rain_prob_pct": 57
+     },
+     "tomorrow": {
+      "max_c": 14.2,
+      "min_c": 4.2,
+      "rain_prob_pct": 0,
+      "condition": "大致晴朗"
+     }
+    }
+   },
+   {
+    "i": 3,
+    "raw": "Thought: 東京的天氣已經取得（氣溫 9.3 °C）。接下來需要查詢台北的天氣，才能計算東京比台北冷幾度。\nAction: get_weather\nAction Input: {\"city\": \"台北\"}",
+    "thought": "東京的天氣已經取得（氣溫 9.3 °C）。接下來需要查詢台北的天氣，才能計算東京比台北冷幾度。",
+    "plan": "",
+    "decision": "",
+    "action": "get_weather",
+    "action_input": {
+     "city": "台北"
+    },
+    "category": "Function",
+    "llm_latency_s": 0.974,
+    "llm_cached": false,
+    "in_tokens": 1289,
+    "out_tokens": 49,
+    "observation": "{\"city\": \"臺北市\", \"country\": \"臺灣\", \"observed_at\": \"2026-11-29T16:30\", \"temperature_c\": 18.5, \"feels_like_c\": 15.9, \"humidity_pct\": 58, \"wind_kmh\": 18.2, \"condition\": \"晴\", \"today\": {\"max_c\": 21.7, \"min_c\": 15.1, \"rain_prob_pct\": 0}, \"tomorrow\": {\"max_c\": 25.7, \"min_c\": 15.3, \"rain_prob_pct\": 0, \"condition\": \"陰\"}}",
+    "ok": true,
+    "tool_latency_s": 2.525,
+    "tool_cached": false,
+    "result": {
+     "city": "臺北市",
+     "country": "臺灣",
+     "observed_at": "2026-11-29T16:30",
+     "temperature_c": 18.5,
+     "feels_like_c": 15.9,
+     "humidity_pct": 58,
+     "wind_kmh": 18.2,
+     "condition": "晴",
+     "today": {
+      "max_c": 21.7,
+      "min_c": 15.1,
+      "rain_prob_pct": 0
+     },
+     "tomorrow": {
+      "max_c": 25.7,
+      "min_c": 15.3,
+      "rain_prob_pct": 0,
+      "condition": "陰"
+     }
+    }
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 東京目前氣溫是 9.3°C，台北目前氣溫是 18.5°C。根據規則，任何數字計算都要用 calculator 計算溫差。我需要計算台北氣溫減去東京氣溫的差值（即 18.5 - 9.3）。\nAction: calculator\nAction Input: {\"expression\": \"18.5 - 9.3\"}",
+    "thought": "東京目前氣溫是 9.3°C，台北目前氣溫是 18.5°C。根據規則，任何數字計算都要用 calculator 計算溫差。我需要計算台北氣溫減去東京氣溫的差值（即 18.5 - 9.3）。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "18.5 - 9.3"
+    },
+    "category": "Function",
+    "llm_latency_s": 5.282,
+    "llm_cached": false,
+    "in_tokens": 1505,
+    "out_tokens": 89,
+    "observation": "{\"expression\": \"18.5 - 9.3\", \"result\": 9.2}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "18.5 - 9.3",
+     "result": 9.2
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: 我已經有足夠的資訊：東京現在的時間、東京的天氣狀況、以及東京比台北冷的度數（9.2°C）。可以回答使用者了。\nFinal Answer: 東京目前的時間是 2026-11-29（星期日）下午 5:34。東京目前的天氣狀況為晴，氣溫約 9.3°C（體感溫度約 5.6°C），濕度為 43%，風速 8.4 km/h。相比之下，台北目前的氣溫是 18.5°C，因此東京比台北低了 9.2°C。",
+    "thought": "我已經有足夠的資訊：東京現在的時間、東京的天氣狀況、以及東京比台北冷的度數（9.2°C）。可以回答使用者了。",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 2.397,
+    "llm_cached": false,
+    "in_tokens": 1620,
+    "out_tokens": 143
+   }
+  ],
+  "final": "東京目前的時間是 2026-11-29（星期日）下午 5:34。東京目前的天氣狀況為晴，氣溫約 9.3°C（體感溫度約 5.6°C），濕度為 43%，風速 8.4 km/h。相比之下，台北目前的氣溫是 18.5°C，因此東京比台北低了 9.2°C。",
+  "wall_s": 37.769,
+  "n_steps": 5,
+  "llm_calls": 5,
+  "llm_cached": 0,
+  "llm_live_s": 33.715,
+  "tool_s": 4.045,
+  "tool_cached": 0,
+  "in_tokens": 6448,
+  "out_tokens": 420,
+  "tools_used": [
+   "get_current_time",
+   "get_weather",
+   "get_weather",
+   "calculator"
+  ],
+  "format_errors": 0,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T1",
+  "task_name": "東京旅遊：時間＋天氣＋溫差",
+  "phrasing": "c_英文",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "tokyo_c": 9.3,
+    "taipei_c": 18.5,
+    "diff_c": 9.2
+   },
+   "diff_in_answer": true,
+   "tokyo_temp_in_answer": true,
+   "tokyo_time_queried": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "請回答：(1) 東京晴空塔有多高？(2) 30000 新台幣可以換多少日圓？(3) 買一張 3100 日圓的門票後還剩多少日圓？",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要查東京晴空塔的高度、新台幣兌日圓的匯率，以及計算扣除 3100 日圓後的餘額。首先搜尋東京晴空塔的高度。\nAction: search_wikipedia\nAction Input: {\"query\": \"東京晴空塔\", \"lang\": \"zh\"}",
+    "thought": "我需要查東京晴空塔的高度、新台幣兌日圓的匯率，以及計算扣除 3100 日圓後的餘額。首先搜尋東京晴空塔的高度。",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "東京晴空塔",
+     "lang": "zh"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.802,
+    "llm_cached": false,
+    "in_tokens": 973,
+    "out_tokens": 69,
+    "observation": "{\"title\": \"東京晴空塔\", \"summary\": \"東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\\n\", \"url\": \"https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94\", \"other_results\": [\"東京晴空塔站\", \"伊勢崎線\"]}",
+    "ok": true,
+    "tool_latency_s": 0.718,
+    "tool_cached": false,
+    "result": {
+     "title": "東京晴空塔",
+     "summary": "東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\n",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94",
+     "other_results": [
+      "東京晴空塔站",
+      "伊勢崎線"
+     ]
+    }
+   },
+   {
+    "i": 2,
+    "raw": "Thought: 東京晴空塔的高度是 634 公尺。接下來需要用 convert_currency 工具將 30000 新台幣換算成日圓。\nAction: convert_currency\nAction Input: {\"amount\": 30000, \"from_currency\": \"TWD\", \"to_currency\": \"JPY\"}",
+    "thought": "東京晴空塔的高度是 634 公尺。接下來需要用 convert_currency 工具將 30000 新台幣換算成日圓。",
+    "plan": "",
+    "decision": "",
+    "action": "convert_currency",
+    "action_input": {
+     "amount": 30000,
+     "from_currency": "TWD",
+     "to_currency": "JPY"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.249,
+    "llm_cached": false,
+    "in_tokens": 1312,
+    "out_tokens": 75,
+    "observation": "{\"amount\": 30000.0, \"from\": \"TWD\", \"to\": \"JPY\", \"rate\": 4.834379, \"converted\": 145031.37, \"rate_updated\": \"Sun, 29 Nov 2026 00:02:31 +0000\"}",
+    "ok": true,
+    "tool_latency_s": 0.609,
+    "tool_cached": false,
+    "result": {
+     "amount": 30000.0,
+     "from": "TWD",
+     "to": "JPY",
+     "rate": 4.834379,
+     "converted": 145031.37,
+     "rate_updated": "Sun, 29 Nov 2026 00:02:31 +0000"
+    }
+   },
+   {
+    "i": 3,
+    "raw": "Thought: 30000 新台幣可以換 145031.37 日圓（匯率約 4.834379）。接下來需要計算買一張 3100 日圓門票後還剩多少日圓，使用 calculator 工具。\nAction: calculator\nAction Input: {\"expression\": \"145031.37 - 3100\"}",
+    "thought": "30000 新台幣可以換 145031.37 日圓（匯率約 4.834379）。接下來需要計算買一張 3100 日圓門票後還剩多少日圓，使用 calculator 工具。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "145031.37 - 3100"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.256,
+    "llm_cached": false,
+    "in_tokens": 1475,
+    "out_tokens": 92,
+    "observation": "{\"expression\": \"145031.37 - 3100\", \"result\": 141931.37}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "145031.37 - 3100",
+     "result": 141931.37
+    }
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 我已經有足夠的資訊\nFinal Answer: (1) 東京晴空塔的高度為 634 公尺。(2) 30000 新台幣以即時匯率換算約可兌換 145,031.37 日圓（匯率約 4.834）。(3) 買完 3,100 日圓的門票後，還剩下 141,931.37 日圓。",
+    "thought": "我已經有足夠的資訊",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 5.183,
+    "llm_cached": false,
+    "in_tokens": 1605,
+    "out_tokens": 110
+   }
+  ],
+  "final": "(1) 東京晴空塔的高度為 634 公尺。(2) 30000 新台幣以即時匯率換算約可兌換 145,031.37 日圓（匯率約 4.834）。(3) 買完 3,100 日圓的門票後，還剩下 141,931.37 日圓。",
+  "wall_s": 19.825,
+  "n_steps": 4,
+  "llm_calls": 4,
+  "llm_cached": 0,
+  "llm_live_s": 18.49,
+  "tool_s": 1.327,
+  "tool_cached": 0,
+  "in_tokens": 5365,
+  "out_tokens": 346,
+  "tools_used": [
+   "search_wikipedia",
+   "convert_currency",
+   "calculator"
+  ],
+  "format_errors": 0,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T2",
+  "task_name": "晴空塔預算：維基＋匯率＋計算",
+  "phrasing": "a_條列",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "yen": 145031.37,
+    "left_yen": 141931.37,
+    "height_m": 634
+   },
+   "height_in_answer": true,
+   "left_in_answer": true,
+   "wiki_queried": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "我帶了三萬塊台幣要去日本，想上晴空塔看看。先幫我查一下晴空塔多高，再算算錢換成日幣、扣掉一張 3100 日圓的票以後還剩多少。",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要先查詢晴空塔的高度，然後用即時匯率將 30,000 台幣換算成日幣，最後再用計算機扣掉 3,100 日圓的票價。首先查詢晴空塔高度。\nAction: search_wikipedia\nAction Input: {\"query\": \"晴空塔\", \"lang\": \"zh\"}",
+    "thought": "我需要先查詢晴空塔的高度，然後用即時匯率將 30,000 台幣換算成日幣，最後再用計算機扣掉 3,100 日圓的票價。首先查詢晴空塔高度。",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "晴空塔",
+     "lang": "zh"
+    },
+    "category": "Function",
+    "llm_latency_s": 5.276,
+    "llm_cached": false,
+    "in_tokens": 974,
+    "out_tokens": 83,
+    "observation": "{\"title\": \"東京晴空塔\", \"summary\": \"東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\\n\", \"url\": \"https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94\", \"other_results\": [\"伊勢崎線\", \"押上站\"]}",
+    "ok": true,
+    "tool_latency_s": 0.742,
+    "tool_cached": false,
+    "result": {
+     "title": "東京晴空塔",
+     "summary": "東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\n",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94",
+     "other_results": [
+      "伊勢崎線",
+      "押上站"
+     ]
+    }
+   },
+   {
+    "i": 2,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 12.454,
+    "llm_cached": false,
+    "in_tokens": 1325,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 3,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 19.829,
+    "llm_cached": false,
+    "in_tokens": 1363,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 我已經知道東京晴空塔高度為 634 公尺。接下來需要將 30,000 台幣換算成日幣。\nAction: convert_currency\nAction Input: {\"amount\": 30000, \"from_currency\": \"TWD\", \"to_currency\": \"JPY\"}",
+    "thought": "我已經知道東京晴空塔高度為 634 公尺。接下來需要將 30,000 台幣換算成日幣。",
+    "plan": "",
+    "decision": "",
+    "action": "convert_currency",
+    "action_input": {
+     "amount": 30000,
+     "from_currency": "TWD",
+     "to_currency": "JPY"
+    },
+    "category": "Function",
+    "llm_latency_s": 1.567,
+    "llm_cached": false,
+    "in_tokens": 1401,
+    "out_tokens": 73,
+    "observation": "{\"amount\": 30000.0, \"from\": \"TWD\", \"to\": \"JPY\", \"rate\": 4.834379, \"converted\": 145031.37, \"rate_updated\": \"Sun, 29 Nov 2026 00:02:31 +0000\"}",
+    "ok": true,
+    "tool_latency_s": 0.598,
+    "tool_cached": false,
+    "result": {
+     "amount": 30000.0,
+     "from": "TWD",
+     "to": "JPY",
+     "rate": 4.834379,
+     "converted": 145031.37,
+     "rate_updated": "Sun, 29 Nov 2026 00:02:31 +0000"
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: 30,000 台幣換算成日幣為 145,031.37 日圓。接下來要扣掉 3,100 日圓的晴空塔門票費用，使用 calculator 計算。\nAction: calculator\nAction Input: {\"expression\": \"145031.37 - 3100\"}",
+    "thought": "30,000 台幣換算成日幣為 145,031.37 日圓。接下來要扣掉 3,100 日圓的晴空塔門票費用，使用 calculator 計算。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "145031.37 - 3100"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.032,
+    "llm_cached": false,
+    "in_tokens": 1562,
+    "out_tokens": 83,
+    "observation": "{\"expression\": \"145031.37 - 3100\", \"result\": 141931.37}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "145031.37 - 3100",
+     "result": 141931.37
+    }
+   },
+   {
+    "i": 6,
+    "raw": "Thought: 我已經有足夠的資訊\nFinal Answer: 東京晴空塔的高度為 634 公尺。以目前匯率計算，30,000 元台幣約可換得 145,031.37 日圓；扣除一張 3,100 日圓的門票後，還剩下 141,931.37 日圓。",
+    "thought": "我已經有足夠的資訊",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 4.886,
+    "llm_cached": false,
+    "in_tokens": 1683,
+    "out_tokens": 91
+   }
+  ],
+  "final": "東京晴空塔的高度為 634 公尺。以目前匯率計算，30,000 元台幣約可換得 145,031.37 日圓；扣除一張 3,100 日圓的門票後，還剩下 141,931.37 日圓。",
+  "wall_s": 49.392,
+  "n_steps": 6,
+  "llm_calls": 6,
+  "llm_cached": 0,
+  "llm_live_s": 48.044,
+  "tool_s": 1.34,
+  "tool_cached": 0,
+  "in_tokens": 8308,
+  "out_tokens": 330,
+  "tools_used": [
+   "search_wikipedia",
+   "convert_currency",
+   "calculator"
+  ],
+  "format_errors": 2,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T2",
+  "task_name": "晴空塔預算：維基＋匯率＋計算",
+  "phrasing": "b_口語",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "yen": 145031.37,
+    "left_yen": 141931.37,
+    "height_m": 634
+   },
+   "height_in_answer": true,
+   "left_in_answer": true,
+   "wiki_queried": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "How tall is the Tokyo Skytree? I have 30,000 New Taiwan dollars — how many Japanese yen is that, and how many yen will I have left after buying one 3,100-yen ticket?",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要知道東京晴空塔（Tokyo Skytree）的高度、新台幣對日圓的即時匯率，以及買完門票後的剩餘日圓（這部分需要用計算機工具計算）。首先查詢東京晴空塔的高度。\nAction: search_wikipedia\nAction Input: {\"query\": \"Tokyo Skytree\", \"lang\": \"en\"}",
+    "thought": "我需要知道東京晴空塔（Tokyo Skytree）的高度、新台幣對日圓的即時匯率，以及買完門票後的剩餘日圓（這部分需要用計算機工具計算）。首先查詢東京晴空塔的高度。",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "Tokyo Skytree",
+     "lang": "en"
+    },
+    "category": "Function",
+    "llm_latency_s": 5.172,
+    "llm_cached": false,
+    "in_tokens": 969,
+    "out_tokens": 82,
+    "observation": "{\"title\": \"Tokyo Skytree\", \"summary\": \"Tokyo Skytree , a.k.a Tokyo Sky Tree, is a broadcasting and observation tower, located in Sumida, Tokyo, Japan. It has been the tallest tower in Japan since opening in 2012, and reached its full height of 634 m (2,080 ft) in early 2011, making it the tallest tower in the world, displacing the Canton Tower, and the third tallest structure in the world behind Merdeka 118 (678.9 m and Burj Khalifa.\", \"url\": \"https://en.wikipedia.org/wiki/Tokyo_Skytree\", \"other_results\": [\"Tokyo Skytree Station\", \"Tobu Skytree Line\"]}",
+    "ok": true,
+    "tool_latency_s": 0.72,
+    "tool_cached": false,
+    "result": {
+     "title": "Tokyo Skytree",
+     "summary": "Tokyo Skytree , a.k.a Tokyo Sky Tree, is a broadcasting and observation tower, located in Sumida, Tokyo, Japan. It has been the tallest tower in Japan since opening in 2012, and reached its full height of 634 m (2,080 ft) in early 2011, making it the tallest tower in the world, displacing the Canton Tower, and the third tallest structure in the world behind Merdeka 118 (678.9 m and Burj Khalifa.",
+     "url": "https://en.wikipedia.org/wiki/Tokyo_Skytree",
+     "other_results": [
+      "Tokyo Skytree Station",
+      "Tobu Skytree Line"
+     ]
+    }
+   },
+   {
+    "i": 2,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 6.138,
+    "llm_cached": false,
+    "in_tokens": 1228,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 3,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 4.902,
+    "llm_cached": false,
+    "in_tokens": 1266,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 東京晴空塔的高度是 634 公尺。接下來我需要將 30,000 新台幣（TWD）換算成日圓（JPY）。\nAction: convert_currency\nAction Input: {\"amount\": 30000, \"from_currency\": \"TWD\", \"to_currency\": \"JPY\"}",
+    "thought": "東京晴空塔的高度是 634 公尺。接下來我需要將 30,000 新台幣（TWD）換算成日圓（JPY）。",
+    "plan": "",
+    "decision": "",
+    "action": "convert_currency",
+    "action_input": {
+     "amount": 30000,
+     "from_currency": "TWD",
+     "to_currency": "JPY"
+    },
+    "category": "Function",
+    "llm_latency_s": 2.974,
+    "llm_cached": false,
+    "in_tokens": 1304,
+    "out_tokens": 78,
+    "observation": "{\"amount\": 30000.0, \"from\": \"TWD\", \"to\": \"JPY\", \"rate\": 4.834379, \"converted\": 145031.37, \"rate_updated\": \"Sun, 29 Nov 2026 00:02:31 +0000\"}",
+    "ok": true,
+    "tool_latency_s": 0.598,
+    "tool_cached": false,
+    "result": {
+     "amount": 30000.0,
+     "from": "TWD",
+     "to": "JPY",
+     "rate": 4.834379,
+     "converted": 145031.37,
+     "rate_updated": "Sun, 29 Nov 2026 00:02:31 +0000"
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: 30,000 新台幣可以換得 145,031.37 日圓。接下來我需要計算扣除 3,100 日圓門票後的剩餘金額。\nAction: calculator\nAction Input: {\"expression\": \"145031.37 - 3100\"}",
+    "thought": "30,000 新台幣可以換得 145,031.37 日圓。接下來我需要計算扣除 3,100 日圓門票後的剩餘金額。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "145031.37 - 3100"
+    },
+    "category": "Function",
+    "llm_latency_s": 5.659,
+    "llm_cached": false,
+    "in_tokens": 1470,
+    "out_tokens": 78,
+    "observation": "{\"expression\": \"145031.37 - 3100\", \"result\": 141931.37}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "145031.37 - 3100",
+     "result": 141931.37
+    }
+   },
+   {
+    "i": 6,
+    "raw": "Thought: 我已經收集到所有需要的資訊：東京晴空塔高 634 公尺；30,000 新台幣可兌換 145,031.37 日圓；買完 3,100 日圓的門票後，會剩下 141,931.37 日圓。\nFinal Answer: 東京晴空塔的高度為 634 公尺。根據目前的匯率，30,000 新台幣約可兌換 145,031.37 日圓；在購買一張 3,100 日圓的門票後，您還會剩下 141,931.37 日圓。",
+    "thought": "我已經收集到所有需要的資訊：東京晴空塔高 634 公尺；30,000 新台幣可兌換 145,031.37 日圓；買完 3,100 日圓的門票後，會剩下 141,931.37 日圓。",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 12.409,
+    "llm_cached": false,
+    "in_tokens": 1586,
+    "out_tokens": 162
+   }
+  ],
+  "final": "東京晴空塔的高度為 634 公尺。根據目前的匯率，30,000 新台幣約可兌換 145,031.37 日圓；在購買一張 3,100 日圓的門票後，您還會剩下 141,931.37 日圓。",
+  "wall_s": 38.579,
+  "n_steps": 6,
+  "llm_calls": 6,
+  "llm_cached": 0,
+  "llm_live_s": 37.254,
+  "tool_s": 1.318,
+  "tool_cached": 0,
+  "in_tokens": 7823,
+  "out_tokens": 400,
+  "tools_used": [
+   "search_wikipedia",
+   "convert_currency",
+   "calculator"
+  ],
+  "format_errors": 2,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T2",
+  "task_name": "晴空塔預算：維基＋匯率＋計算",
+  "phrasing": "c_英文",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "yen": 145031.37,
+    "left_yen": 141931.37,
+    "height_m": 634
+   },
+   "height_in_answer": true,
+   "left_in_answer": true,
+   "wiki_queried": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "請回答：(1) 台北 101 和東京晴空塔各有多高？(2) 晴空塔比台北 101 高幾公尺？(3) 現在台北和東京各是幾點？",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要查詢台北 101 的高度。\nAction: search_wikipedia\nAction Input: {\"query\": \"台北101\", \"lang\": \"zh\"}",
+    "thought": "我需要查詢台北 101 的高度。",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "台北101",
+     "lang": "zh"
+    },
+    "category": "Function",
+    "llm_latency_s": 2.818,
+    "llm_cached": false,
+    "in_tokens": 970,
+    "out_tokens": 38,
+    "observation": "{\"title\": \"臺北101\", \"summary\": \"臺北101 是位於臺灣臺北市信義區的超高層摩天大樓，作為主體建築的塔樓高508公尺，地上101層、地下5層，附設的裙樓則為購物中心「TAIPEI 101 MALL」。於2004年12月31日落成至2010年1月4日由CTBUH認定為世界第一高樓；目前是臺灣第一高樓，以及臺灣唯一高度超過500公尺、樓層超過100層的建築物，不僅是世界上第一座高度超過半公里（約0.3英里）的建築物，也是全世界第11高建築物。其興建及經營機構為臺北金融大樓公司。\\n\", \"url\": \"https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97101\", \"other_results\": [\"臺北101/世貿站\", \"赤手獨攀臺北101：直播\"]}",
+    "ok": true,
+    "tool_latency_s": 0.724,
+    "tool_cached": false,
+    "result": {
+     "title": "臺北101",
+     "summary": "臺北101 是位於臺灣臺北市信義區的超高層摩天大樓，作為主體建築的塔樓高508公尺，地上101層、地下5層，附設的裙樓則為購物中心「TAIPEI 101 MALL」。於2004年12月31日落成至2010年1月4日由CTBUH認定為世界第一高樓；目前是臺灣第一高樓，以及臺灣唯一高度超過500公尺、樓層超過100層的建築物，不僅是世界上第一座高度超過半公里（約0.3英里）的建築物，也是全世界第11高建築物。其興建及經營機構為臺北金融大樓公司。\n",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97101",
+     "other_results": [
+      "臺北101/世貿站",
+      "赤手獨攀臺北101：直播"
+     ]
+    }
+   },
+   {
+    "i": 2,
+    "raw": "Thought: 台北101的主體建築塔樓高508公尺。接著我需要查詢東京晴空塔的高度。\nAction: search_wikipedia\nAction Input: {\"query\": \"東京晴空塔\", \"lang\": \"zh\"}",
+    "thought": "台北101的主體建築塔樓高508公尺。接著我需要查詢東京晴空塔的高度。",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "東京晴空塔",
+     "lang": "zh"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.491,
+    "llm_cached": false,
+    "in_tokens": 1265,
+    "out_tokens": 54,
+    "observation": "{\"title\": \"東京晴空塔\", \"summary\": \"東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\\n\", \"url\": \"https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94\", \"other_results\": [\"東京晴空塔站\", \"伊勢崎線\"]}",
+    "ok": true,
+    "tool_latency_s": 0.707,
+    "tool_cached": false,
+    "result": {
+     "title": "東京晴空塔",
+     "summary": "東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\n",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94",
+     "other_results": [
+      "東京晴空塔站",
+      "伊勢崎線"
+     ]
+    }
+   },
+   {
+    "i": 3,
+    "raw": "Thought: 東京晴空塔的高度為634公尺，台北101高度為508公尺。接著我需要計算晴空塔比台北101高幾公尺。\nAction: calculator\nAction Input: {\"expression\": \"634 - 508\"}",
+    "thought": "東京晴空塔的高度為634公尺，台北101高度為508公尺。接著我需要計算晴空塔比台北101高幾公尺。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "634 - 508"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.002,
+    "llm_cached": false,
+    "in_tokens": 1589,
+    "out_tokens": 64,
+    "observation": "{\"expression\": \"634 - 508\", \"result\": 126}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "634 - 508",
+     "result": 126
+    }
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 接下來我需要查詢台北和東京現在的時間。先查台北時間。\nAction: get_current_time\nAction Input: {\"location\": \"台北\"}",
+    "thought": "接下來我需要查詢台北和東京現在的時間。先查台北時間。",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "台北"
+    },
+    "category": "Function",
+    "llm_latency_s": 8.25,
+    "llm_cached": false,
+    "in_tokens": 1678,
+    "out_tokens": 36,
+    "observation": "{\"location\": \"台北\", \"timezone\": \"Asia/Taipei\", \"datetime\": \"2026-11-29 16:49:43\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+8\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "台北",
+     "timezone": "Asia/Taipei",
+     "datetime": "2026-11-29 16:49:43",
+     "weekday": "星期日",
+     "utc_offset": "UTC+8"
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: 接著查詢東京時間。\nAction: get_current_time\nAction Input: {\"location\": \"東京\"}",
+    "thought": "接著查詢東京時間。",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 10.206,
+    "llm_cached": false,
+    "in_tokens": 1774,
+    "out_tokens": 26,
+    "observation": "{\"location\": \"東京\", \"timezone\": \"Asia/Tokyo\", \"datetime\": \"2026-11-29 17:49:53\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+9\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "東京",
+     "timezone": "Asia/Tokyo",
+     "datetime": "2026-11-29 17:49:53",
+     "weekday": "星期日",
+     "utc_offset": "UTC+9"
+    }
+   },
+   {
+    "i": 6,
+    "raw": "Thought: 我已經有足夠的資訊\nFinal Answer: (1) 台北 101 的主體建築塔樓高 508 公尺，東京晴空塔的高度為 634 公尺。(2) 晴空塔比台北 101 高 126 公尺（634 - 508 = 126）。(3) 現在台北的時間是 2026-11-29 16:49:43（星期日），東京的時間是 2026-11-29 17:49:53（星期日）。",
+    "thought": "我已經有足夠的資訊",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 1.054,
+    "llm_cached": false,
+    "in_tokens": 1859,
+    "out_tokens": 141
+   }
+  ],
+  "final": "(1) 台北 101 的主體建築塔樓高 508 公尺，東京晴空塔的高度為 634 公尺。(2) 晴空塔比台北 101 高 126 公尺（634 - 508 = 126）。(3) 現在台北的時間是 2026-11-29 16:49:43（星期日），東京的時間是 2026-11-29 17:49:53（星期日）。",
+  "wall_s": 32.261,
+  "n_steps": 6,
+  "llm_calls": 6,
+  "llm_cached": 0,
+  "llm_live_s": 30.821,
+  "tool_s": 1.431,
+  "tool_cached": 0,
+  "in_tokens": 9135,
+  "out_tokens": 359,
+  "tools_used": [
+   "search_wikipedia",
+   "search_wikipedia",
+   "calculator",
+   "get_current_time",
+   "get_current_time"
+  ],
+  "format_errors": 0,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T3",
+  "task_name": "多跳比較：維基×2＋時間＋計算（較難）",
+  "phrasing": "a_條列",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "diff_m": 126,
+    "tokyo_time": "2026-11-29 17:49:53"
+   },
+   "diff_in_answer": true,
+   "tokyo_time_in_answer": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "朋友說東京晴空塔比台北 101 高很多，到底高多少公尺？順便跟我說一下現在台北跟東京各幾點，我在想要不要現在打給他。",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: 我需要查詢東京晴空塔的高度、台北 101 的高度，以及台北和東京目前的當地時間。首先查詢東京晴空塔的高度。\nAction: search_wikipedia\nAction Input: {\"query\": \"東京晴空塔\", \"lang\": \"zh\"}",
+    "thought": "我需要查詢東京晴空塔的高度、台北 101 的高度，以及台北和東京目前的當地時間。首先查詢東京晴空塔的高度。",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "東京晴空塔",
+     "lang": "zh"
+    },
+    "category": "Function",
+    "llm_latency_s": 12.087,
+    "llm_cached": false,
+    "in_tokens": 961,
+    "out_tokens": 60,
+    "observation": "{\"title\": \"東京晴空塔\", \"summary\": \"東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\\n\", \"url\": \"https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94\", \"other_results\": [\"東京晴空塔站\", \"伊勢崎線\"]}",
+    "ok": true,
+    "tool_latency_s": 0.885,
+    "tool_cached": false,
+    "result": {
+     "title": "東京晴空塔",
+     "summary": "東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\n",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94",
+     "other_results": [
+      "東京晴空塔站",
+      "伊勢崎線"
+     ]
+    }
+   },
+   {
+    "i": 2,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 4.566,
+    "llm_cached": false,
+    "in_tokens": 1291,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 3,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 3.219,
+    "llm_cached": false,
+    "in_tokens": 1329,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 4,
+    "raw": "Thought: 東京晴空塔的高度是 634 公尺。接下來我需要查詢台北 101 的高度。\nAction: search_wikipedia\nAction Input: {\"query\": \"台北101\", \"lang\": \"zh\"}",
+    "thought": "東京晴空塔的高度是 634 公尺。接下來我需要查詢台北 101 的高度。",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "台北101",
+     "lang": "zh"
+    },
+    "category": "Function",
+    "llm_latency_s": 3.191,
+    "llm_cached": false,
+    "in_tokens": 1367,
+    "out_tokens": 52,
+    "observation": "{\"title\": \"臺北101\", \"summary\": \"臺北101 是位於臺灣臺北市信義區的超高層摩天大樓，作為主體建築的塔樓高508公尺，地上101層、地下5層，附設的裙樓則為購物中心「TAIPEI 101 MALL」。於2004年12月31日落成至2010年1月4日由CTBUH認定為世界第一高樓；目前是臺灣第一高樓，以及臺灣唯一高度超過500公尺、樓層超過100層的建築物，不僅是世界上第一座高度超過半公里（約0.3英里）的建築物，也是全世界第11高建築物。其興建及經營機構為臺北金融大樓公司。\\n\", \"url\": \"https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97101\", \"other_results\": [\"臺北101/世貿站\", \"赤手獨攀臺北101：直播\"]}",
+    "ok": true,
+    "tool_latency_s": 0.728,
+    "tool_cached": false,
+    "result": {
+     "title": "臺北101",
+     "summary": "臺北101 是位於臺灣臺北市信義區的超高層摩天大樓，作為主體建築的塔樓高508公尺，地上101層、地下5層，附設的裙樓則為購物中心「TAIPEI 101 MALL」。於2004年12月31日落成至2010年1月4日由CTBUH認定為世界第一高樓；目前是臺灣第一高樓，以及臺灣唯一高度超過500公尺、樓層超過100層的建築物，不僅是世界上第一座高度超過半公里（約0.3英里）的建築物，也是全世界第11高建築物。其興建及經營機構為臺北金融大樓公司。\n",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97101",
+     "other_results": [
+      "臺北101/世貿站",
+      "赤手獨攀臺北101：直播"
+     ]
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: 台北 101 的高度是 508 公尺。接下來我要用計算機計算東京晴空塔（634 公尺）與台北 101（508 公尺）的高度差。\nAction: calculator\nAction Input: {\"expression\": \"634 - 508\"}",
+    "thought": "台北 101 的高度是 508 公尺。接下來我要用計算機計算東京晴空塔（634 公尺）與台北 101（508 公尺）的高度差。",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "634 - 508"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.362,
+    "llm_cached": false,
+    "in_tokens": 1676,
+    "out_tokens": 72,
+    "observation": "{\"expression\": \"634 - 508\", \"result\": 126}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "634 - 508",
+     "result": 126
+    }
+   },
+   {
+    "i": 6,
+    "raw": "Thought: 高度差為 126 公尺。接下來我需要查詢台北目前的時間。\nAction: get_current_time\nAction Input: {\"location\": \"台北\"}",
+    "thought": "高度差為 126 公尺。接下來我需要查詢台北目前的時間。",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "台北"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.804,
+    "llm_cached": false,
+    "in_tokens": 1773,
+    "out_tokens": 39,
+    "observation": "{\"location\": \"台北\", \"timezone\": \"Asia/Taipei\", \"datetime\": \"2026-11-29 16:50:28\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+8\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "台北",
+     "timezone": "Asia/Taipei",
+     "datetime": "2026-11-29 16:50:28",
+     "weekday": "星期日",
+     "utc_offset": "UTC+8"
+    }
+   },
+   {
+    "i": 7,
+    "raw": "Thought: 台北目前是 2026-11-29 16:50 星期日。接下來我需要查詢東京目前的時間。\nAction: get_current_time\nAction Input: {\"location\": \"東京\"}",
+    "thought": "台北目前是 2026-11-29 16:50 星期日。接下來我需要查詢東京目前的時間。",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 5.224,
+    "llm_cached": false,
+    "in_tokens": 1872,
+    "out_tokens": 53,
+    "observation": "{\"location\": \"東京\", \"timezone\": \"Asia/Tokyo\", \"datetime\": \"2026-11-29 17:50:33\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+9\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "東京",
+     "timezone": "Asia/Tokyo",
+     "datetime": "2026-11-29 17:50:33",
+     "weekday": "星期日",
+     "utc_offset": "UTC+9"
+    }
+   },
+   {
+    "i": 8,
+    "raw": "Thought: 我已經收集到所有需要的資訊：東京晴空塔高 634 公尺，台北 101 高 508 公尺，兩者相差 126 公尺；台北目前時間為 16:50，東京目前時間為 17:50（星期日）。\nFinal Answer: 東京晴空塔的高度為 634 公尺，而台北 101 的高度為 508 公尺，東京晴空塔比台北 101 高出 126 公尺。目前台北時間是 16:50，東京則是 17:50（星期日），東京比台北快一小時，您可以評估這時間是否適合打給朋友！",
+    "thought": "我已經收集到所有需要的資訊：東京晴空塔高 634 公尺，台北 101 高 508 公尺，兩者相差 126 公尺；台北目前時間為 16:50，東京目前時間為 17:50（星期日）。",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 6.448,
+    "llm_cached": false,
+    "in_tokens": 1984,
+    "out_tokens": 164
+   }
+  ],
+  "final": "東京晴空塔的高度為 634 公尺，而台北 101 的高度為 508 公尺，東京晴空塔比台北 101 高出 126 公尺。目前台北時間是 16:50，東京則是 17:50（星期日），東京比台北快一小時，您可以評估這時間是否適合打給朋友！",
+  "wall_s": 45.521,
+  "n_steps": 8,
+  "llm_calls": 8,
+  "llm_cached": 0,
+  "llm_live_s": 43.901,
+  "tool_s": 1.613,
+  "tool_cached": 0,
+  "in_tokens": 12253,
+  "out_tokens": 440,
+  "tools_used": [
+   "search_wikipedia",
+   "search_wikipedia",
+   "calculator",
+   "get_current_time",
+   "get_current_time"
+  ],
+  "format_errors": 2,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T3",
+  "task_name": "多跳比較：維基×2＋時間＋計算（較難）",
+  "phrasing": "b_口語",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "diff_m": 126,
+    "tokyo_time": "2026-11-29 17:50:33"
+   },
+   "diff_in_answer": true,
+   "tokyo_time_in_answer": true,
+   "correct": true
+  }
+ },
+ {
+  "question": "How much taller (in metres) is the Tokyo Skytree than Taipei 101? Also, what time is it right now in Taipei and in Tokyo?",
+  "model": "gemini-3.5-flash-lite",
+  "style": "fewshot",
+  "tools": [
+   "get_current_time",
+   "get_weather",
+   "search_wikipedia",
+   "calculator",
+   "convert_currency"
+  ],
+  "steps": [
+   {
+    "i": 1,
+    "raw": "Thought: I need to find the heights of Tokyo Skytree and Taipei 101, calculate the difference in metres, and also check the current time in Taipei and Tokyo. First, I will search for the height of Tokyo Skytree.\nAction: search_wikipedia\nAction Input: {\"query\": \"Tokyo Skytree height\", \"lang\": \"en\"}",
+    "thought": "I need to find the heights of Tokyo Skytree and Taipei 101, calculate the difference in metres, and also check the current time in Taipei and Tokyo. First, I will search for the height of Tokyo Skytree.",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "Tokyo Skytree height",
+     "lang": "en"
+    },
+    "category": "Function",
+    "llm_latency_s": 10.353,
+    "llm_cached": false,
+    "in_tokens": 953,
+    "out_tokens": 77,
+    "observation": "{\"title\": \"Tokyo Skytree\", \"summary\": \"Tokyo Skytree , a.k.a Tokyo Sky Tree, is a broadcasting and observation tower, located in Sumida, Tokyo, Japan. It has been the tallest tower in Japan since opening in 2012, and reached its full height of 634 m (2,080 ft) in early 2011, making it the tallest tower in the world, displacing the Canton Tower, and the third tallest structure in the world behind Merdeka 118 (678.9 m and Burj Khalifa.\", \"url\": \"https://en.wikipedia.org/wiki/Tokyo_Skytree\", \"other_results\": [\"Tokyo Tower\", \"Tokyo\"]}",
+    "ok": true,
+    "tool_latency_s": 0.885,
+    "tool_cached": false,
+    "result": {
+     "title": "Tokyo Skytree",
+     "summary": "Tokyo Skytree , a.k.a Tokyo Sky Tree, is a broadcasting and observation tower, located in Sumida, Tokyo, Japan. It has been the tallest tower in Japan since opening in 2012, and reached its full height of 634 m (2,080 ft) in early 2011, making it the tallest tower in the world, displacing the Canton Tower, and the third tallest structure in the world behind Merdeka 118 (678.9 m and Burj Khalifa.",
+     "url": "https://en.wikipedia.org/wiki/Tokyo_Skytree",
+     "other_results": [
+      "Tokyo Tower",
+      "Tokyo"
+     ]
+    }
+   },
+   {
+    "i": 2,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 17.756,
+    "llm_cached": false,
+    "in_tokens": 1199,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 3,
+    "raw": "",
+    "thought": "",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": null,
+    "llm_latency_s": 2.606,
+    "llm_cached": false,
+    "in_tokens": 1237,
+    "out_tokens": 0,
+    "observation": "ERROR: 格式錯誤，找不到 Action 或 Final Answer。請依照「Thought / Action / Action Input」或「Final Answer」格式回覆。",
+    "ok": false,
+    "format_error": true,
+    "repetition": false
+   },
+   {
+    "i": 4,
+    "raw": "Thought: I have the height of Tokyo Skytree (634 m). Now I need to search for the height of Taipei 101.\nAction: search_wikipedia\nAction Input: {\"query\": \"Taipei 101 height\", \"lang\": \"en\"}",
+    "thought": "I have the height of Tokyo Skytree (634 m). Now I need to search for the height of Taipei 101.",
+    "plan": "",
+    "decision": "",
+    "action": "search_wikipedia",
+    "action_input": {
+     "query": "Taipei 101 height",
+     "lang": "en"
+    },
+    "category": "Function",
+    "llm_latency_s": 3.066,
+    "llm_cached": false,
+    "in_tokens": 1275,
+    "out_tokens": 60,
+    "observation": "{\"title\": \"Taipei 101\", \"summary\": \"Taipei 101, formerly known as the Taipei World Financial Center, is a 508-meter, 101-story skyscraper in Taipei, Taiwan. It is owned by the Taipei Financial Center Corporation. It was officially classified as the world's tallest building from its opening on 31 December 2004 until it was surpassed by the Burj Khalifa in 2009. As of 2026, it is the tallest building in Taiwan and the eleventh tallest in the world.\", \"url\": \"https://en.wikipedia.org/wiki/Taipei_101\", \"other_results\": [\"List of tallest buildings in Taipei\", \"Taipei\"]}",
+    "ok": true,
+    "tool_latency_s": 8.152,
+    "tool_cached": false,
+    "result": {
+     "title": "Taipei 101",
+     "summary": "Taipei 101, formerly known as the Taipei World Financial Center, is a 508-meter, 101-story skyscraper in Taipei, Taiwan. It is owned by the Taipei Financial Center Corporation. It was officially classified as the world's tallest building from its opening on 31 December 2004 until it was surpassed by the Burj Khalifa in 2009. As of 2026, it is the tallest building in Taiwan and the eleventh tallest in the world.",
+     "url": "https://en.wikipedia.org/wiki/Taipei_101",
+     "other_results": [
+      "List of tallest buildings in Taipei",
+      "Taipei"
+     ]
+    }
+   },
+   {
+    "i": 5,
+    "raw": "Thought: I have the height of Tokyo Skytree (634 m) and Taipei 101 (508 m). Now I need to calculate the difference between them using the calculator. I also need to check the current time in Taipei and Tokyo. Let's calculate the height difference first.\nAction: calculator\nAction Input: {\"expression\": \"634 - 508\"}",
+    "thought": "I have the height of Tokyo Skytree (634 m) and Taipei 101 (508 m). Now I need to calculate the difference between them using the calculator. I also need to check the current time in Taipei and Tokyo. Let's calculate the height difference first.",
+    "plan": "",
+    "decision": "",
+    "action": "calculator",
+    "action_input": {
+     "expression": "634 - 508"
+    },
+    "category": "Function",
+    "llm_latency_s": 1.132,
+    "llm_cached": false,
+    "in_tokens": 1501,
+    "out_tokens": 85,
+    "observation": "{\"expression\": \"634 - 508\", \"result\": 126}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "expression": "634 - 508",
+     "result": 126
+    }
+   },
+   {
+    "i": 6,
+    "raw": "Thought: The height difference is 126 meters. Now I need to check the current time in Taipei and Tokyo. First, check Taipei time.\nAction: get_current_time\nAction Input: {\"location\": \"台北\"}",
+    "thought": "The height difference is 126 meters. Now I need to check the current time in Taipei and Tokyo. First, check Taipei time.",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "台北"
+    },
+    "category": "Function",
+    "llm_latency_s": 4.81,
+    "llm_cached": false,
+    "in_tokens": 1611,
+    "out_tokens": 49,
+    "observation": "{\"location\": \"台北\", \"timezone\": \"Asia/Taipei\", \"datetime\": \"2026-11-29 16:51:29\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+8\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "台北",
+     "timezone": "Asia/Taipei",
+     "datetime": "2026-11-29 16:51:29",
+     "weekday": "星期日",
+     "utc_offset": "UTC+8"
+    }
+   },
+   {
+    "i": 7,
+    "raw": "Thought: Taipei time is 2026-11-29 16:51:29 (星期日). Now I need to check the current time in Tokyo.\nAction: get_current_time\nAction Input: {\"location\": \"東京\"}",
+    "thought": "Taipei time is 2026-11-29 16:51:29 (星期日). Now I need to check the current time in Tokyo.",
+    "plan": "",
+    "decision": "",
+    "action": "get_current_time",
+    "action_input": {
+     "location": "東京"
+    },
+    "category": "Function",
+    "llm_latency_s": 5.047,
+    "llm_cached": false,
+    "in_tokens": 1720,
+    "out_tokens": 58,
+    "observation": "{\"location\": \"東京\", \"timezone\": \"Asia/Tokyo\", \"datetime\": \"2026-11-29 17:51:34\", \"weekday\": \"星期日\", \"utc_offset\": \"UTC+9\"}",
+    "ok": true,
+    "tool_latency_s": 0.0,
+    "tool_cached": false,
+    "result": {
+     "location": "東京",
+     "timezone": "Asia/Tokyo",
+     "datetime": "2026-11-29 17:51:34",
+     "weekday": "星期日",
+     "utc_offset": "UTC+9"
+    }
+   },
+   {
+    "i": 8,
+    "raw": "Thought: 我已經收集到所有需要的資訊：Tokyo Skytree 高 634 公尺，Taipei 101 高 508 公尺，兩者高度差為 126 公尺；台北目前時間是 2026-11-29 16:51:29（星期日），東京目前時間是 2026-11-29 17:51:34（星期日）。\nFinal Answer: Tokyo Skytree 比 Taipei 101 高出 126 公尺（Tokyo Skytree 高度為 634 公尺，Taipei 101 高度為 508 公尺）。目前台北的時間是 2026-11-29 16:51:29（星期日），東京的時間是 2026-11-29 17:51:34（星期日）。",
+    "thought": "我已經收集到所有需要的資訊：Tokyo Skytree 高 634 公尺，Taipei 101 高 508 公尺，兩者高度差為 126 公尺；台北目前時間是 2026-11-29 16:51:29（星期日），東京目前時間是 2026-11-29 17:51:34（星期日）。",
+    "plan": "",
+    "decision": "",
+    "action": null,
+    "action_input": null,
+    "category": "Answer",
+    "llm_latency_s": 6.583,
+    "llm_cached": false,
+    "in_tokens": 1837,
+    "out_tokens": 212
+   }
+  ],
+  "final": "Tokyo Skytree 比 Taipei 101 高出 126 公尺（Tokyo Skytree 高度為 634 公尺，Taipei 101 高度為 508 公尺）。目前台北的時間是 2026-11-29 16:51:29（星期日），東京的時間是 2026-11-29 17:51:34（星期日）。",
+  "wall_s": 60.398,
+  "n_steps": 8,
+  "llm_calls": 8,
+  "llm_cached": 0,
+  "llm_live_s": 51.353,
+  "tool_s": 9.037,
+  "tool_cached": 0,
+  "in_tokens": 11333,
+  "out_tokens": 541,
+  "tools_used": [
+   "search_wikipedia",
+   "search_wikipedia",
+   "calculator",
+   "get_current_time",
+   "get_current_time"
+  ],
+  "format_errors": 2,
+  "tool_errors": 0,
+  "files": [],
+  "task": "T3",
+  "task_name": "多跳比較：維基×2＋時間＋計算（較難）",
+  "phrasing": "c_英文",
+  "llm": "gemini",
+  "check": {
+   "tools_ok": true,
+   "missing_tools": [],
+   "expected": {
+    "diff_m": 126,
+    "tokyo_time": "2026-11-29 17:51:34"
+   },
+   "diff_in_answer": true,
+   "tokyo_time_in_answer": true,
+   "correct": true
+  }
+ }
+]

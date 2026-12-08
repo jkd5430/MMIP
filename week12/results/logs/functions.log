@@ -1,0 +1,17 @@
+[1] get_current_time ok=True 0.35s
+[2] get_weather ok=True 3.48s
+[3] search_wikipedia ok=True 0.95s
+[4] calculator ok=True 0.00s
+[5] convert_currency ok=True 0.62s
+[6] detect_features ok=True 0.23s
+[7] match_images ok=True 0.29s
+[8] stitch_images ok=True 1.30s
+[9] fetch_image ok=True 1.54s
+[10] text_to_speech ok=True 0.67s
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\whisper\generation_whisper.py:509: FutureWarning: The input name `inputs` is deprecated. Please make sure to use `input_features` instead.
+  warnings.warn(
+You have passed task=transcribe, but also have set `forced_decoder_ids` to [[1, None], [2, 50359]] which creates a conflict. `forced_decoder_ids` will be ignored in favor of task=transcribe.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[11] speech_to_text ok=True 17.08s
+C:\Users\u1021\anaconda3\envs\mmip_week9\lib\site-packages\transformers\models\whisper\modeling_whisper.py:545: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(

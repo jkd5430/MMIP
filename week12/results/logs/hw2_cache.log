@@ -1,0 +1,42 @@
+== no_cache stitch #1
+   16.2s live_llm=8 cached_llm=0 tool_cached=0 sem=False ok=True
+== no_cache fetch #1
+   14.0s live_llm=7 cached_llm=0 tool_cached=0 sem=False ok=True
+== no_cache stitch #2
+   16.2s live_llm=8 cached_llm=0 tool_cached=0 sem=False ok=True
+== no_cache fetch #2
+   11.8s live_llm=6 cached_llm=0 tool_cached=0 sem=False ok=True
+== no_cache stitch #3
+   16.3s live_llm=8 cached_llm=0 tool_cached=0 sem=False ok=True
+== no_cache fetch #3
+   11.7s live_llm=6 cached_llm=0 tool_cached=0 sem=False ok=True
+== tool_llm_cache stitch #1
+   16.1s live_llm=8 cached_llm=0 tool_cached=0 sem=False ok=True
+== tool_llm_cache fetch #1
+   11.7s live_llm=6 cached_llm=0 tool_cached=0 sem=False ok=True
+== tool_llm_cache stitch #2
+   0.1s live_llm=0 cached_llm=8 tool_cached=7 sem=False ok=True
+== tool_llm_cache fetch #2
+   0.1s live_llm=0 cached_llm=6 tool_cached=5 sem=False ok=True
+== tool_llm_cache stitch #3
+   0.0s live_llm=0 cached_llm=8 tool_cached=7 sem=False ok=True
+== tool_llm_cache fetch #3
+   0.0s live_llm=0 cached_llm=6 tool_cached=5 sem=False ok=True
+== semantic_cache stitch #1
+   16.6s live_llm=8 cached_llm=0 tool_cached=0 sem=False ok=True
+== semantic_cache fetch #1
+   13.6s live_llm=6 cached_llm=0 tool_cached=0 sem=False ok=True
+== semantic_cache stitch #2
+   0.0s live_llm=0 cached_llm=0 tool_cached=0 sem=True ok=True
+== semantic_cache fetch #2
+   0.0s live_llm=0 cached_llm=0 tool_cached=0 sem=True ok=True
+== semantic_cache stitch #3
+   0.0s live_llm=0 cached_llm=0 tool_cached=0 sem=True ok=True
+== semantic_cache fetch #3
+   0.0s live_llm=0 cached_llm=0 tool_cached=0 sem=True ok=True
+== semantic_cache stitch_paraphrase #1
+   0.0s live_llm=0 cached_llm=0 tool_cached=0 sem=True ok=True
+== semantic_cache fetch_paraphrase #1
+   0.0s live_llm=0 cached_llm=0 tool_cached=0 sem=True ok=True
+== semantic_cache near_miss #1
+   0.0s live_llm=0 cached_llm=0 tool_cached=0 sem=True ok=False

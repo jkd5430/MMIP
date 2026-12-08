@@ -1,0 +1,6 @@
+  local/zeroshot T1 a_條列 correct=True tools=['get_current_time', 'get_weather', 'get_weather', 'calculator'] steps=5 10.1s 
+  local/zeroshot T1 b_口語 correct=True tools=['get_current_time', 'get_weather', 'get_weather', 'calculator'] steps=5 11.7s 
+  local/zeroshot T1 c_英文 correct=True tools=['get_current_time', 'get_weather', 'get_weather', 'calculator'] steps=5 8.0s 
+  local/zeroshot T2 a_條列 correct=True tools=['search_wikipedia', 'convert_currency', 'calculator'] steps=4 7.3s 
+  local/zeroshot T2 b_口語 correct=True tools=['search_wikipedia', 'convert_currency', 'calculator'] steps=4 7.0s 
+  local/zeroshot T2 c_英文 correct=True tools=['search_wikipedia', 'convert_currency', 'calculator'] steps=4 7.2s 

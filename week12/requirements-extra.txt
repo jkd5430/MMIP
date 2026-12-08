@@ -1,0 +1,14 @@
+# Week 12 runs in the Week 9 conda env (mmip_week9: python 3.8, torch 2.4.1+cu118, transformers 4.46.3).
+# Extra packages on top of it (most were already installed for week 10):
+opencv-python==4.7.0.72              # SIFT, matching, cv2.Stitcher
+numpy==1.23.4
+pytz                                 # get_current_time
+certifi                              # SSL context (Windows cert store breaks urllib on py3.8)
+opencc-python-reimplemented==0.1.7   # simplified -> Taiwan traditional (Whisper output, wiki)
+imageio-ffmpeg==0.5.1                # bundled ffmpeg for speech_to_text
+transformers==4.46.3                 # Whisper-medium STT (model reused from week10/data/models)
+
+# Not pip:
+#   LM Studio (https://lmstudio.ai): qwen/qwen3-vl-8b + text-embedding-nomic-embed-text-v1.5, CLI `lms` on PATH
+#   Windows SAPI voice "Microsoft Hanhan" (zh-TW) for text_to_speech
+#   Microsoft Edge (headless) for `python main.py shots`

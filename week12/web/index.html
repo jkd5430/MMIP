@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 12 AI Agent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>MMIP 第十二週 · ReAct AI Agent</h1>
+  <nav>
+    <button class="tab active" data-tab="chat">對話 Agent</button>
+    <button class="tab" data-tab="tools">函數測試台</button>
+  </nav>
+</header>
+
+<main>
+  <section id="chat" class="panel active">
+    <div class="settings">
+      <label>函數集
+        <select id="mode">
+          <option value="hw1">作業一：5 個一般函數</option>
+          <option value="hw2">作業二：8 個（+3 影像）</option>
+          <option value="hw2f">作業二：9 個（+取得照片）</option>
+          <option value="all" selected>作業二進階：11 個（+TTS/STT）</option>
+          <option value="hw3">作業三：2 Skills + 11 Functions + 自寫程式</option>
+        </select>
+      </label>
+      <label>Prompting
+        <select id="style">
+          <option value="zeroshot">Zero-shot ReAct</option>
+          <option value="fewshot">Few-shot ReAct</option>
+          <option value="plan">Plan-and-Solve ReAct</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="cache"> 快取（工具＋LLM＋語意）</label>
+      <label class="check"><input type="checkbox" id="tts" checked> 語音回覆（TTS）</label>
+      <button id="clear" class="ghost">清除對話</button>
+    </div>
+    <div id="log"></div>
+    <form id="form">
+      <button type="button" id="mic" title="按一下開始錄音，再按一下送出">🎤</button>
+      <input id="text" autocomplete="off" placeholder="輸入問題，或按麥克風用說的…">
+      <button type="submit" id="send">送出</button>
+    </form>
+    <p id="status" class="muted"></p>
+  </section>
+
+  <section id="tools" class="panel">
+    <p class="muted">直接呼叫任一函數並查看回傳內容（作業一、二「呼叫並截圖」用）。</p>
+    <div class="toolgrid">
+      <div>
+        <label>函數 <select id="toolname"></select></label>
+        <p id="tooldesc" class="muted"></p>
+        <label>參數（JSON）<textarea id="toolargs" rows="6"></textarea></label>
+        <button id="toolrun">呼叫</button>
+      </div>
+      <div>
+        <pre id="toolout">（尚未呼叫）</pre>
+        <div id="toolmedia"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

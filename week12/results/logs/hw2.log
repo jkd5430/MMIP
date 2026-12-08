@@ -1,0 +1,8 @@
+== stitching with 8 functions
+  correct=True tools=['detect_features', 'match_images', 'match_images', 'match_images', 'match_images', 'match_images', 'stitch_images'] steps=8 15.8s
+== F1 下載網路照片並拼接（URL） (9 functions)
+  tools=['fetch_image', 'fetch_image', 'fetch_image', 'fetch_image', 'stitch_images'] steps=6 12.7s files=['data/images/url/newspaper1.jpg', 'data/images/url/newspaper2.jpg', 'data/images/url/newspaper3.jpg', 'data/images/url/newspaper4.jpg', 'results/outputs/newspaper_stitched.jpg']
+== F2 搜尋網路照片並判斷能否拼接（Wikimedia） (9 functions)
+  tools=['fetch_image', 'match_images'] steps=3 7.9s files=['data/images/wikimedia/taipei101_2_1.jpg', 'data/images/wikimedia/taipei101_2_2.jpg', 'results/outputs/matches_taipei101_2_1__taipei101_2_2.jpg']
+== F3 AI 繪圖後分析特徵點 (9 functions)
+  tools=['fetch_image', 'detect_features'] steps=4 16.0s files=['data/images/wikimedia/chihkan_tower_night_1.jpg', 'results/outputs/features_chihkan_tower_night_1_SIFT.jpg']

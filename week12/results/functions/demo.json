@@ -1,0 +1,285 @@
+[
+ {
+  "number": 1,
+  "name": "get_current_time",
+  "signature": "get_current_time(location)",
+  "description": "查詢某城市或時區的目前日期、時間與星期。",
+  "purpose": "查詢任一城市/時區的目前時間與星期（旅遊、跨時區會議）",
+  "args": {
+   "location": "東京"
+  },
+  "ok": true,
+  "result": {
+   "location": "東京",
+   "timezone": "Asia/Tokyo",
+   "datetime": "2026-11-29 17:25:04",
+   "weekday": "星期日",
+   "utc_offset": "UTC+9"
+  },
+  "error": null,
+  "latency_s": 0.354
+ },
+ {
+  "number": 2,
+  "name": "get_weather",
+  "signature": "get_weather(city)",
+  "description": "查詢城市的即時天氣（氣溫°C、體感、濕度、風速、天氣狀況）以及今天、明天的最高/最低溫與降雨機率。",
+  "purpose": "取得即時天氣與明天預報（Open-Meteo，免金鑰）",
+  "args": {
+   "city": "台北"
+  },
+  "ok": true,
+  "result": {
+   "city": "臺北市",
+   "country": "臺灣",
+   "observed_at": "2026-11-29T16:15",
+   "temperature_c": 19.0,
+   "feels_like_c": 16.2,
+   "humidity_pct": 56,
+   "wind_kmh": 18.8,
+   "condition": "晴",
+   "today": {
+    "max_c": 21.7,
+    "min_c": 15.1,
+    "rain_prob_pct": 0
+   },
+   "tomorrow": {
+    "max_c": 25.7,
+    "min_c": 15.3,
+    "rain_prob_pct": 0,
+    "condition": "陰"
+   }
+  },
+  "error": null,
+  "latency_s": 3.476
+ },
+ {
+  "number": 3,
+  "name": "search_wikipedia",
+  "signature": "search_wikipedia(query, lang)",
+  "description": "在維基百科搜尋主題，回傳繁體中文摘要（可查建築高度、人物、歷史等事實）。",
+  "purpose": "查詢事實型知識（建築高度、人物、年份），避免 LLM 憑記憶亂答",
+  "args": {
+   "query": "東京晴空塔"
+  },
+  "ok": true,
+  "result": {
+   "title": "東京晴空塔",
+   "summary": "東京晴空塔，又譯稱東京天空樹、新東京鐵塔，是位於日本東京都墨田區的電波塔，由東武鐵道及其子公司東武塔晴空塔共同籌建，於2008年7月14日動工，2012年2月29日完工、同年5月22日正式啟用。其高度為634公尺，於2011年11月17日獲得金氏世界紀錄認證為「世界第一高塔」，成為全世界最高的塔式建築；目前亦為世界第三高的人工構造物，僅次於哈里發塔及默迪卡118。其兼具遊憩等複合式機能，並連同周圍街區開發為「東京晴空塔城」。\n",
+   "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94",
+   "other_results": [
+    "東京晴空塔站",
+    "伊勢崎線"
+   ]
+  },
+  "error": null,
+  "latency_s": 0.949
+ },
+ {
+  "number": 4,
+  "name": "calculator",
+  "signature": "calculator(expression)",
+  "description": "計算數學運算式並回傳精確結果。所有加減乘除、溫差、匯率換算後的加減都要用它算。",
+  "purpose": "精確計算；LLM 心算常出錯，所有數字運算交給它",
+  "args": {
+   "expression": "(19.0 - 9.6) * 1.8"
+  },
+  "ok": true,
+  "result": {
+   "expression": "(19.0 - 9.6) * 1.8",
+   "result": 16.92
+  },
+  "error": null,
+  "latency_s": 0.0
+ },
+ {
+  "number": 5,
+  "name": "convert_currency",
+  "signature": "convert_currency(amount, from_currency, to_currency)",
+  "description": "用即時匯率把金額從一種貨幣換算成另一種貨幣。",
+  "purpose": "即時匯率換算",
+  "args": {
+   "amount": 30000,
+   "from_currency": "TWD",
+   "to_currency": "JPY"
+  },
+  "ok": true,
+  "result": {
+   "amount": 30000.0,
+   "from": "TWD",
+   "to": "JPY",
+   "rate": 4.834379,
+   "converted": 145031.37,
+   "rate_updated": "Sun, 29 Nov 2026 00:02:31 +0000"
+  },
+  "error": null,
+  "latency_s": 0.618
+ },
+ {
+  "number": 6,
+  "name": "detect_features",
+  "signature": "detect_features(image_path, method, max_features)",
+  "description": "偵測影像中的 SIFT/ORB 特徵點，回傳數量、空間分布並輸出標記特徵點的視覺化圖。用來判斷照片紋理是否足夠進行比對或拼接。",
+  "purpose": "拼接第一步：檢查每張照片的特徵點是否足夠、分布是否均勻",
+  "args": {
+   "image_path": "data/stitch/boat/boat1.jpg"
+  },
+  "ok": true,
+  "result": {
+   "image": "data/stitch/boat/boat1.jpg",
+   "size": [
+    1200,
+    800
+   ],
+   "method": "SIFT",
+   "keypoints": 2000,
+   "grid_coverage_pct": 93.8,
+   "mean_top100_response": 0.0627,
+   "enough_for_matching": true,
+   "visualization": "results/outputs/features_boat1_SIFT.jpg"
+  },
+  "error": null,
+  "latency_s": 0.227
+ },
+ {
+  "number": 7,
+  "name": "match_images",
+  "signature": "match_images(image_a, image_b, method, ratio)",
+  "description": "比對兩張影像的特徵點（ratio test + RANSAC 單應性），回傳一致對應點數、重疊比例、相對位置與能否拼接的判斷，並輸出對應線視覺化圖。",
+  "purpose": "拼接第二步：確認兩張照片是否重疊、重疊多少、誰在左誰在右",
+  "args": {
+   "image_a": "data/stitch/boat/boat1.jpg",
+   "image_b": "data/stitch/boat/boat2.jpg"
+  },
+  "ok": true,
+  "result": {
+   "image_a": "data/stitch/boat/boat1.jpg",
+   "image_b": "data/stitch/boat/boat2.jpg",
+   "method": "SIFT",
+   "keypoints_a": 1920,
+   "keypoints_b": 1376,
+   "good_matches": 587,
+   "inliers": 534,
+   "inlier_ratio": 0.91,
+   "b_is_to_the": "right",
+   "overlap_pct_of_a": 67.7,
+   "verdict": "同一場景且有重疊，可以拼接",
+   "visualization": "results/outputs/matches_boat1__boat2.jpg"
+  },
+  "error": null,
+  "latency_s": 0.293
+ },
+ {
+  "number": 8,
+  "name": "stitch_images",
+  "signature": "stitch_images(image_paths, output_name, crop)",
+  "description": "把多張有重疊的照片拼接成一張全景圖（OpenCV Stitcher），自動裁掉黑邊並輸出結果檔案。",
+  "purpose": "拼接第三步：把多張照片合成全景圖並裁黑邊",
+  "args": {
+   "image_paths": [
+    "data/stitch/boat/boat1.jpg",
+    "data/stitch/boat/boat2.jpg",
+    "data/stitch/boat/boat3.jpg",
+    "data/stitch/boat/boat4.jpg",
+    "data/stitch/boat/boat5.jpg",
+    "data/stitch/boat/boat6.jpg"
+   ],
+   "output_name": "demo_boat_panorama"
+  },
+  "ok": true,
+  "result": {
+   "images": [
+    "data/stitch/boat/boat1.jpg",
+    "data/stitch/boat/boat2.jpg",
+    "data/stitch/boat/boat3.jpg",
+    "data/stitch/boat/boat4.jpg",
+    "data/stitch/boat/boat5.jpg",
+    "data/stitch/boat/boat6.jpg"
+   ],
+   "n_images": 6,
+   "status": "OK",
+   "panorama_size": [
+    2763,
+    686
+   ],
+   "stitch_seconds": 1.2,
+   "output": "results/outputs/demo_boat_panorama.jpg"
+  },
+  "error": null,
+  "latency_s": 1.297
+ },
+ {
+  "number": 9,
+  "name": "fetch_image",
+  "signature": "fetch_image(query, source, count, url, save_as)",
+  "description": "從網路取得照片：source=\"wikimedia\" 用關鍵字搜尋 Wikimedia Commons 並下載；source=\"url\" 下載指定網址；source=\"ai\" 用 AI 繪圖模型依描述生成。回傳存檔路徑與來源/授權。",
+  "purpose": "取得照片：Wikimedia Commons 搜尋、指定網址下載，或 AI 繪圖生成",
+  "args": {
+   "query": "Taipei 101",
+   "source": "wikimedia",
+   "count": 1,
+   "save_as": "demo_taipei101"
+  },
+  "ok": true,
+  "result": {
+   "source": "wikimedia",
+   "query": "Taipei 101",
+   "images": [
+    {
+     "path": "data/images/wikimedia/demo_taipei101_1.jpg",
+     "title": "File:Taipei Taiwan Taipei-101-Tower-01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "size": [
+      1280,
+      853
+     ]
+    }
+   ]
+  },
+  "error": null,
+  "latency_s": 1.542
+ },
+ {
+  "number": 10,
+  "name": "text_to_speech",
+  "signature": "text_to_speech(text, output_name, rate)",
+  "description": "把文字轉成語音檔（wav，繁體中文女聲），讓使用者用聽的。",
+  "purpose": "把 Agent 的回答念出來（離線 Windows SAPI 中文語音）",
+  "args": {
+   "text": "你好，我是第十二週作業的 AI Agent。",
+   "output_name": "demo_tts"
+  },
+  "ok": true,
+  "result": {
+   "audio": "results/outputs/audio/demo_tts.wav",
+   "voice": "Microsoft Hanhan Desktop",
+   "duration_s": 4.15,
+   "characters": 22,
+   "synth_seconds": 0.67
+  },
+  "error": null,
+  "latency_s": 0.673
+ },
+ {
+  "number": 11,
+  "name": "speech_to_text",
+  "signature": "speech_to_text(audio_path, language)",
+  "description": "把語音檔（wav/webm/mp3）轉成文字（Whisper 語音辨識）。",
+  "purpose": "把使用者說的話轉成文字（Whisper-medium）",
+  "args": {
+   "audio_path": "results/outputs/audio/demo_tts.wav"
+  },
+  "ok": true,
+  "result": {
+   "text": "你好,我是第十二週作業的AI agent。",
+   "audio": "results/outputs/audio/demo_tts.wav",
+   "duration_s": 4.15,
+   "model": "whisper-medium",
+   "asr_seconds": 17.08
+  },
+  "error": null,
+  "latency_s": 17.082
+ }
+]

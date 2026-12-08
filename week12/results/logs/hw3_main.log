@@ -1,0 +1,2 @@
+== H3_main 全景＋畫質＋小行星（Skill + Code）
+   steps=10 categories=['Skill', 'Skill', 'Skill', 'Skill', 'Skill', 'Skill', 'Code', 'Code', 'Code', 'Answer'] files=['results/outputs/boat_panorama.jpg', 'results/outputs/boat_enhanced.jpg', 'results/outputs/tiny_planet.jpg']

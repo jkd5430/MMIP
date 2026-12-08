@@ -1,0 +1,17 @@
+{
+ "python": "3.8.20 (default, Oct  3 2024, 15:19:54) [MSC v.1929 64 bit (AMD64)]",
+ "platform": "Windows-10-10.0.26100-SP0",
+ "torch": "2.4.1+cu118",
+ "transformers": "4.46.3",
+ "numpy": "1.23.4",
+ "cv2": "4.7.0",
+ "PIL": "9.4.0",
+ "imageio_ffmpeg": "0.5.1",
+ "opencc": "ok",
+ "cuda": true,
+ "gpu": "NVIDIA GeForce RTX 2080 Ti",
+ "models": {
+  "local": "Qwen3-VL-8B (LM Studio, local GPU)",
+  "gemini": "Google gemini-3.5-flash-lite (API)"
+ }
+}

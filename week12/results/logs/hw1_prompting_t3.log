@@ -1,0 +1,21 @@
+== local / zeroshot
+== local / fewshot
+  local/fewshot T3 a_條列 correct=False tools=['search_wikipedia'] steps=9 18.4s 
+  local/fewshot T3 b_口語 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=6 10.4s 
+  local/fewshot T3 c_英文 correct=True tools=['search_wikipedia', 'search_wikipedia', 'search_wikipedia', 'get_current_time', 'get_current_time'] steps=6 13.3s 
+== local / plan
+  local/plan T3 a_條列 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=6 12.8s 
+  local/plan T3 b_口語 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=6 11.4s 
+  local/plan T3 c_英文 correct=False tools=['search_wikipedia', 'search_wikipedia', 'search_wikipedia', 'search_wikipedia', 'calculator'] steps=9 18.2s 
+== gemini / zeroshot
+  gemini/zeroshot T3 a_條列 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=6 28.2s 
+  gemini/zeroshot T3 b_口語 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=6 39.4s 
+  gemini/zeroshot T3 c_英文 correct=False tools=['search_wikipedia', 'search_wikipedia'] steps=9 67.4s 
+== gemini / fewshot
+  gemini/fewshot T3 a_條列 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=6 32.3s 
+  gemini/fewshot T3 b_口語 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=8 45.5s 
+  gemini/fewshot T3 c_英文 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=8 60.4s 
+== gemini / plan
+  gemini/plan T3 a_條列 correct=False tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time'] steps=9 61.6s 
+  gemini/plan T3 b_口語 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time'] steps=9 57.7s 
+  gemini/plan T3 c_英文 correct=True tools=['search_wikipedia', 'search_wikipedia', 'calculator', 'get_current_time', 'get_current_time'] steps=8 56.9s 
